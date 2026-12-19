@@ -1,0 +1,13 @@
+.env
+*.env
+toolchain/
+.venv/
+build/
+.dart_tool/
+__pycache__/
+tools/cache/
+KEYS/
+keys.txt
+dist/
+app/.dart_defines.env
+tools/*.log
