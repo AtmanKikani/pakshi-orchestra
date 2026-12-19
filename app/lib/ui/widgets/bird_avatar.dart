@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../data/catalog.dart';
 import '../theme.dart';
@@ -18,7 +18,7 @@ class BirdAvatar extends StatelessWidget {
     if (species?.photoAsset != null) {
       img = Image.asset(species!.photoAsset!, fit: BoxFit.cover, cacheWidth: (size * 3).round());
     } else if (networkUrl != null) {
-      img = Image.network(networkUrl!, fit: BoxFit.cover, errorBuilder: (_, __, ___) => _fallback());
+      img = Image.network(networkUrl!, fit: BoxFit.cover, errorBuilder: (_, _, _) => _fallback());
     }
     return Container(
       width: size,

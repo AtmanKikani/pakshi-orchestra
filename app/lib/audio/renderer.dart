@@ -12,7 +12,8 @@ class RenderJob {
   final Map<String, Float32List> samples; // per lane index as string
   final Map<String, double> roots; // per lane index: the call's own pitch (MIDI)
   final bool loop;
-  RenderJob(this.project, this.samples, this.roots, {required this.loop});
+  final bool effects;
+  RenderJob(this.project, this.samples, this.roots, {required this.loop, this.effects = true});
 }
 
 /// Offline mixer. Every note is rendered with band-limited windowed-sinc
@@ -74,11 +75,11 @@ Float32List renderProject(RenderJob job) {
   final n = job.loop ? total : total + tail;
   var ll = Float32List.sublistView(l, 0, n);
   var rr = Float32List.sublistView(r, 0, n);
-  if (g.lowpassHz > 0) {
+  if (job.effects && g.lowpassHz > 0) {
     _biquadLowpass(ll, g.lowpassHz);
     _biquadLowpass(rr, g.lowpassHz);
   }
-  if (g.reverb > 0) {
+  if (job.effects && g.reverb > 0) {
     if (job.loop) {
       // Run the reverb over two passes and keep the second, so its tail wraps.
       final l2 = Float32List(n * 2)..setAll(0, ll)..setAll(n, ll);
@@ -167,6 +168,8 @@ void _addVoice(Float32List src, double rate, int start, int len, int gate, doubl
     }
     var env = 1.0;
     if (j < fadeIn) env = j / fadeIn;
+    final left = len - j; // never let a voice stop dead, even if the call is cut short
+    if (left < fadeIn * 3) env *= left / (fadeIn * 3);
     if (j > gate) {
       final k = (j - gate) / release;
       if (k >= 1) break;

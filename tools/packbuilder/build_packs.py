@@ -266,14 +266,21 @@ def find_units(x: np.ndarray, max_units=8):
 def features(y: np.ndarray):
     import librosa
     env = np.abs(signal.hilbert(y))
-    env = signal.savgol_filter(env, 241, 2) if len(env) > 241 else env
-    pk = int(np.argmax(env))
-    attack_ms = pk / SR * 1000
-    flat = float(np.mean(librosa.feature.spectral_flatness(y=y.astype(np.float32), n_fft=2048, hop_length=512)))
+    if len(env) > 97:
+        env = signal.savgol_filter(env, 97, 2)  # ~2 ms smoothing keeps the attack shape
+    pk = float(env.max()) or 1e-9
+    onset = int(np.argmax(env > 0.1 * pk))
+    reach = int(np.argmax(env > 0.9 * pk))
+    attack_ms = max(0, reach - onset) / SR * 1000
+    hop = 256
     f0, vflag, vprob = librosa.pyin(y.astype(np.float32), fmin=150, fmax=9000, sr=SR,
-                                    frame_length=2048, hop_length=256)
-    voiced = f0[vflag] if vflag is not None else np.array([])
-    pitched = len(voiced) >= 3 and float(np.nanmean(vprob)) > 0.25
+                                    frame_length=2048, hop_length=hop)
+    rms = librosa.feature.rms(y=y.astype(np.float32), frame_length=2048, hop_length=hop)[0]
+    n = min(len(rms), len(vprob))
+    loud = rms[:n] > rms[:n].max() * 0.1  # frames within 20 dB of the loudest
+    voicing = float(np.nanmean(vprob[:n][loud])) if loud.any() else 0.0
+    voiced = f0[:n][loud & vflag[:n]] if vflag is not None else np.array([])
+    pitched = len(voiced) >= 3 and voicing > 0.3
     if pitched:
         hz = float(np.median(voiced))
         cents_spread = float(np.std(1200 * np.log2(voiced / hz)))
@@ -285,7 +292,7 @@ def features(y: np.ndarray):
     return {
         "durationMs": round(len(y) / SR * 1000),
         "attackMs": round(attack_ms, 1),
-        "flatness": round(flat, 4),
+        "flatness": round(_ramp(voicing, 0.2, 0.7), 3),  # noisiness: 1 when pYIN finds no clear pitch
         "pitched": bool(pitched),
         "rootHz": round(hz, 2),
         "rootMidi": round(float(midi), 2),
@@ -293,16 +300,21 @@ def features(y: np.ndarray):
     }
 
 
+def _ramp(v, full, zero):
+    """1 at `full`, 0 at `zero`, linear between (either direction)."""
+    t = (v - zero) / (full - zero)
+    return float(min(1.0, max(0.0, t)))
+
+
 def role_scores(f):
-    short = f["durationMs"] < 180
-    sharp = f["attackMs"] < 25
-    tonal = f["pitched"] and f["pitchSpreadCents"] < 250
-    low = f["rootHz"] < 900
+    dur, att, noise, hz = f["durationMs"], f["attackMs"], f["flatness"], f["rootHz"]
+    tonal = (1 - noise) * _ramp(f["pitchSpreadCents"], 80, 600)
+    low = _ramp(np.log2(max(hz, 50)), np.log2(600), np.log2(1600))
     s = {
-        "percussion": 0.45 * short + 0.35 * sharp + 0.2 * min(f["flatness"] * 8, 1),
-        "bass": 0.6 * low + 0.25 * tonal + 0.15 * (f["durationMs"] > 150),
-        "melody": 0.6 * tonal + 0.25 * (150 < f["durationMs"] < 1500) + 0.15 * (not low),
-        "texture": 0.5 * min(f["flatness"] * 6, 1) + 0.3 * (f["pitchSpreadCents"] > 300) + 0.2 * (f["durationMs"] > 600),
+        "percussion": 0.55 * _ramp(dur, 120, 600) + 0.45 * _ramp(att, 8, 60),
+        "bass": low * (0.6 + 0.4 * tonal),
+        "melody": tonal * (0.5 + 0.5 * _ramp(dur, 400, 80) * _ramp(dur, 400, 2500)) * (1 - 0.5 * low),
+        "texture": 0.6 * noise + 0.4 * _ramp(f["pitchSpreadCents"], 900, 150),
     }
     return {k: round(float(v), 3) for k, v in s.items()}
 
@@ -429,7 +441,8 @@ def build_species(t, seen):
     photo = inat_photo(sci, d / "photo.jpg")
     if photo:
         meta["photo"] = {"file": "photo.jpg", **photo}
-    roles = {k: max(u["roles"][k] for u in meta["units"]) for k in ("percussion", "bass", "melody", "texture")}
+    roles = {k: round(float(np.mean(sorted((u["roles"][k] for u in meta["units"]), reverse=True)[:3])), 3)
+             for k in ("percussion", "bass", "melody", "texture")}
     meta["roleScores"] = roles
     meta["suggestedRole"] = max(roles, key=roles.get)
     (d / "meta.json").write_text(json.dumps(meta, indent=1, ensure_ascii=False))

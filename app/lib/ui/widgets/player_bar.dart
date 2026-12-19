@@ -1,6 +1,6 @@
 import 'dart:async';
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../app_state.dart';
 import '../../audio/engine.dart';
@@ -56,7 +56,7 @@ class PlayButton extends StatelessWidget {
   @override
   Widget build(BuildContext context) => ListenableBuilder(
         listenable: Listenable.merge([c, AudioEngine.instance.playing]),
-        builder: (_, __) => SizedBox(
+        builder: (_, _) => SizedBox(
           width: size,
           height: size,
           child: IconButton.filled(

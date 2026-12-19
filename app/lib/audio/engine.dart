@@ -1,6 +1,5 @@
 import 'dart:async';
 import 'dart:isolate';
-import 'dart:typed_data';
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
@@ -48,7 +47,7 @@ class AudioEngine {
     await stopPreview();
     final data = await rootBundle.load(u.asset);
     _preview = await SoLoud.instance.loadMem(u.asset, data.buffer.asUint8List(data.offsetInBytes, data.lengthInBytes));
-    _previewHandle = await SoLoud.instance.play(_preview!);
+    _previewHandle = SoLoud.instance.play(_preview!);
   }
 
   /// Plays a Xeno-canto file straight from the web (live search preview).
@@ -56,7 +55,7 @@ class AudioEngine {
     await init();
     await stopPreview();
     _preview = await SoLoud.instance.loadUrl(url);
-    _previewHandle = await SoLoud.instance.play(_preview!);
+    _previewHandle = SoLoud.instance.play(_preview!);
   }
 
   Future<void> stopPreview() async {
@@ -88,7 +87,7 @@ class AudioEngine {
     await stop();
     final wav = encodeWavFloatStereo(mix, engineRate);
     _song = await SoLoud.instance.loadMem('mix-${DateTime.now().microsecondsSinceEpoch}.wav', wav);
-    _songHandle = await SoLoud.instance.play(_song!, looping: loop);
+    _songHandle = SoLoud.instance.play(_song!, looping: loop);
     playing.value = true;
     if (!loop) {
       _song!.allInstancesFinished.first.then((_) => playing.value = false);

@@ -1,5 +1,4 @@
-import 'package:flutter/material.dart';
-import 'package:google_fonts/google_fonts.dart';
+import 'package:material_ui/material_ui.dart';
 
 class Pk {
   static const bg = Color(0xFF0F1A16);
@@ -33,14 +32,14 @@ class Pk {
   };
 
   static TextStyle display(double size) =>
-      GoogleFonts.spaceGrotesk(fontSize: size, fontWeight: FontWeight.w700, color: text, height: 1.1);
+      TextStyle(fontSize: size, fontWeight: FontWeight.w700, color: text, height: 1.1, letterSpacing: -0.5);
 
   static ThemeData theme() {
     final base = ThemeData(brightness: Brightness.dark, useMaterial3: true);
     return base.copyWith(
       scaffoldBackgroundColor: bg,
       colorScheme: const ColorScheme.dark(primary: accent, secondary: teal, surface: surface, onPrimary: bg),
-      textTheme: GoogleFonts.interTextTheme(base.textTheme).apply(bodyColor: text, displayColor: text),
+      textTheme: base.textTheme.apply(bodyColor: text, displayColor: text),
       bottomSheetTheme: const BottomSheetThemeData(
         backgroundColor: surface,
         shape: RoundedRectangleBorder(borderRadius: BorderRadius.vertical(top: Radius.circular(24))),

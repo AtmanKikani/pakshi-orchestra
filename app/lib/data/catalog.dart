@@ -1,6 +1,3 @@
-import 'dart:convert';
-
-import 'package:flutter/services.dart';
 
 const roleFamilies = ['percussion', 'bass', 'melody', 'texture'];
 
@@ -17,7 +14,7 @@ class CallUnit {
   final Map<String, double> roles;
   CallUnit.fromJson(String base, Map<String, dynamic> j)
       : asset = '$base/${j['file']}',
-        xc = j['xc'] as int,
+        xc = int.parse('${j['xc']}'),
         durationMs = j['durationMs'] as int,
         attackMs = (j['attackMs'] as num).toDouble(),
         flatness = (j['flatness'] as num).toDouble(),
@@ -33,7 +30,7 @@ class Recording {
   final String recordist, license, type, quality, place, country, format, url;
   final int originalRate;
   Recording.fromJson(Map<String, dynamic> j)
-      : xc = j['xc'] as int,
+      : xc = int.parse('${j['xc']}'),
         recordist = j['recordist'] as String? ?? '',
         license = j['license'] as String? ?? '',
         type = j['type'] as String? ?? '',
@@ -42,7 +39,7 @@ class Recording {
         country = j['country'] as String? ?? '',
         format = j['originalFormat'] as String? ?? '',
         url = j['url'] as String? ?? '',
-        originalRate = j['originalRate'] as int? ?? 0;
+        originalRate = int.tryParse('${j['originalRate']}') ?? 0;
 
   /// "CC BY-NC-SA 4.0" from a creativecommons.org URL.
   String get licenseShort {
@@ -108,23 +105,6 @@ class Catalog {
   final List<Species> species;
   final Map<String, Species> byCode;
   Catalog(this.region, this.species) : byCode = {for (final s in species) s.code: s};
-
-  static Future<Catalog> load() async {
-    const root = 'assets/packs';
-    try {
-      final index = jsonDecode(await rootBundle.loadString('$root/index.json')) as Map<String, dynamic>;
-      final list = <Species>[];
-      for (final row in index['species'] as List) {
-        final code = (row as Map)['code'] as String;
-        final meta = jsonDecode(await rootBundle.loadString('$root/$code/meta.json')) as Map<String, dynamic>;
-        list.add(Species.fromJson('$root/$code', meta));
-      }
-      list.sort((a, b) => b.recentSightings.compareTo(a.recentSightings));
-      return Catalog(index['region'] as String? ?? '', list);
-    } on FlutterError {
-      return Catalog('', []);
-    }
-  }
 
   List<Species> search(String q) {
     final s = q.trim().toLowerCase();

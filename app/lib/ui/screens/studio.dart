@@ -1,7 +1,7 @@
 import 'dart:io';
 import 'dart:math';
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:share_plus/share_plus.dart';
 
@@ -46,8 +46,9 @@ class _StudioScreenState extends State<StudioScreen> {
       final safe = p.title.replaceAll(RegExp(r'[^A-Za-z0-9 _-]'), '').trim().replaceAll(' ', '_');
       final f = File('${dir.path}/$safe.wav');
       await f.writeAsBytes(encodeWav24Stereo(mix, engineRate));
-      await Share.shareXFiles([XFile(f.path, mimeType: 'audio/wav')],
-          text: '${p.title}, made with Pakshi Orchestra.\n${_credits(p)}');
+      await SharePlus.instance.share(ShareParams(
+          files: [XFile(f.path, mimeType: 'audio/wav')],
+          text: '${p.title}, made with Pakshi Orchestra.\n${_credits(p)}'));
     } finally {
       if (mounted) setState(() => exporting = false);
     }
@@ -155,7 +156,7 @@ class _StudioScreenState extends State<StudioScreen> {
               child: ListView.separated(
                 padding: const EdgeInsets.symmetric(horizontal: 16),
                 itemCount: p.lanes.length,
-                separatorBuilder: (_, __) => const SizedBox(height: 6),
+                separatorBuilder: (_, _) => const SizedBox(height: 6),
                 itemBuilder: (_, i) => _LaneStrip(
                   project: p,
                   lane: p.lanes[i],

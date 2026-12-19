@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../app_state.dart';
 import '../../audio/engine.dart';
@@ -120,7 +120,7 @@ class _SketchScreenState extends State<SketchScreen> {
                 child: ListView.separated(
                   padding: const EdgeInsets.symmetric(horizontal: 20),
                   itemCount: p.lanes.length,
-                  separatorBuilder: (_, __) => const SizedBox(height: 8),
+                  separatorBuilder: (_, _) => const SizedBox(height: 8),
                   itemBuilder: (_, i) => _LaneRow(
                     lane: p.lanes[i],
                     onPart: () async {
@@ -148,7 +148,7 @@ class _SketchScreenState extends State<SketchScreen> {
                       PlayProgress(seconds: p.seconds),
                       ListenableBuilder(
                         listenable: player,
-                        builder: (_, __) => player.error == null
+                        builder: (_, _) => player.error == null
                             ? const SizedBox.shrink()
                             : Text(player.error!, style: const TextStyle(color: Pk.record, fontSize: 11)),
                       ),

@@ -1,8 +1,8 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'app_state.dart';
 import 'audio/engine.dart';
-import 'data/catalog.dart';
+import 'data/catalog_loader.dart';
 import 'data/store.dart';
 import 'ui/screens/library.dart';
 import 'ui/screens/studio.dart';
@@ -13,7 +13,7 @@ import 'ui/theme.dart';
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   final store = await Store.open();
-  final catalog = await Catalog.load();
+  final catalog = await loadCatalog();
   AppState.i = AppState(catalog, await store.favourites());
   await AudioEngine.instance.init();
   runApp(const PakshiApp());

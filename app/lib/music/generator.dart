@@ -61,26 +61,65 @@ int laneCenter(Part p, CallUnit u) {
 
 int barsFor8Seconds(int bpm) => (8 * bpm / 240).round().clamp(2, 4);
 
-/// Picks a part for each bird from its suggested role, spreading drums by pitch.
+/// Picks a part for each bird: the strongest bird for each role family wins it,
+/// with room for up to three drums, one bass and three melodic parts, so a
+/// walk full of singers still gets a rhythm section. Drums split by pitch.
+Map<String, String> balanceRoles(List<Species> birds) {
+  final out = <String, String>{};
+  double score(Species b, String f) => (b.roleScores[f] ?? 0) + (b.suggestedRole == f ? 0.15 : 0);
+  // First give each core part to the bird that suits it best, so a walk full
+  // of chatterers still gets a lead, a beat and (with enough birds) a bass.
+  final core = ['melody', if (birds.length >= 3) 'percussion', if (birds.length >= 4) 'bass'];
+  for (final f in core) {
+    final free = birds.where((b) => !out.containsKey(b.code)).toList();
+    if (free.isEmpty) break;
+    free.sort((x, y) => score(y, f).compareTo(score(x, f)));
+    if (score(free.first, f) >= 0.1) out[free.first.code] = f;
+  }
+  final cap = {
+    'percussion': birds.length >= 6 ? 3 : (birds.length >= 4 ? 2 : 1),
+    'bass': 1,
+    'melody': 3,
+    'texture': 99,
+  };
+  for (final f in out.values) {
+    cap[f] = cap[f]! - 1;
+  }
+  final pairs = [
+    for (final b in birds)
+      for (final f in roleFamilies) (b, f, score(b, f))
+  ]..sort((x, y) => y.$3.compareTo(x.$3));
+  for (final (b, f, sc) in pairs) {
+    if (out.containsKey(b.code) || cap[f]! <= 0 || sc < 0.12) continue;
+    out[b.code] = f;
+    cap[f] = cap[f]! - 1;
+  }
+  for (final b in birds) {
+    out.putIfAbsent(b.code, () => 'texture');
+  }
+  return out;
+}
+
 List<Lane> assignParts(List<Species> birds) {
   final lanes = <Lane>[];
-  final perc = birds.where((b) => b.suggestedRole == 'percussion').toList()
+  final roles = balanceRoles(birds);
+  final perc = birds.where((b) => roles[b.code] == 'percussion').toList()
     ..sort((a, b) => a.units[a.bestUnitFor('percussion')].rootHz.compareTo(b.units[b.bestUnitFor('percussion')].rootHz));
-  final drumParts = perc.length == 1
-      ? [perc.first.units[perc.first.bestUnitFor('percussion')].rootHz > 2500 ? Part.hat : Part.kick]
-      : [Part.kick, Part.snare, Part.hat];
+  final drumParts = switch (perc.length) {
+    0 => <Part>[],
+    1 => [Part.kick],
+    2 => [Part.kick, Part.hat],
+    _ => [Part.kick, Part.snare, Part.hat],
+  };
   var melodic = 0;
   for (final b in birds) {
-    Part part;
-    if (b.suggestedRole == 'percussion') {
-      part = drumParts[min(perc.indexOf(b), drumParts.length - 1)];
-    } else if (b.suggestedRole == 'bass') {
-      part = Part.bass;
-    } else if (b.suggestedRole == 'melody') {
-      part = [Part.lead, Part.arp, Part.pad][min(melodic++, 2)];
-    } else {
-      part = Part.texture;
-    }
+    final role = roles[b.code]!;
+    final part = switch (role) {
+      'percussion' => drumParts[perc.indexOf(b)],
+      'bass' => Part.bass,
+      'melody' => [Part.lead, Part.arp, Part.pad][min(melodic++, 2)],
+      _ => Part.texture,
+    };
     lanes.add(Lane(speciesCode: b.code, unit: b.bestUnitFor(part.family), part: part));
   }
   // Spread lanes across the stereo field, lead and bass centred.
