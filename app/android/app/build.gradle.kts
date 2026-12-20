@@ -30,8 +30,8 @@ android {
     }
 
     defaultConfig {
-        // phones (arm64) and the PC emulator (x86_64); keeps other ABIs of the native libraries out
-        ndk { abiFilters += listOf("arm64-v8a", "x86_64") }
+        // phones (arm64, older 32-bit arm) and the PC emulator (x86_64); keeps other ABIs of the native libraries out
+        ndk { abiFilters += listOf("arm64-v8a", "armeabi-v7a", "x86_64") }
     }
 
     buildTypes {
