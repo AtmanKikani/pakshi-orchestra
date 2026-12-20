@@ -3,6 +3,11 @@
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 source "$ROOT/tools/env.sh"
+# the AI model is bundled (int8, 237 MB); kept out of git, copied in for the build
+mkdir -p "$ROOT/app/assets/model"
+for f in model_base.int8.onnx model_token.int8.onnx; do
+  [ -f "$ROOT/app/assets/model/$f" ] || cp "$ROOT/tools/model/weights/$f" "$ROOT/app/assets/model/$f"
+done
 python3 "$ROOT/tools/sync_assets.py"
 grep -E '^(XC_API_KEY|MODEL_URL)=' "$ROOT/.env" > "$ROOT/app/.dart_defines.env"
 cd "$ROOT/app"

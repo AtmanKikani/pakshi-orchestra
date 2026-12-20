@@ -53,7 +53,10 @@ class _ExtendSheetState extends State<_ExtendSheet> {
   void initState() {
     super.initState();
     modelDir().then((d) {
-      if (mounted) setState(() => aiReady = AiModel.isPresent(d));
+      if (mounted && AiModel.isPresent(d)) setState(() => aiReady = true);
+    });
+    modelBundled().then((b) {
+      if (b && mounted) setState(() => aiReady = true);
     });
   }
 
@@ -85,7 +88,7 @@ class _ExtendSheetState extends State<_ExtendSheet> {
       aiError = null;
     });
     try {
-      final model = await AiModel.load(await modelDir());
+      final model = await AiModel.load(await ensureModel()); // first use unpacks the bundled model
       final n = (versions?.length ?? 0) + 1;
       final p = await AiExtender(app.catalog, app.instruments, model).extend(
         sketch,

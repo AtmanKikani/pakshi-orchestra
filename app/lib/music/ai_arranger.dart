@@ -1,5 +1,7 @@
 import 'dart:io';
 
+import 'package:flutter/foundation.dart';
+import 'package:flutter/services.dart';
 import 'package:http/http.dart' as http;
 import 'package:path_provider/path_provider.dart';
 
@@ -19,6 +21,30 @@ Future<Directory> modelDir() async {
   final d = Directory('${base.path}/models');
   await d.create(recursive: true);
   return d;
+}
+
+/// The model ships inside the APK (assets/model). ONNX Runtime needs real
+/// files, so the first use copies them out once.
+Future<bool> modelBundled() async {
+  try {
+    await rootBundle.load('assets/model/${AiModel.tokenFile}');
+    return true;
+  } catch (e) {
+    debugPrint('model not bundled: $e');
+    return false;
+  }
+}
+
+Future<Directory> ensureModel() async {
+  final dir = await modelDir();
+  if (AiModel.isPresent(dir)) return dir;
+  for (final name in [AiModel.tokenFile, AiModel.baseFile]) {
+    final data = await rootBundle.load('assets/model/$name');
+    final part = File('${dir.path}/$name.part');
+    await part.writeAsBytes(data.buffer.asUint8List(data.offsetInBytes, data.lengthInBytes), flush: true);
+    await part.rename('${dir.path}/$name');
+  }
+  return dir;
 }
 
 /// Where the app fetches the model from (set at build time with --dart-define=MODEL_URL=...).

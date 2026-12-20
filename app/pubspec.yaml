@@ -83,6 +83,7 @@ flutter:
     - assets/instruments/timpani/
     - assets/instruments/violin/
     - assets/instruments/xylophone/
+    - assets/model/
     - assets/packs/
     - assets/packs/ashpri1/
     - assets/packs/ashpri1/units/

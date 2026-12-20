@@ -28,8 +28,14 @@ class AiModel {
     final base = await ort.createSession('${dir.path}/$baseFile', options: opts);
     final token = await ort.createSession('${dir.path}/$tokenFile', options: opts);
     // input names are fixed by the export (querying them crashes the Android binding on dynamic shapes)
-    final bi = [for (var l = 0; l < 12; l++) for (final kv in ['key', 'value']) 'past_key_values.$l.$kv'];
-    final ti = [for (var l = 0; l < 3; l++) for (final kv in ['key', 'value']) 'past_key_values.$l.$kv'];
+    final bi = [
+      for (var l = 0; l < 12; l++)
+        for (final kv in ['key', 'value']) 'past_key_values.$l.$kv',
+    ];
+    final ti = [
+      for (var l = 0; l < 3; l++)
+        for (final kv in ['key', 'value']) 'past_key_values.$l.$kv',
+    ];
     return _loaded = AiModel._(base, token, bi, ti);
   }
 
