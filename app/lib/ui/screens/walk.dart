@@ -3,7 +3,9 @@ import 'package:material_ui/material_ui.dart';
 import '../../app_state.dart';
 import '../../data/catalog.dart';
 import '../theme.dart';
+import '../../data/instruments.dart';
 import '../widgets/bird_avatar.dart';
+import '../widgets/sound_chooser.dart';
 import 'sketch.dart';
 
 class WalkScreen extends StatefulWidget {
@@ -166,7 +168,22 @@ class _BirdTile extends StatelessWidget {
                 ],
               ),
               const Spacer(),
-              RoleChip(label: on ? cap(s.suggestedRole) : 'Tap to add', color: on ? color : Pk.faint),
+              Row(
+                children: [
+                  RoleChip(label: on ? cap(s.suggestedRole) : 'Tap to add', color: on ? color : Pk.faint),
+                  if (on) ...[
+                    const SizedBox(width: 6),
+                    Flexible(
+                      child: RoleChip(
+                        label: soundLabel(app.pickedSound[s.code] ?? 'bird', app.instruments),
+                        color: (app.pickedSound[s.code] ?? 'bird') == 'bird' ? Pk.teal : Pk.accent,
+                        dropdown: true,
+                        onTap: () => pickSound(context, s),
+                      ),
+                    ),
+                  ],
+                ],
+              ),
             ],
           ),
         ),

@@ -4,6 +4,7 @@ import 'audio/engine.dart';
 import 'data/catalog.dart';
 import 'data/instruments.dart';
 import 'data/store.dart';
+import 'music/arranger.dart';
 import 'music/generator.dart';
 import 'music/genres.dart';
 import 'music/model.dart';
@@ -21,6 +22,7 @@ class AppState extends ChangeNotifier {
   final SketchGenerator sketcher;
   final NoteExtender extender;
   final picked = <String>[]; // species codes, in the order tapped
+  final pickedSound = <String, String>{}; // species code -> 'bird' or an instrument id
   Project? project;
   int tab = 0;
 
@@ -47,6 +49,9 @@ class AppState extends ChangeNotifier {
     final birds = picked.map((c) => catalog.byCode[c]).whereType<Species>().toList();
     final n = (Store.instance.hashCode + DateTime.now().millisecond) % 1000 + 1;
     project = sketcher.newSketch(birds, genre ?? genres.first, title: 'Morning chorus', seed: n);
+    for (final l in project!.lanes) {
+      l.sound = pickedSound[l.speciesCode] ?? 'bird';
+    }
     notifyListeners();
     return project!;
   }
@@ -57,7 +62,7 @@ class AppState extends ChangeNotifier {
       ..genre = g.id
       ..bpm = g.bpm
       ..root = g.root
-      ..bars = barsFor8Seconds(g.bpm);
+      ..bars = sketchForm(g.bpm).first.bars;
     sketcher.fill(p);
     notifyListeners();
   }
@@ -79,6 +84,14 @@ class AppState extends ChangeNotifier {
       ..part = part
       ..unit = sp.bestUnitFor(part.family);
     sketcher.fill(project!);
+    notifyListeners();
+  }
+
+  void setPickedSound(String code, String sound) {
+    pickedSound[code] = sound;
+    for (final l in project?.lanes ?? const <Lane>[]) {
+      if (l.speciesCode == code) l.sound = sound;
+    }
     notifyListeners();
   }
 

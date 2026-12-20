@@ -3,7 +3,10 @@ import 'package:material_ui/material_ui.dart';
 import '../../app_state.dart';
 import '../../audio/engine.dart';
 import '../../music/model.dart';
+import '../../data/instruments.dart';
 import '../theme.dart';
+import '../widgets/bird_avatar.dart';
+import '../widgets/sound_chooser.dart';
 import 'pickers.dart';
 
 Future<void> showExtendSheet(BuildContext context) =>
@@ -120,7 +123,7 @@ class _ExtendSheetState extends State<_ExtendSheet> {
           const SizedBox(height: 6),
           Row(
             children: [
-              for (final (i, s) in const ['Dawn', 'Chorus', 'Call + answer', 'Dusk'].indexed)
+              for (final (i, s) in const ['Intro', 'Verse', 'Chorus', 'Outro'].indexed)
                 Expanded(
                   child: Container(
                     height: 34,
@@ -156,6 +159,46 @@ class _ExtendSheetState extends State<_ExtendSheet> {
             ],
           ),
           Slider(value: wild, onChanged: (v) => setState(() => wild = v)),
+          const SizedBox(height: 6),
+          const Text('Who plays what', style: TextStyle(fontSize: 13, color: Pk.muted)),
+          const SizedBox(height: 6),
+          ListenableBuilder(
+            listenable: AppState.i,
+            builder: (context, _) => Column(
+              children: [
+                for (final l in AppState.i.project!.lanes)
+                  Padding(
+                    padding: const EdgeInsets.only(bottom: 6),
+                    child: Row(
+                      children: [
+                        BirdAvatar(
+                          species: AppState.i.catalog.byCode[l.speciesCode],
+                          size: 28,
+                          ring: Pk.role(l.part.family),
+                        ),
+                        const SizedBox(width: 8),
+                        Expanded(
+                          child: Text(
+                            '${AppState.i.catalog.byCode[l.speciesCode]!.common} · ${l.part.label}',
+                            style: const TextStyle(fontSize: 13),
+                            overflow: TextOverflow.ellipsis,
+                          ),
+                        ),
+                        RoleChip(
+                          label: soundLabel(l.sound, AppState.i.instruments),
+                          color: l.isBird ? Pk.teal : Pk.accent,
+                          dropdown: true,
+                          onTap: () async {
+                            await pickSound(context, AppState.i.catalog.byCode[l.speciesCode]!);
+                            setState(() => versions = null); // regenerate with the new sounds
+                          },
+                        ),
+                      ],
+                    ),
+                  ),
+              ],
+            ),
+          ),
           if (versions != null) ...[
             const SizedBox(height: 4),
             for (final (i, v) in versions!.indexed)
