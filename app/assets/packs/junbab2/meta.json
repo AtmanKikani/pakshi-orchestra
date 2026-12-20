@@ -1,0 +1,481 @@
+{
+ "code": "junbab2",
+ "common": "Jungle Babbler",
+ "scientific": "Argya striata",
+ "family": "Laughingthrushes and Allies",
+ "familySci": "Leiothrichidae",
+ "recentSightings": 1,
+ "recordings": [
+  {
+   "xc": "1028116",
+   "recordist": "Swami Bogim",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "",
+   "quality": "A",
+   "place": "Krishna (near  Kondapalli), Andhra Pradesh",
+   "country": "India",
+   "date": "2025-08-07",
+   "originalFormat": "wav",
+   "originalRate": 48000,
+   "url": "https://xeno-canto.org/1028116"
+  },
+  {
+   "xc": "979546",
+   "recordist": "David Darrell-Lambert",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "call",
+   "quality": "A",
+   "place": "Jaipur, Jaipur Division, Rajasthan",
+   "country": "India",
+   "date": "2025-01-03",
+   "originalFormat": "wav",
+   "originalRate": 44100,
+   "url": "https://xeno-canto.org/979546"
+  },
+  {
+   "xc": "979545",
+   "recordist": "David Darrell-Lambert",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "call",
+   "quality": "A",
+   "place": "Jaipur, Jaipur Division, Rajasthan",
+   "country": "India",
+   "date": "2025-01-03",
+   "originalFormat": "wav",
+   "originalRate": 44100,
+   "url": "https://xeno-canto.org/979545"
+  }
+ ],
+ "units": [
+  {
+   "file": "units/XC1028116_00.wav",
+   "xc": "1028116",
+   "snr": 23.6,
+   "durationMs": 345,
+   "attackMs": 42.8,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 6655.07,
+   "rootMidi": 116.03,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.441,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1028116_01.wav",
+   "xc": "1028116",
+   "snr": 23.3,
+   "durationMs": 165,
+   "attackMs": 51.8,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2375.76,
+   "rootMidi": 98.19,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.569,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1028116_02.wav",
+   "xc": "1028116",
+   "snr": 23.2,
+   "durationMs": 200,
+   "attackMs": 63.3,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2565.0,
+   "rootMidi": 99.52,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.458,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1028116_03.wav",
+   "xc": "1028116",
+   "snr": 22.9,
+   "durationMs": 200,
+   "attackMs": 40.6,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2375.0,
+   "rootMidi": 98.19,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.626,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1028116_04.wav",
+   "xc": "1028116",
+   "snr": 22.8,
+   "durationMs": 205,
+   "attackMs": 58.0,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2180.49,
+   "rootMidi": 96.71,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.47,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1028116_05.wav",
+   "xc": "1028116",
+   "snr": 22.8,
+   "durationMs": 140,
+   "attackMs": 28.1,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 7571.43,
+   "rootMidi": 118.26,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.803,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC979545_00.wav",
+   "xc": "979545",
+   "snr": 30.1,
+   "durationMs": 150,
+   "attackMs": 18.9,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2606.67,
+   "rootMidi": 99.8,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.871,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC979545_01.wav",
+   "xc": "979545",
+   "snr": 24.5,
+   "durationMs": 75,
+   "attackMs": 11.6,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 5120.0,
+   "rootMidi": 111.49,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.969,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC979545_02.wav",
+   "xc": "979545",
+   "snr": 24.4,
+   "durationMs": 135,
+   "attackMs": 16.4,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 3748.15,
+   "rootMidi": 106.09,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.91,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC979545_03.wav",
+   "xc": "979545",
+   "snr": 23.8,
+   "durationMs": 300,
+   "attackMs": 75.2,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 3533.33,
+   "rootMidi": 105.07,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.344,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC979545_04.wav",
+   "xc": "979545",
+   "snr": 23.7,
+   "durationMs": 420,
+   "attackMs": 172.3,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 4033.33,
+   "rootMidi": 107.36,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.206,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC979545_05.wav",
+   "xc": "979545",
+   "snr": 23.3,
+   "durationMs": 195,
+   "attackMs": 88.9,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 3984.62,
+   "rootMidi": 107.15,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.464,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  }
+ ],
+ "motif": {
+  "xc": "1028116",
+  "method": "pyin",
+  "notes": [
+   [
+    0.0,
+    0.07,
+    116,
+    0.8
+   ],
+   [
+    0.07,
+    0.11,
+    117,
+    0.8
+   ],
+   [
+    0.18,
+    0.16,
+    116,
+    0.8
+   ],
+   [
+    0.44,
+    0.1,
+    117,
+    0.8
+   ],
+   [
+    0.56,
+    0.1,
+    117,
+    0.8
+   ],
+   [
+    0.66,
+    0.1,
+    116,
+    0.8
+   ],
+   [
+    0.77,
+    0.05,
+    116,
+    0.8
+   ],
+   [
+    0.9,
+    0.06,
+    116,
+    0.8
+   ],
+   [
+    1.38,
+    0.06,
+    116,
+    0.8
+   ],
+   [
+    1.45,
+    0.96,
+    116,
+    0.8
+   ],
+   [
+    2.42,
+    0.23,
+    116,
+    0.8
+   ],
+   [
+    2.67,
+    0.1,
+    116,
+    0.8
+   ],
+   [
+    2.77,
+    0.04,
+    117,
+    0.8
+   ],
+   [
+    2.81,
+    0.08,
+    116,
+    0.8
+   ],
+   [
+    2.89,
+    0.04,
+    117,
+    0.8
+   ],
+   [
+    2.93,
+    0.04,
+    116,
+    0.8
+   ],
+   [
+    3.2,
+    1.04,
+    116,
+    0.8
+   ],
+   [
+    4.46,
+    0.1,
+    116,
+    0.8
+   ],
+   [
+    4.56,
+    0.04,
+    117,
+    0.8
+   ],
+   [
+    4.6,
+    0.09,
+    116,
+    0.8
+   ],
+   [
+    4.69,
+    0.04,
+    117,
+    0.8
+   ],
+   [
+    4.73,
+    0.09,
+    116,
+    0.8
+   ],
+   [
+    4.84,
+    0.11,
+    116,
+    0.8
+   ],
+   [
+    4.95,
+    0.09,
+    117,
+    0.8
+   ],
+   [
+    5.04,
+    0.22,
+    116,
+    0.8
+   ],
+   [
+    5.29,
+    0.1,
+    116,
+    0.8
+   ],
+   [
+    5.42,
+    0.1,
+    116,
+    0.8
+   ],
+   [
+    5.55,
+    0.14,
+    116,
+    0.8
+   ],
+   [
+    6.04,
+    0.18,
+    116,
+    0.8
+   ],
+   [
+    6.23,
+    0.84,
+    116,
+    0.8
+   ],
+   [
+    7.11,
+    0.35,
+    116,
+    0.8
+   ],
+   [
+    7.47,
+    0.1,
+    116,
+    0.8
+   ]
+  ]
+ },
+ "photo": {
+  "file": "photo.jpg",
+  "credit": "(c) Karthik, some rights reserved (CC BY-NC), uploaded by Karthik",
+  "license": "cc-by-nc",
+  "source": "https://www.inaturalist.org/photos/55685037",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jungle_babbler",
+  "inatTaxonId": 1289423,
+  "status": null
+ },
+ "roleScores": {
+  "percussion": 0.791,
+  "bass": 0.0,
+  "melody": 0.0,
+  "texture": 1.0
+ },
+ "suggestedRole": "percussion"
+}

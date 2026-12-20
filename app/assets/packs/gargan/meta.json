@@ -1,0 +1,427 @@
+{
+ "code": "gargan",
+ "common": "Garganey",
+ "scientific": "Spatula querquedula",
+ "family": "Ducks, Geese, and Waterfowl",
+ "familySci": "Anatidae",
+ "recentSightings": 1,
+ "recordings": [
+  {
+   "xc": "1134900",
+   "recordist": "Stanislas Wroza",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "call, song",
+   "quality": "A",
+   "place": "Kerkini Lake",
+   "country": "Greece",
+   "date": "2026-05-07",
+   "originalFormat": "wav",
+   "originalRate": 44100,
+   "url": "https://xeno-canto.org/1134900"
+  },
+  {
+   "xc": "1134899",
+   "recordist": "Stanislas Wroza",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "call, flight call",
+   "quality": "A",
+   "place": "Kerkini Lake",
+   "country": "Greece",
+   "date": "2026-05-07",
+   "originalFormat": "wav",
+   "originalRate": 44100,
+   "url": "https://xeno-canto.org/1134899"
+  },
+  {
+   "xc": "881235",
+   "recordist": "小菜鸟",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "nocturnal flight call",
+   "quality": "A",
+   "place": "海盐新四季农场",
+   "country": "China",
+   "date": "2024-03-10",
+   "originalFormat": "wav",
+   "originalRate": 44100,
+   "url": "https://xeno-canto.org/881235"
+  }
+ ],
+ "units": [
+  {
+   "file": "units/XC1134900_00.wav",
+   "xc": "1134900",
+   "snr": 20.9,
+   "durationMs": 165,
+   "attackMs": 31.6,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 4206.06,
+   "rootMidi": 108.08,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.744,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1134900_01.wav",
+   "xc": "1134900",
+   "snr": 20.5,
+   "durationMs": 220,
+   "attackMs": 13.4,
+   "flatness": 0.818,
+   "pitched": false,
+   "rootHz": 1913.64,
+   "rootMidi": 94.45,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.839,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 0.891
+   }
+  },
+  {
+   "file": "units/XC1134900_02.wav",
+   "xc": "1134900",
+   "snr": 18.4,
+   "durationMs": 195,
+   "attackMs": 116.1,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 1835.9,
+   "rootMidi": 93.73,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.464,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1134900_03.wav",
+   "xc": "1134900",
+   "snr": 18.1,
+   "durationMs": 380,
+   "attackMs": 126.1,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 3663.16,
+   "rootMidi": 105.69,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.252,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1134900_04.wav",
+   "xc": "1134900",
+   "snr": 18.1,
+   "durationMs": 50,
+   "attackMs": 18.5,
+   "flatness": 0.572,
+   "pitched": true,
+   "rootHz": 1972.06,
+   "rootMidi": 94.97,
+   "pitchSpreadCents": 24.2,
+   "roles": {
+    "percussion": 0.909,
+    "bass": 0.0,
+    "melody": 0.214,
+    "texture": 0.343
+   }
+  },
+  {
+   "file": "units/XC1134900_05.wav",
+   "xc": "1134900",
+   "snr": 17.6,
+   "durationMs": 715,
+   "attackMs": 43.9,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2713.29,
+   "rootMidi": 100.49,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.139,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1134899_00.wav",
+   "xc": "1134899",
+   "snr": 24.7,
+   "durationMs": 230,
+   "attackMs": 73.0,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2634.78,
+   "rootMidi": 99.99,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.424,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1134899_01.wav",
+   "xc": "1134899",
+   "snr": 21.0,
+   "durationMs": 280,
+   "attackMs": 215.4,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2560.71,
+   "rootMidi": 99.49,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.367,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1134899_02.wav",
+   "xc": "1134899",
+   "snr": 18.3,
+   "durationMs": 430,
+   "attackMs": 71.0,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 1788.37,
+   "rootMidi": 93.28,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.195,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1134899_03.wav",
+   "xc": "1134899",
+   "snr": 12.2,
+   "durationMs": 75,
+   "attackMs": 37.4,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2013.33,
+   "rootMidi": 95.33,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.746,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1134899_04.wav",
+   "xc": "1134899",
+   "snr": 11.8,
+   "durationMs": 50,
+   "attackMs": 23.2,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2000.0,
+   "rootMidi": 95.21,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.868,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1134899_05.wav",
+   "xc": "1134899",
+   "snr": 10.2,
+   "durationMs": 60,
+   "attackMs": 36.7,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2083.33,
+   "rootMidi": 95.92,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.752,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  }
+ ],
+ "motif": {
+  "xc": "1134900",
+  "method": "pyin",
+  "notes": [
+   [
+    3.45,
+    0.09,
+    95,
+    0.8
+   ],
+   [
+    3.54,
+    0.09,
+    94,
+    0.8
+   ],
+   [
+    3.91,
+    0.05,
+    98,
+    0.8
+   ],
+   [
+    4.16,
+    0.07,
+    94,
+    0.8
+   ],
+   [
+    4.25,
+    0.08,
+    94,
+    0.8
+   ],
+   [
+    4.56,
+    0.04,
+    92,
+    0.8
+   ],
+   [
+    4.6,
+    0.04,
+    93,
+    0.8
+   ],
+   [
+    5.24,
+    0.04,
+    95,
+    0.8
+   ],
+   [
+    5.62,
+    0.1,
+    93,
+    0.8
+   ],
+   [
+    5.77,
+    0.04,
+    92,
+    0.8
+   ],
+   [
+    5.84,
+    0.04,
+    95,
+    0.8
+   ],
+   [
+    5.95,
+    0.09,
+    82,
+    0.8
+   ],
+   [
+    6.04,
+    0.09,
+    81,
+    0.8
+   ],
+   [
+    6.29,
+    0.04,
+    82,
+    0.8
+   ],
+   [
+    6.39,
+    0.05,
+    81,
+    0.8
+   ],
+   [
+    6.44,
+    0.04,
+    80,
+    0.8
+   ],
+   [
+    6.55,
+    0.06,
+    82,
+    0.8
+   ],
+   [
+    6.69,
+    0.08,
+    94,
+    0.8
+   ],
+   [
+    6.92,
+    0.08,
+    94,
+    0.8
+   ],
+   [
+    7.25,
+    0.06,
+    94,
+    0.8
+   ],
+   [
+    7.43,
+    0.08,
+    95,
+    0.8
+   ],
+   [
+    7.51,
+    0.06,
+    94,
+    0.8
+   ],
+   [
+    7.64,
+    0.06,
+    94,
+    0.8
+   ]
+  ]
+ },
+ "photo": {
+  "file": "photo.jpg",
+  "credit": "(c) Ксения Соварцева, some rights reserved (CC BY-NC), uploaded by Ксения Соварцева",
+  "license": "cc-by-nc",
+  "source": "https://www.inaturalist.org/photos/188324274",
+  "wikipedia": "http://en.wikipedia.org/wiki/Garganey",
+  "inatTaxonId": 558429,
+  "status": null
+ },
+ "roleScores": {
+  "percussion": 0.81,
+  "bass": 0.0,
+  "melody": 0.036,
+  "texture": 1.0
+ },
+ "suggestedRole": "percussion"
+}

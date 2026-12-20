@@ -1,0 +1,313 @@
+{
+ "code": "bladro1",
+ "common": "Black Drongo",
+ "scientific": "Dicrurus macrocercus",
+ "family": "Drongos",
+ "familySci": "Dicruridae",
+ "recentSightings": 1,
+ "recordings": [
+  {
+   "xc": "1003190",
+   "recordist": "Ujjal Kishor De",
+   "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "call, song",
+   "quality": "A",
+   "place": "Ambedkar College, fatikroy, Unakoti, Tripura",
+   "country": "India",
+   "date": "2025-05-28",
+   "originalFormat": "wav",
+   "originalRate": 44100,
+   "url": "https://xeno-canto.org/1003190"
+  },
+  {
+   "xc": "754310",
+   "recordist": "Vikrant Prabhulkar",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "uncertain",
+   "quality": "A",
+   "place": "My House, Ranvi, Ratnagiri, Maharashtra",
+   "country": "India",
+   "date": "2022-09-04",
+   "originalFormat": "wav",
+   "originalRate": 44100,
+   "url": "https://xeno-canto.org/754310"
+  },
+  {
+   "xc": "1069298",
+   "recordist": "David Darrell-Lambert",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "call",
+   "quality": "A",
+   "place": "Bang Khaem (near  Nakhon Pathom), Mueang Nakhon Pathom District, Nakhon Pathom",
+   "country": "Thailand",
+   "date": "2024-11-07",
+   "originalFormat": "wav",
+   "originalRate": 48000,
+   "url": "https://xeno-canto.org/1069298"
+  }
+ ],
+ "units": [
+  {
+   "file": "units/XC1003190_00.wav",
+   "xc": "1003190",
+   "snr": 47.7,
+   "durationMs": 570,
+   "attackMs": 30.7,
+   "flatness": 0.0,
+   "pitched": true,
+   "rootHz": 2693.91,
+   "rootMidi": 100.37,
+   "pitchSpreadCents": 83.8,
+   "roles": {
+    "percussion": 0.288,
+    "bass": 0.0,
+    "melody": 0.953,
+    "texture": 0.0
+   }
+  },
+  {
+   "file": "units/XC1003190_01.wav",
+   "xc": "1003190",
+   "snr": 47.1,
+   "durationMs": 325,
+   "attackMs": 36.8,
+   "flatness": 0.0,
+   "pitched": true,
+   "rootHz": 3023.81,
+   "rootMidi": 102.37,
+   "pitchSpreadCents": 41.5,
+   "roles": {
+    "percussion": 0.516,
+    "bass": 0.0,
+    "melody": 0.883,
+    "texture": 0.0
+   }
+  },
+  {
+   "file": "units/XC1003190_02.wav",
+   "xc": "1003190",
+   "snr": 47.0,
+   "durationMs": 580,
+   "attackMs": 335.1,
+   "flatness": 0.0,
+   "pitched": true,
+   "rootHz": 2887.26,
+   "rootMidi": 101.57,
+   "pitchSpreadCents": 143.0,
+   "roles": {
+    "percussion": 0.023,
+    "bass": 0.0,
+    "melody": 0.841,
+    "texture": 0.0
+   }
+  },
+  {
+   "file": "units/XC1003190_03.wav",
+   "xc": "1003190",
+   "snr": 45.8,
+   "durationMs": 330,
+   "attackMs": 88.2,
+   "flatness": 0.0,
+   "pitched": true,
+   "rootHz": 2997.74,
+   "rootMidi": 102.22,
+   "pitchSpreadCents": 106.2,
+   "roles": {
+    "percussion": 0.309,
+    "bass": 0.0,
+    "melody": 0.846,
+    "texture": 0.0
+   }
+  },
+  {
+   "file": "units/XC1003190_04.wav",
+   "xc": "1003190",
+   "snr": 45.5,
+   "durationMs": 260,
+   "attackMs": 50.1,
+   "flatness": 0.0,
+   "pitched": true,
+   "rootHz": 2693.91,
+   "rootMidi": 100.37,
+   "pitchSpreadCents": 85.0,
+   "roles": {
+    "percussion": 0.475,
+    "bass": 0.0,
+    "melody": 0.774,
+    "texture": 0.0
+   }
+  },
+  {
+   "file": "units/XC1003190_05.wav",
+   "xc": "1003190",
+   "snr": 45.3,
+   "durationMs": 295,
+   "attackMs": 89.7,
+   "flatness": 0.0,
+   "pitched": true,
+   "rootHz": 2954.75,
+   "rootMidi": 101.97,
+   "pitchSpreadCents": 105.8,
+   "roles": {
+    "percussion": 0.349,
+    "bass": 0.0,
+    "melody": 0.794,
+    "texture": 0.0
+   }
+  },
+  {
+   "file": "units/XC754310_00.wav",
+   "xc": "754310",
+   "snr": 37.4,
+   "durationMs": 1290,
+   "attackMs": 608.8,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 3749.61,
+   "rootMidi": 106.09,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC754310_01.wav",
+   "xc": "754310",
+   "snr": 35.8,
+   "durationMs": 805,
+   "attackMs": 315.7,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 4101.86,
+   "rootMidi": 107.65,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC754310_02.wav",
+   "xc": "754310",
+   "snr": 35.4,
+   "durationMs": 995,
+   "attackMs": 148.3,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 4105.53,
+   "rootMidi": 107.66,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC754310_03.wav",
+   "xc": "754310",
+   "snr": 35.3,
+   "durationMs": 1280,
+   "attackMs": 465.9,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 4164.06,
+   "rootMidi": 107.91,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC754310_04.wav",
+   "xc": "754310",
+   "snr": 35.0,
+   "durationMs": 1050,
+   "attackMs": 584.4,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 3600.0,
+   "rootMidi": 105.39,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC754310_05.wav",
+   "xc": "754310",
+   "snr": 34.9,
+   "durationMs": 1060,
+   "attackMs": 841.6,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 3736.79,
+   "rootMidi": 106.03,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  }
+ ],
+ "motif": {
+  "xc": "1003190",
+  "method": "basic-pitch",
+  "notes": [
+   [
+    0.987,
+    0.29,
+    101,
+    0.4
+   ],
+   [
+    1.289,
+    0.093,
+    101,
+    0.55
+   ],
+   [
+    5.03,
+    0.081,
+    101,
+    0.34
+   ],
+   [
+    5.308,
+    0.104,
+    101,
+    0.5
+   ]
+  ]
+ },
+ "photo": {
+  "file": "photo.jpg",
+  "credit": "(c) Sunny Joseph, some rights reserved (CC BY), uploaded by Sunny Joseph",
+  "license": "cc-by",
+  "source": "https://www.inaturalist.org/photos/252101114",
+  "wikipedia": "http://en.wikipedia.org/wiki/Black_drongo",
+  "inatTaxonId": 8277,
+  "status": null
+ },
+ "roleScores": {
+  "percussion": 0.327,
+  "bass": 0.0,
+  "melody": 0.849,
+  "texture": 1.0
+ },
+ "suggestedRole": "melody"
+}

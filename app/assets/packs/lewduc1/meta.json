@@ -1,0 +1,475 @@
+{
+ "code": "lewduc1",
+ "common": "Lesser Whistling-Duck",
+ "scientific": "Dendrocygna javanica",
+ "family": "Ducks, Geese, and Waterfowl",
+ "familySci": "Anatidae",
+ "recentSightings": 1,
+ "recordings": [
+  {
+   "xc": "1069307",
+   "recordist": "David Darrell-Lambert",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "flight call",
+   "quality": "A",
+   "place": "Bang Khaem (near  Nakhon Pathom), Mueang Nakhon Pathom District, Nakhon Pathom",
+   "country": "Thailand",
+   "date": "2024-11-07",
+   "originalFormat": "wav",
+   "originalRate": 48000,
+   "url": "https://xeno-canto.org/1069307"
+  },
+  {
+   "xc": "1051833",
+   "recordist": "Ujjal Kishor De",
+   "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "song, subsong",
+   "quality": "A",
+   "place": "Ambedkar College, fatikroy, Unakoti, Tripura",
+   "country": "India",
+   "date": "2025-11-01",
+   "originalFormat": "wav",
+   "originalRate": 44100,
+   "url": "https://xeno-canto.org/1051833"
+  },
+  {
+   "xc": "950068",
+   "recordist": "David Darrell-Lambert",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "flight call",
+   "quality": "A",
+   "place": "Bang Khaem (near  Nakhon Pathom), Amphoe Mueang Nakhon Pathom, Chang Wat Nakhon Pathom",
+   "country": "Thailand",
+   "date": "2024-11-07",
+   "originalFormat": "wav",
+   "originalRate": 48000,
+   "url": "https://xeno-canto.org/950068"
+  }
+ ],
+ "units": [
+  {
+   "file": "units/XC1069307_00.wav",
+   "xc": "1069307",
+   "snr": 34.5,
+   "durationMs": 240,
+   "attackMs": 95.5,
+   "flatness": 0.922,
+   "pitched": false,
+   "rootHz": 5308.33,
+   "rootMidi": 112.11,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.413,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 0.953
+   }
+  },
+  {
+   "file": "units/XC1069307_01.wav",
+   "xc": "1069307",
+   "snr": 31.5,
+   "durationMs": 370,
+   "attackMs": 31.9,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 5067.57,
+   "rootMidi": 111.31,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.507,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1069307_02.wav",
+   "xc": "1069307",
+   "snr": 28.9,
+   "durationMs": 660,
+   "attackMs": 417.6,
+   "flatness": 0.289,
+   "pitched": true,
+   "rootHz": 1308.61,
+   "rootMidi": 87.87,
+   "pitchSpreadCents": 888.4,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.123,
+    "melody": 0.0,
+    "texture": 0.567
+   }
+  },
+  {
+   "file": "units/XC1069307_03.wav",
+   "xc": "1069307",
+   "snr": 28.5,
+   "durationMs": 340,
+   "attackMs": 97.8,
+   "flatness": 0.333,
+   "pitched": true,
+   "rootHz": 4690.37,
+   "rootMidi": 109.97,
+   "pitchSpreadCents": 212.2,
+   "roles": {
+    "percussion": 0.298,
+    "bass": 0.0,
+    "melody": 0.451,
+    "texture": 0.233
+   }
+  },
+  {
+   "file": "units/XC1069307_04.wav",
+   "xc": "1069307",
+   "snr": 26.2,
+   "durationMs": 315,
+   "attackMs": 42.0,
+   "flatness": 0.703,
+   "pitched": true,
+   "rootHz": 4690.37,
+   "rootMidi": 109.97,
+   "pitchSpreadCents": 169.6,
+   "roles": {
+    "percussion": 0.482,
+    "bass": 0.0,
+    "melody": 0.213,
+    "texture": 0.432
+   }
+  },
+  {
+   "file": "units/XC1069307_05.wav",
+   "xc": "1069307",
+   "snr": 24.2,
+   "durationMs": 580,
+   "attackMs": 56.6,
+   "flatness": 0.574,
+   "pitched": true,
+   "rootHz": 4326.0,
+   "rootMidi": 108.57,
+   "pitchSpreadCents": 1172.0,
+   "roles": {
+    "percussion": 0.052,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 0.744
+   }
+  },
+  {
+   "file": "units/XC1051833_00.wav",
+   "xc": "1051833",
+   "snr": 36.1,
+   "durationMs": 1040,
+   "attackMs": 790.8,
+   "flatness": 0.964,
+   "pitched": false,
+   "rootHz": 2876.92,
+   "rootMidi": 101.51,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 0.978
+   }
+  },
+  {
+   "file": "units/XC1051833_01.wav",
+   "xc": "1051833",
+   "snr": 35.5,
+   "durationMs": 575,
+   "attackMs": 432.5,
+   "flatness": 0.533,
+   "pitched": true,
+   "rootHz": 3493.57,
+   "rootMidi": 104.87,
+   "pitchSpreadCents": 248.0,
+   "roles": {
+    "percussion": 0.029,
+    "bass": 0.0,
+    "melody": 0.303,
+    "texture": 0.372
+   }
+  },
+  {
+   "file": "units/XC1051833_02.wav",
+   "xc": "1051833",
+   "snr": 34.5,
+   "durationMs": 555,
+   "attackMs": 269.6,
+   "flatness": 0.592,
+   "pitched": true,
+   "rootHz": 3394.11,
+   "rootMidi": 104.37,
+   "pitchSpreadCents": 142.2,
+   "roles": {
+    "percussion": 0.052,
+    "bass": 0.0,
+    "melody": 0.346,
+    "texture": 0.355
+   }
+  },
+  {
+   "file": "units/XC1051833_03.wav",
+   "xc": "1051833",
+   "snr": 32.7,
+   "durationMs": 390,
+   "attackMs": 66.8,
+   "flatness": 0.814,
+   "pitched": false,
+   "rootHz": 2938.46,
+   "rootMidi": 101.87,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.241,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 0.888
+   }
+  },
+  {
+   "file": "units/XC1051833_04.wav",
+   "xc": "1051833",
+   "snr": 32.3,
+   "durationMs": 270,
+   "attackMs": 55.5,
+   "flatness": 0.371,
+   "pitched": true,
+   "rootHz": 3854.03,
+   "rootMidi": 106.57,
+   "pitchSpreadCents": 342.8,
+   "roles": {
+    "percussion": 0.417,
+    "bass": 0.0,
+    "melody": 0.248,
+    "texture": 0.325
+   }
+  },
+  {
+   "file": "units/XC1051833_05.wav",
+   "xc": "1051833",
+   "snr": 31.6,
+   "durationMs": 1165,
+   "attackMs": 645.9,
+   "flatness": 0.749,
+   "pitched": true,
+   "rootHz": 4036.3,
+   "rootMidi": 107.37,
+   "pitchSpreadCents": 574.3,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.01,
+    "texture": 0.676
+   }
+  },
+  {
+   "file": "units/XC950068_00.wav",
+   "xc": "950068",
+   "snr": 28.0,
+   "durationMs": 380,
+   "attackMs": 49.2,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 5136.84,
+   "rootMidi": 111.54,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.346,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC950068_01.wav",
+   "xc": "950068",
+   "snr": 27.8,
+   "durationMs": 480,
+   "attackMs": 34.4,
+   "flatness": 0.436,
+   "pitched": true,
+   "rootHz": 4800.0,
+   "rootMidi": 110.37,
+   "pitchSpreadCents": 203.9,
+   "roles": {
+    "percussion": 0.359,
+    "bass": 0.0,
+    "melody": 0.421,
+    "texture": 0.29
+   }
+  },
+  {
+   "file": "units/XC950068_02.wav",
+   "xc": "950068",
+   "snr": 25.9,
+   "durationMs": 1140,
+   "attackMs": 988.3,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 4235.09,
+   "rootMidi": 108.2,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC950068_03.wav",
+   "xc": "950068",
+   "snr": 23.5,
+   "durationMs": 390,
+   "attackMs": 135.0,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 4530.77,
+   "rootMidi": 109.37,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.241,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC950068_04.wav",
+   "xc": "950068",
+   "snr": 22.5,
+   "durationMs": 280,
+   "attackMs": 58.2,
+   "flatness": 0.485,
+   "pitched": true,
+   "rootHz": 5174.31,
+   "rootMidi": 111.67,
+   "pitchSpreadCents": 77.4,
+   "roles": {
+    "percussion": 0.382,
+    "bass": 0.0,
+    "melody": 0.418,
+    "texture": 0.291
+   }
+  },
+  {
+   "file": "units/XC950068_05.wav",
+   "xc": "950068",
+   "snr": 21.9,
+   "durationMs": 285,
+   "attackMs": 88.3,
+   "flatness": 0.921,
+   "pitched": false,
+   "rootHz": 3364.91,
+   "rootMidi": 104.22,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.361,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 0.953
+   }
+  }
+ ],
+ "motif": {
+  "xc": "1069307",
+  "method": "pyin",
+  "notes": [
+   [
+    3.55,
+    0.08,
+    103,
+    0.8
+   ],
+   [
+    3.94,
+    0.1,
+    103,
+    0.8
+   ],
+   [
+    4.04,
+    0.05,
+    102,
+    0.8
+   ],
+   [
+    4.46,
+    0.04,
+    111,
+    0.8
+   ],
+   [
+    4.52,
+    0.08,
+    110,
+    0.8
+   ],
+   [
+    4.6,
+    0.05,
+    111,
+    0.8
+   ],
+   [
+    5.37,
+    0.12,
+    110,
+    0.8
+   ],
+   [
+    6.2,
+    0.08,
+    110,
+    0.8
+   ],
+   [
+    6.51,
+    0.08,
+    88,
+    0.8
+   ],
+   [
+    6.99,
+    0.04,
+    110,
+    0.8
+   ],
+   [
+    7.08,
+    0.04,
+    110,
+    0.8
+   ],
+   [
+    7.62,
+    0.05,
+    109,
+    0.8
+   ],
+   [
+    7.67,
+    0.04,
+    110,
+    0.8
+   ]
+  ]
+ },
+ "photo": {
+  "file": "photo.jpg",
+  "credit": "(c) Saurabh Agrawal, some rights reserved (CC BY-NC), uploaded by Saurabh Agrawal",
+  "license": "cc-by-nc",
+  "source": "https://www.inaturalist.org/photos/9952794",
+  "wikipedia": "http://en.wikipedia.org/wiki/Lesser_whistling_duck",
+  "inatTaxonId": 6891,
+  "status": null
+ },
+ "roleScores": {
+  "percussion": 0.396,
+  "bass": 0.014,
+  "melody": 0.268,
+  "texture": 0.946
+ },
+ "suggestedRole": "texture"
+}

@@ -1,0 +1,355 @@
+{
+ "code": "laudov1",
+ "common": "Laughing Dove",
+ "scientific": "Spilopelia senegalensis",
+ "family": "Pigeons and Doves",
+ "familySci": "Columbidae",
+ "recentSightings": 1,
+ "recordings": [
+  {
+   "xc": "1100559",
+   "recordist": "Sathyan Meppayur",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "call",
+   "quality": "A",
+   "place": "Chinnar Wildlife Sanctuary area, Idukki, Kerala",
+   "country": "India",
+   "date": "2026-01-08",
+   "originalFormat": "wav",
+   "originalRate": 48000,
+   "url": "https://xeno-canto.org/1100559"
+  },
+  {
+   "xc": "1183962",
+   "recordist": "African Bioacoustics Community",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "song",
+   "quality": "A",
+   "place": "City of Cape Town (near  Cape Town), City of Cape Town Metropolitan Municipality, Western Cape",
+   "country": "South Africa",
+   "date": "2026-10-06",
+   "originalFormat": "wav",
+   "originalRate": 48000,
+   "url": "https://xeno-canto.org/1183962"
+  },
+  {
+   "xc": "1182203",
+   "recordist": "David Darrell-Lambert",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "song",
+   "quality": "A",
+   "place": "Jumeirah Village Triangle, Dubai",
+   "country": "United Arab Emirates",
+   "date": "2026-09-24",
+   "originalFormat": "wav",
+   "originalRate": 48000,
+   "url": "https://xeno-canto.org/1182203"
+  }
+ ],
+ "units": [
+  {
+   "file": "units/XC1100559_00.wav",
+   "xc": "1100559",
+   "snr": 44.7,
+   "durationMs": 690,
+   "attackMs": 30.6,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 323.19,
+   "rootMidi": 63.66,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.254,
+    "bass": 0.6,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1100559_01.wav",
+   "xc": "1100559",
+   "snr": 13.2,
+   "durationMs": 140,
+   "attackMs": 48.9,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 800.0,
+   "rootMidi": 79.35,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.623,
+    "bass": 0.424,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1183962_00.wav",
+   "xc": "1183962",
+   "snr": 23.2,
+   "durationMs": 325,
+   "attackMs": 42.2,
+   "flatness": 0.763,
+   "pitched": true,
+   "rootHz": 648.66,
+   "rootMidi": 75.72,
+   "pitchSpreadCents": 220.0,
+   "roles": {
+    "percussion": 0.469,
+    "bass": 0.616,
+    "melody": 0.083,
+    "texture": 0.495
+   }
+  },
+  {
+   "file": "units/XC1183962_01.wav",
+   "xc": "1183962",
+   "snr": 23.1,
+   "durationMs": 155,
+   "attackMs": 49.4,
+   "flatness": 0.706,
+   "pitched": true,
+   "rootHz": 658.09,
+   "rootMidi": 75.97,
+   "pitchSpreadCents": 83.9,
+   "roles": {
+    "percussion": 0.602,
+    "bass": 0.649,
+    "melody": 0.099,
+    "texture": 0.424
+   }
+  },
+  {
+   "file": "units/XC1183962_02.wav",
+   "xc": "1183962",
+   "snr": 23.0,
+   "durationMs": 385,
+   "attackMs": 90.3,
+   "flatness": 0.884,
+   "pitched": false,
+   "rootHz": 667.53,
+   "rootMidi": 76.22,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.246,
+    "bass": 0.535,
+    "melody": 0.0,
+    "texture": 0.93
+   }
+  },
+  {
+   "file": "units/XC1183962_03.wav",
+   "xc": "1183962",
+   "snr": 23.0,
+   "durationMs": 165,
+   "attackMs": 53.1,
+   "flatness": 0.937,
+   "pitched": false,
+   "rootHz": 666.67,
+   "rootMidi": 76.19,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.558,
+    "bass": 0.536,
+    "melody": 0.0,
+    "texture": 0.962
+   }
+  },
+  {
+   "file": "units/XC1183962_04.wav",
+   "xc": "1183962",
+   "snr": 22.9,
+   "durationMs": 170,
+   "attackMs": 61.5,
+   "flatness": 0.854,
+   "pitched": false,
+   "rootHz": 664.71,
+   "rootMidi": 76.14,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.493,
+    "bass": 0.537,
+    "melody": 0.0,
+    "texture": 0.912
+   }
+  },
+  {
+   "file": "units/XC1183962_05.wav",
+   "xc": "1183962",
+   "snr": 22.9,
+   "durationMs": 165,
+   "attackMs": 55.3,
+   "flatness": 0.907,
+   "pitched": false,
+   "rootHz": 684.85,
+   "rootMidi": 76.66,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.539,
+    "bass": 0.519,
+    "melody": 0.0,
+    "texture": 0.944
+   }
+  },
+  {
+   "file": "units/XC1182203_00.wav",
+   "xc": "1182203",
+   "snr": 18.2,
+   "durationMs": 210,
+   "attackMs": 118.8,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 738.1,
+   "rootMidi": 77.96,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.447,
+    "bass": 0.473,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1182203_01.wav",
+   "xc": "1182203",
+   "snr": 17.4,
+   "durationMs": 140,
+   "attackMs": 75.6,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 707.14,
+   "rootMidi": 77.21,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.527,
+    "bass": 0.499,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1182203_02.wav",
+   "xc": "1182203",
+   "snr": 16.5,
+   "durationMs": 145,
+   "attackMs": 59.6,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 710.34,
+   "rootMidi": 77.29,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.525,
+    "bass": 0.497,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1182203_03.wav",
+   "xc": "1182203",
+   "snr": 16.3,
+   "durationMs": 130,
+   "attackMs": 74.2,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 4184.62,
+   "rootMidi": 107.99,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.539,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1182203_04.wav",
+   "xc": "1182203",
+   "snr": 16.3,
+   "durationMs": 90,
+   "attackMs": 57.1,
+   "flatness": 0.925,
+   "pitched": false,
+   "rootHz": 700.0,
+   "rootMidi": 77.04,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.575,
+    "bass": 0.506,
+    "melody": 0.0,
+    "texture": 0.955
+   }
+  },
+  {
+   "file": "units/XC1182203_05.wav",
+   "xc": "1182203",
+   "snr": 15.9,
+   "durationMs": 165,
+   "attackMs": 75.1,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 648.48,
+   "rootMidi": 75.71,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.498,
+    "bass": 0.552,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  }
+ ],
+ "motif": {
+  "xc": "1100559",
+  "method": "pyin",
+  "notes": [
+   [
+    1.37,
+    0.1,
+    64,
+    0.8
+   ],
+   [
+    1.52,
+    0.05,
+    73,
+    0.8
+   ],
+   [
+    1.58,
+    0.05,
+    70,
+    0.8
+   ],
+   [
+    1.76,
+    0.06,
+    66,
+    0.8
+   ],
+   [
+    1.97,
+    0.05,
+    66,
+    0.8
+   ]
+  ]
+ },
+ "photo": {
+  "file": "photo.jpg",
+  "credit": "(c) Nik Borrow, some rights reserved (CC BY-NC)",
+  "license": "cc-by-nc",
+  "source": "https://www.inaturalist.org/photos/2951884",
+  "wikipedia": "https://en.wikipedia.org/wiki/Laughing_dove",
+  "inatTaxonId": 1455922,
+  "status": null
+ },
+ "roleScores": {
+  "percussion": 0.566,
+  "bass": 0.575,
+  "melody": 0.026,
+  "texture": 1.0
+ },
+ "suggestedRole": "texture"
+}

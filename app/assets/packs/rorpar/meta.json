@@ -1,0 +1,439 @@
+{
+ "code": "rorpar",
+ "common": "Rose-ringed Parakeet",
+ "scientific": "Psittacula krameri",
+ "family": "Old World Parrots",
+ "familySci": "Psittaculidae",
+ "recentSightings": 1,
+ "recordings": [
+  {
+   "xc": "1043627",
+   "recordist": "Ujjal Kishor De",
+   "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "call, nocturnal flight call",
+   "quality": "A",
+   "place": "Unakoti (near  Kumarghat), Tripura",
+   "country": "India",
+   "date": "2025-09-28",
+   "originalFormat": "wav",
+   "originalRate": 44100,
+   "url": "https://xeno-canto.org/1043627"
+  },
+  {
+   "xc": "1105526",
+   "recordist": "David Darrell-Lambert",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "song",
+   "quality": "A",
+   "place": "Big Wood, London",
+   "country": "United Kingdom",
+   "date": "2026-04-25",
+   "originalFormat": "wav",
+   "originalRate": 48000,
+   "url": "https://xeno-canto.org/1105526"
+  },
+  {
+   "xc": "1105525",
+   "recordist": "David Darrell-Lambert",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "call",
+   "quality": "A",
+   "place": "Big Wood, London",
+   "country": "United Kingdom",
+   "date": "2026-04-25",
+   "originalFormat": "wav",
+   "originalRate": 48000,
+   "url": "https://xeno-canto.org/1105525"
+  }
+ ],
+ "units": [
+  {
+   "file": "units/XC1043627_00.wav",
+   "xc": "1043627",
+   "snr": 29.8,
+   "durationMs": 1245,
+   "attackMs": 101.8,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 3632.93,
+   "rootMidi": 105.55,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1043627_01.wav",
+   "xc": "1043627",
+   "snr": 29.1,
+   "durationMs": 405,
+   "attackMs": 127.1,
+   "flatness": 0.578,
+   "pitched": true,
+   "rootHz": 3473.45,
+   "rootMidi": 104.77,
+   "pitchSpreadCents": 208.7,
+   "roles": {
+    "percussion": 0.223,
+    "bass": 0.0,
+    "melody": 0.317,
+    "texture": 0.378
+   }
+  },
+  {
+   "file": "units/XC1043627_02.wav",
+   "xc": "1043627",
+   "snr": 28.0,
+   "durationMs": 755,
+   "attackMs": 97.8,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 3698.01,
+   "rootMidi": 105.85,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1043627_03.wav",
+   "xc": "1043627",
+   "snr": 27.4,
+   "durationMs": 880,
+   "attackMs": 270.9,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 4237.5,
+   "rootMidi": 108.21,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1043627_04.wav",
+   "xc": "1043627",
+   "snr": 27.2,
+   "durationMs": 650,
+   "attackMs": 75.1,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 3372.31,
+   "rootMidi": 104.26,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1043627_05.wav",
+   "xc": "1043627",
+   "snr": 26.5,
+   "durationMs": 1250,
+   "attackMs": 525.5,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 324.0,
+   "rootMidi": 63.7,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.6,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1105526_00.wav",
+   "xc": "1105526",
+   "snr": 26.9,
+   "durationMs": 550,
+   "attackMs": 87.1,
+   "flatness": 0.888,
+   "pitched": false,
+   "rootHz": 2647.27,
+   "rootMidi": 100.07,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.057,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 0.933
+   }
+  },
+  {
+   "file": "units/XC1105526_01.wav",
+   "xc": "1105526",
+   "snr": 25.4,
+   "durationMs": 470,
+   "attackMs": 197.7,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 4151.06,
+   "rootMidi": 107.85,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.149,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1105526_02.wav",
+   "xc": "1105526",
+   "snr": 24.8,
+   "durationMs": 375,
+   "attackMs": 199.9,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 4218.67,
+   "rootMidi": 108.13,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.258,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1105526_03.wav",
+   "xc": "1105526",
+   "snr": 24.6,
+   "durationMs": 455,
+   "attackMs": 65.2,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 4375.82,
+   "rootMidi": 108.77,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.166,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1105526_04.wav",
+   "xc": "1105526",
+   "snr": 23.6,
+   "durationMs": 305,
+   "attackMs": 176.3,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 3154.1,
+   "rootMidi": 103.1,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.338,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1105526_05.wav",
+   "xc": "1105526",
+   "snr": 23.5,
+   "durationMs": 790,
+   "attackMs": 737.7,
+   "flatness": 0.95,
+   "pitched": false,
+   "rootHz": 2105.06,
+   "rootMidi": 96.1,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 0.97
+   }
+  },
+  {
+   "file": "units/XC1105525_00.wav",
+   "xc": "1105525",
+   "snr": 16.2,
+   "durationMs": 220,
+   "attackMs": 69.3,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 4054.55,
+   "rootMidi": 107.45,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.435,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1105525_01.wav",
+   "xc": "1105525",
+   "snr": 15.9,
+   "durationMs": 290,
+   "attackMs": 63.8,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 3375.86,
+   "rootMidi": 104.28,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.355,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1105525_02.wav",
+   "xc": "1105525",
+   "snr": 14.1,
+   "durationMs": 210,
+   "attackMs": 79.6,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 3523.81,
+   "rootMidi": 105.02,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.447,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1105525_03.wav",
+   "xc": "1105525",
+   "snr": 13.8,
+   "durationMs": 355,
+   "attackMs": 103.2,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 4135.21,
+   "rootMidi": 107.79,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.281,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1105525_04.wav",
+   "xc": "1105525",
+   "snr": 12.9,
+   "durationMs": 370,
+   "attackMs": 55.6,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 4391.89,
+   "rootMidi": 108.83,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.302,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1105525_05.wav",
+   "xc": "1105525",
+   "snr": 11.7,
+   "durationMs": 280,
+   "attackMs": 55.5,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 3542.86,
+   "rootMidi": 105.11,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.406,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  }
+ ],
+ "motif": {
+  "xc": "1043627",
+  "method": "basic-pitch",
+  "notes": [
+   [
+    1.347,
+    0.081,
+    73,
+    0.37
+   ],
+   [
+    1.765,
+    0.151,
+    66,
+    0.28
+   ],
+   [
+    1.776,
+    0.174,
+    73,
+    0.33
+   ],
+   [
+    2.602,
+    0.255,
+    64,
+    0.39
+   ],
+   [
+    2.637,
+    0.221,
+    71,
+    0.34
+   ],
+   [
+    3.02,
+    0.093,
+    64,
+    0.39
+   ],
+   [
+    7.608,
+    0.081,
+    73,
+    0.36
+   ]
+  ]
+ },
+ "photo": {
+  "file": "photo.jpg",
+  "credit": "(c) Mousam Ray, some rights reserved (CC BY-NC), uploaded by Mousam Ray",
+  "license": "cc-by-nc",
+  "source": "https://www.inaturalist.org/photos/2035460",
+  "wikipedia": "http://en.wikipedia.org/wiki/Rose-ringed_parakeet",
+  "inatTaxonId": 18911,
+  "status": null
+ },
+ "roleScores": {
+  "percussion": 0.338,
+  "bass": 0.067,
+  "melody": 0.035,
+  "texture": 1.0
+ },
+ "suggestedRole": "texture"
+}

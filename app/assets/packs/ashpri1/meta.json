@@ -1,0 +1,427 @@
+{
+ "code": "ashpri1",
+ "common": "Ashy Prinia",
+ "scientific": "Prinia socialis",
+ "family": "Cisticolas and Allies",
+ "familySci": "Cisticolidae",
+ "recentSightings": 1,
+ "recordings": [
+  {
+   "xc": "754290",
+   "recordist": "Vikrant Prabhulkar",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "call",
+   "quality": "A",
+   "place": "Sahyadri Conservation & Research Organization, Shirgaon",
+   "country": "India",
+   "date": "2022-09-25",
+   "originalFormat": "wav",
+   "originalRate": 44100,
+   "url": "https://xeno-canto.org/754290"
+  },
+  {
+   "xc": "754292",
+   "recordist": "Vikrant Prabhulkar",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "song",
+   "quality": "A",
+   "place": "Sahyadri Conservation & Research Organization, Shirgaon",
+   "country": "India",
+   "date": "2022-09-23",
+   "originalFormat": "wav",
+   "originalRate": 44100,
+   "url": "https://xeno-canto.org/754292"
+  },
+  {
+   "xc": "872783",
+   "recordist": "Jairam Vijayan",
+   "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "aberrant, duet, song",
+   "quality": "A",
+   "place": "Payyavoor, Kannur, Kerala",
+   "country": "India",
+   "date": "2024-02-12",
+   "originalFormat": "mp3",
+   "originalRate": 48000,
+   "url": "https://xeno-canto.org/872783"
+  }
+ ],
+ "units": [
+  {
+   "file": "units/XC754290_00.wav",
+   "xc": "754290",
+   "snr": 29.1,
+   "durationMs": 915,
+   "attackMs": 492.0,
+   "flatness": 0.722,
+   "pitched": true,
+   "rootHz": 3616.77,
+   "rootMidi": 105.47,
+   "pitchSpreadCents": 47.8,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.244,
+    "texture": 0.433
+   }
+  },
+  {
+   "file": "units/XC754290_01.wav",
+   "xc": "754290",
+   "snr": 28.9,
+   "durationMs": 100,
+   "attackMs": 20.4,
+   "flatness": 0.156,
+   "pitched": true,
+   "rootHz": 3798.79,
+   "rootMidi": 106.32,
+   "pitchSpreadCents": 31.0,
+   "roles": {
+    "percussion": 0.893,
+    "bass": 0.0,
+    "melody": 0.448,
+    "texture": 0.094
+   }
+  },
+  {
+   "file": "units/XC754290_02.wav",
+   "xc": "754290",
+   "snr": 28.0,
+   "durationMs": 95,
+   "attackMs": 22.8,
+   "flatness": 0.324,
+   "pitched": true,
+   "rootHz": 3766.0,
+   "rootMidi": 106.17,
+   "pitchSpreadCents": 18.6,
+   "roles": {
+    "percussion": 0.872,
+    "bass": 0.0,
+    "melody": 0.354,
+    "texture": 0.194
+   }
+  },
+  {
+   "file": "units/XC754290_03.wav",
+   "xc": "754290",
+   "snr": 27.7,
+   "durationMs": 890,
+   "attackMs": 315.0,
+   "flatness": 0.563,
+   "pitched": true,
+   "rootHz": 3766.0,
+   "rootMidi": 106.17,
+   "pitchSpreadCents": 36.5,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.386,
+    "texture": 0.338
+   }
+  },
+  {
+   "file": "units/XC754290_04.wav",
+   "xc": "754290",
+   "snr": 27.2,
+   "durationMs": 675,
+   "attackMs": 447.1,
+   "flatness": 0.799,
+   "pitched": true,
+   "rootHz": 3658.79,
+   "rootMidi": 105.67,
+   "pitchSpreadCents": 57.6,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.188,
+    "texture": 0.479
+   }
+  },
+  {
+   "file": "units/XC754290_05.wav",
+   "xc": "754290",
+   "snr": 26.1,
+   "durationMs": 100,
+   "attackMs": 41.6,
+   "flatness": 0.403,
+   "pitched": true,
+   "rootHz": 3820.8,
+   "rootMidi": 106.42,
+   "pitchSpreadCents": 47.9,
+   "roles": {
+    "percussion": 0.709,
+    "bass": 0.0,
+    "melody": 0.317,
+    "texture": 0.242
+   }
+  },
+  {
+   "file": "units/XC754292_00.wav",
+   "xc": "754292",
+   "snr": 38.9,
+   "durationMs": 435,
+   "attackMs": 84.6,
+   "flatness": 0.834,
+   "pitched": false,
+   "rootHz": 4234.48,
+   "rootMidi": 108.2,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.189,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 0.9
+   }
+  },
+  {
+   "file": "units/XC754292_01.wav",
+   "xc": "754292",
+   "snr": 38.3,
+   "durationMs": 490,
+   "attackMs": 389.0,
+   "flatness": 0.868,
+   "pitched": false,
+   "rootHz": 4189.8,
+   "rootMidi": 108.02,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.126,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 0.921
+   }
+  },
+  {
+   "file": "units/XC754292_02.wav",
+   "xc": "754292",
+   "snr": 38.2,
+   "durationMs": 490,
+   "attackMs": 85.7,
+   "flatness": 0.796,
+   "pitched": true,
+   "rootHz": 5724.73,
+   "rootMidi": 113.42,
+   "pitchSpreadCents": 345.2,
+   "roles": {
+    "percussion": 0.126,
+    "bass": 0.0,
+    "melody": 0.098,
+    "texture": 0.582
+   }
+  },
+  {
+   "file": "units/XC754292_03.wav",
+   "xc": "754292",
+   "snr": 37.9,
+   "durationMs": 480,
+   "attackMs": 88.0,
+   "flatness": 0.885,
+   "pitched": false,
+   "rootHz": 4189.58,
+   "rootMidi": 108.01,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.138,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 0.931
+   }
+  },
+  {
+   "file": "units/XC754292_04.wav",
+   "xc": "754292",
+   "snr": 37.8,
+   "durationMs": 400,
+   "attackMs": 104.7,
+   "flatness": 0.839,
+   "pitched": false,
+   "rootHz": 4207.5,
+   "rootMidi": 108.09,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.229,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 0.903
+   }
+  },
+  {
+   "file": "units/XC754292_05.wav",
+   "xc": "754292",
+   "snr": 37.6,
+   "durationMs": 775,
+   "attackMs": 378.9,
+   "flatness": 0.837,
+   "pitched": false,
+   "rootHz": 4190.97,
+   "rootMidi": 108.02,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 0.902
+   }
+  },
+  {
+   "file": "units/XC872783_00.wav",
+   "xc": "872783",
+   "snr": 51.1,
+   "durationMs": 305,
+   "attackMs": 2.4,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 826.23,
+   "rootMidi": 79.91,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.788,
+    "bass": 0.404,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC872783_01.wav",
+   "xc": "872783",
+   "snr": 46.8,
+   "durationMs": 550,
+   "attackMs": 8.4,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 345.45,
+   "rootMidi": 64.81,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.504,
+    "bass": 0.6,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC872783_02.wav",
+   "xc": "872783",
+   "snr": 43.5,
+   "durationMs": 100,
+   "attackMs": 6.5,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 290.0,
+   "rootMidi": 61.78,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 1.0,
+    "bass": 0.6,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC872783_03.wav",
+   "xc": "872783",
+   "snr": 40.9,
+   "durationMs": 915,
+   "attackMs": 203.5,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 701.64,
+   "rootMidi": 77.08,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.504,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC872783_04.wav",
+   "xc": "872783",
+   "snr": 40.6,
+   "durationMs": 290,
+   "attackMs": 13.4,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 5748.28,
+   "rootMidi": 113.49,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.758,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC872783_05.wav",
+   "xc": "872783",
+   "snr": 39.9,
+   "durationMs": 875,
+   "attackMs": 485.7,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 562.29,
+   "rootMidi": 73.25,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.6,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  }
+ ],
+ "motif": {
+  "xc": "754290",
+  "method": "basic-pitch",
+  "notes": [
+   [
+    3.6,
+    0.046,
+    105,
+    0.29
+   ],
+   [
+    3.763,
+    0.046,
+    105,
+    0.3
+   ],
+   [
+    3.914,
+    0.046,
+    105,
+    0.32
+   ],
+   [
+    4.043,
+    0.07,
+    105,
+    0.31
+   ],
+   [
+    4.194,
+    0.046,
+    105,
+    0.32
+   ]
+  ]
+ },
+ "photo": {
+  "file": "photo.jpg",
+  "credit": "(c) Nagesh Kamath, some rights reserved (CC BY-NC-SA)",
+  "license": "cc-by-nc-sa",
+  "source": "https://www.inaturalist.org/photos/1757063",
+  "wikipedia": "http://en.wikipedia.org/wiki/Ashy_prinia",
+  "inatTaxonId": 7711,
+  "status": null
+ },
+ "roleScores": {
+  "percussion": 0.66,
+  "bass": 0.301,
+  "melody": 0.226,
+  "texture": 0.973
+ },
+ "suggestedRole": "texture"
+}

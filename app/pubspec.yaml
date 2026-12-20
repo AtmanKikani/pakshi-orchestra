@@ -65,30 +65,58 @@ flutter:
   uses-material-design: true
   assets:
     - assets/packs/
+    - assets/packs/ashpri1/
+    - assets/packs/ashpri1/units/
     - assets/packs/asikoe2/
     - assets/packs/asikoe2/units/
+    - assets/packs/bahgoo/
+    - assets/packs/bahgoo/units/
     - assets/packs/barswa/
     - assets/packs/barswa/units/
     - assets/packs/benwea1/
     - assets/packs/benwea1/units/
+    - assets/packs/bladro1/
+    - assets/packs/bladro1/units/
     - assets/packs/comduc2/
     - assets/packs/comduc2/units/
     - assets/packs/commyn/
     - assets/packs/commyn/units/
     - assets/packs/compea/
     - assets/packs/compea/units/
+    - assets/packs/comtai1/
+    - assets/packs/comtai1/units/
     - assets/packs/copbar1/
     - assets/packs/copbar1/units/
+    - assets/packs/copgoo1/
+    - assets/packs/copgoo1/units/
     - assets/packs/eurcoo/
     - assets/packs/eurcoo/units/
     - assets/packs/eurspo1/
     - assets/packs/eurspo1/units/
+    - assets/packs/eurwig/
+    - assets/packs/eurwig/units/
     - assets/packs/gadwal/
     - assets/packs/gadwal/units/
+    - assets/packs/gargan/
+    - assets/packs/gargan/units/
     - assets/packs/gnwtea/
     - assets/packs/gnwtea/units/
+    - assets/packs/gragoo/
+    - assets/packs/gragoo/units/
     - assets/packs/grecou1/
     - assets/packs/grecou1/units/
+    - assets/packs/houspa/
+    - assets/packs/houspa/units/
+    - assets/packs/inghor2/
+    - assets/packs/inghor2/units/
+    - assets/packs/junbab2/
+    - assets/packs/junbab2/units/
+    - assets/packs/laudov1/
+    - assets/packs/laudov1/units/
+    - assets/packs/lewduc1/
+    - assets/packs/lewduc1/units/
+    - assets/packs/mallar3/
+    - assets/packs/mallar3/units/
     - assets/packs/norpin/
     - assets/packs/norpin/units/
     - assets/packs/norsho/
@@ -99,12 +127,20 @@ flutter:
     - assets/packs/recpoc/units/
     - assets/packs/revbul/
     - assets/packs/revbul/units/
+    - assets/packs/rewlap1/
+    - assets/packs/rewlap1/units/
     - assets/packs/rocpig/
     - assets/packs/rocpig/units/
+    - assets/packs/rorpar/
+    - assets/packs/rorpar/units/
     - assets/packs/rossta2/
     - assets/packs/rossta2/units/
+    - assets/packs/rudshe/
+    - assets/packs/rudshe/units/
     - assets/packs/smapra1/
     - assets/packs/smapra1/units/
+    - assets/packs/spoowl1/
+    - assets/packs/spoowl1/units/
     - assets/packs/whtkin2/
     - assets/packs/whtkin2/units/
     - assets/packs/witswa1/

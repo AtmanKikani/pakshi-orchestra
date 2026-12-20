@@ -1,0 +1,409 @@
+{
+ "code": "bahgoo",
+ "common": "Bar-headed Goose",
+ "scientific": "Anser indicus",
+ "family": "Ducks, Geese, and Waterfowl",
+ "familySci": "Anatidae",
+ "recentSightings": 1,
+ "recordings": [
+  {
+   "xc": "960229",
+   "recordist": "David Darrell-Lambert",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "alarm call, flight call",
+   "quality": "A",
+   "place": "Bharatpur Bird Sanctuary (near  Bharatpur), Bharatpur, Rajasthan",
+   "country": "India",
+   "date": "2024-12-29",
+   "originalFormat": "wav",
+   "originalRate": 48000,
+   "url": "https://xeno-canto.org/960229"
+  },
+  {
+   "xc": "474197",
+   "recordist": "Stanislas Wroza",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "hissing",
+   "quality": "B",
+   "place": "Paris, Paris, Île-de-France",
+   "country": "France",
+   "date": "2019-05-14",
+   "originalFormat": "mp3",
+   "originalRate": 44100,
+   "url": "https://xeno-canto.org/474197"
+  },
+  {
+   "xc": "431197",
+   "recordist": "Sreekumar Chirukandoth",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "call",
+   "quality": "B",
+   "place": "Menar, Udaipur, Rajasthan",
+   "country": "India",
+   "date": "2018-02-15",
+   "originalFormat": "mp3",
+   "originalRate": 44100,
+   "url": "https://xeno-canto.org/431197"
+  }
+ ],
+ "units": [
+  {
+   "file": "units/XC960229_00.wav",
+   "xc": "960229",
+   "snr": 22.0,
+   "durationMs": 340,
+   "attackMs": 192.4,
+   "flatness": 0.526,
+   "pitched": true,
+   "rootHz": 270.38,
+   "rootMidi": 60.57,
+   "pitchSpreadCents": 67.0,
+   "roles": {
+    "percussion": 0.298,
+    "bass": 0.79,
+    "melody": 0.215,
+    "texture": 0.316
+   }
+  },
+  {
+   "file": "units/XC960229_01.wav",
+   "xc": "960229",
+   "snr": 19.4,
+   "durationMs": 365,
+   "attackMs": 146.1,
+   "flatness": 0.998,
+   "pitched": false,
+   "rootHz": 1613.7,
+   "rootMidi": 91.5,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.269,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 0.999
+   }
+  },
+  {
+   "file": "units/XC960229_02.wav",
+   "xc": "960229",
+   "snr": 18.3,
+   "durationMs": 340,
+   "attackMs": 86.5,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 1938.24,
+   "rootMidi": 94.67,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.298,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC960229_03.wav",
+   "xc": "960229",
+   "snr": 18.1,
+   "durationMs": 680,
+   "attackMs": 251.4,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 1469.12,
+   "rootMidi": 89.87,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.052,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC960229_04.wav",
+   "xc": "960229",
+   "snr": 16.3,
+   "durationMs": 360,
+   "attackMs": 130.0,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 1577.78,
+   "rootMidi": 91.11,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.275,
+    "bass": 0.009,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC960229_05.wav",
+   "xc": "960229",
+   "snr": 15.8,
+   "durationMs": 420,
+   "attackMs": 69.2,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 1561.9,
+   "rootMidi": 90.93,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.206,
+    "bass": 0.015,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC474197_00.wav",
+   "xc": "474197",
+   "snr": 21.4,
+   "durationMs": 265,
+   "attackMs": 87.7,
+   "flatness": 0.299,
+   "pitched": true,
+   "rootHz": 2386.18,
+   "rootMidi": 98.27,
+   "pitchSpreadCents": 107.8,
+   "roles": {
+    "percussion": 0.384,
+    "bass": 0.0,
+    "melody": 0.524,
+    "texture": 0.179
+   }
+  },
+  {
+   "file": "units/XC474197_01.wav",
+   "xc": "474197",
+   "snr": 19.4,
+   "durationMs": 165,
+   "attackMs": 91.2,
+   "flatness": 0.78,
+   "pitched": true,
+   "rootHz": 2304.9,
+   "rootMidi": 97.67,
+   "pitchSpreadCents": 194.0,
+   "roles": {
+    "percussion": 0.498,
+    "bass": 0.0,
+    "melody": 0.109,
+    "texture": 0.491
+   }
+  },
+  {
+   "file": "units/XC474197_02.wav",
+   "xc": "474197",
+   "snr": 18.5,
+   "durationMs": 675,
+   "attackMs": 261.4,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 1644.44,
+   "rootMidi": 91.82,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC474197_03.wav",
+   "xc": "474197",
+   "snr": 16.5,
+   "durationMs": 180,
+   "attackMs": 94.8,
+   "flatness": 0.521,
+   "pitched": true,
+   "rootHz": 2213.56,
+   "rootMidi": 96.97,
+   "pitchSpreadCents": 14.5,
+   "roles": {
+    "percussion": 0.481,
+    "bass": 0.0,
+    "melody": 0.314,
+    "texture": 0.313
+   }
+  },
+  {
+   "file": "units/XC474197_04.wav",
+   "xc": "474197",
+   "snr": 11.2,
+   "durationMs": 130,
+   "attackMs": 44.0,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 1546.15,
+   "rootMidi": 90.76,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.677,
+    "bass": 0.021,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC431197_00.wav",
+   "xc": "431197",
+   "snr": 23.7,
+   "durationMs": 170,
+   "attackMs": 50.9,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 1688.24,
+   "rootMidi": 92.28,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.571,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC431197_01.wav",
+   "xc": "431197",
+   "snr": 21.0,
+   "durationMs": 170,
+   "attackMs": 66.4,
+   "flatness": 0.981,
+   "pitched": false,
+   "rootHz": 1705.88,
+   "rootMidi": 92.46,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.493,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 0.989
+   }
+  },
+  {
+   "file": "units/XC431197_02.wav",
+   "xc": "431197",
+   "snr": 20.3,
+   "durationMs": 155,
+   "attackMs": 76.6,
+   "flatness": 0.937,
+   "pitched": false,
+   "rootHz": 1690.32,
+   "rootMidi": 92.3,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.51,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 0.962
+   }
+  },
+  {
+   "file": "units/XC431197_03.wav",
+   "xc": "431197",
+   "snr": 19.7,
+   "durationMs": 125,
+   "attackMs": 41.8,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 1760.0,
+   "rootMidi": 93.0,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.702,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC431197_04.wav",
+   "xc": "431197",
+   "snr": 17.7,
+   "durationMs": 120,
+   "attackMs": 25.4,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2216.67,
+   "rootMidi": 96.99,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.849,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC431197_05.wav",
+   "xc": "431197",
+   "snr": 12.4,
+   "durationMs": 55,
+   "attackMs": 1.9,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 418.18,
+   "rootMidi": 68.12,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 1.0,
+    "bass": 0.6,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  }
+ ],
+ "motif": {
+  "xc": "960229",
+  "method": "basic-pitch",
+  "notes": [
+   [
+    1.103,
+    0.116,
+    61,
+    0.39
+   ],
+   [
+    2.196,
+    0.081,
+    59,
+    0.36
+   ],
+   [
+    2.683,
+    0.093,
+    91,
+    0.3
+   ],
+   [
+    2.695,
+    0.128,
+    60,
+    0.48
+   ],
+   [
+    3.879,
+    0.106,
+    94,
+    0.24
+   ]
+  ]
+ },
+ "photo": {
+  "file": "photo.jpg",
+  "credit": "(c) Imran Shah, some rights reserved (CC BY-SA)",
+  "license": "cc-by-sa",
+  "source": "https://www.inaturalist.org/photos/151124905",
+  "wikipedia": "http://en.wikipedia.org/wiki/Bar-headed_goose",
+  "inatTaxonId": 7008,
+  "status": null
+ },
+ "roleScores": {
+  "percussion": 0.662,
+  "bass": 0.186,
+  "melody": 0.145,
+  "texture": 1.0
+ },
+ "suggestedRole": "texture"
+}

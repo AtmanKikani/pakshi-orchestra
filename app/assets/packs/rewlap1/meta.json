@@ -1,0 +1,421 @@
+{
+ "code": "rewlap1",
+ "common": "Red-wattled Lapwing",
+ "scientific": "Vanellus indicus",
+ "family": "Plovers and Lapwings",
+ "familySci": "Charadriidae",
+ "recentSightings": 1,
+ "recordings": [
+  {
+   "xc": "1077518",
+   "recordist": "Christian Kerihuel",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "call",
+   "quality": "A",
+   "place": "Dholpur (near  Talram Sagar), Bharatpur Division, Rajasthan",
+   "country": "India",
+   "date": "2026-01-27",
+   "originalFormat": "wav",
+   "originalRate": 44100,
+   "url": "https://xeno-canto.org/1077518"
+  },
+  {
+   "xc": "1194217",
+   "recordist": "Robert Bain",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "uncertain",
+   "quality": "A",
+   "place": "Kaeng Krachan NP (near Tambon Huai Mae Priang), Amphoe Kaeng Krachan, Chang Wat Phetchaburi",
+   "country": "Thailand",
+   "date": "2026-02-20",
+   "originalFormat": "wav",
+   "originalRate": 48000,
+   "url": "https://xeno-canto.org/1194217"
+  },
+  {
+   "xc": "1189224",
+   "recordist": "Rojin Maharjan",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "call, flight call",
+   "quality": "A",
+   "place": "Ratnanagar, Chitwan District, Bagmati Province",
+   "country": "Nepal",
+   "date": "2025-05-05",
+   "originalFormat": "wav",
+   "originalRate": 44100,
+   "url": "https://xeno-canto.org/1189224"
+  }
+ ],
+ "units": [
+  {
+   "file": "units/XC1077518_00.wav",
+   "xc": "1077518",
+   "snr": 29.2,
+   "durationMs": 510,
+   "attackMs": 342.0,
+   "flatness": 0.485,
+   "pitched": true,
+   "rootHz": 1278.72,
+   "rootMidi": 87.47,
+   "pitchSpreadCents": 51.1,
+   "roles": {
+    "percussion": 0.103,
+    "bass": 0.184,
+    "melody": 0.444,
+    "texture": 0.291
+   }
+  },
+  {
+   "file": "units/XC1077518_01.wav",
+   "xc": "1077518",
+   "snr": 28.0,
+   "durationMs": 740,
+   "attackMs": 112.9,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2554.05,
+   "rootMidi": 99.45,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1077518_02.wav",
+   "xc": "1077518",
+   "snr": 27.9,
+   "durationMs": 805,
+   "attackMs": 50.6,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2577.64,
+   "rootMidi": 99.61,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.081,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1077518_03.wav",
+   "xc": "1077518",
+   "snr": 27.5,
+   "durationMs": 800,
+   "attackMs": 264.2,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2625.0,
+   "rootMidi": 99.92,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1077518_04.wav",
+   "xc": "1077518",
+   "snr": 26.0,
+   "durationMs": 815,
+   "attackMs": 279.5,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2638.04,
+   "rootMidi": 100.01,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1077518_05.wav",
+   "xc": "1077518",
+   "snr": 24.4,
+   "durationMs": 665,
+   "attackMs": 234.4,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2672.18,
+   "rootMidi": 100.23,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1194217_00.wav",
+   "xc": "1194217",
+   "snr": 21.5,
+   "durationMs": 195,
+   "attackMs": 69.4,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 6615.38,
+   "rootMidi": 115.92,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.464,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1194217_01.wav",
+   "xc": "1194217",
+   "snr": 21.2,
+   "durationMs": 285,
+   "attackMs": 87.9,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 3252.63,
+   "rootMidi": 103.63,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.361,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1194217_02.wav",
+   "xc": "1194217",
+   "snr": 20.1,
+   "durationMs": 225,
+   "attackMs": 11.8,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 5124.44,
+   "rootMidi": 111.5,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.847,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1194217_03.wav",
+   "xc": "1194217",
+   "snr": 20.0,
+   "durationMs": 135,
+   "attackMs": 53.5,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2533.33,
+   "rootMidi": 99.31,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.589,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1194217_04.wav",
+   "xc": "1194217",
+   "snr": 19.8,
+   "durationMs": 170,
+   "attackMs": 64.4,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 5252.94,
+   "rootMidi": 111.93,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.493,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1194217_05.wav",
+   "xc": "1194217",
+   "snr": 19.8,
+   "durationMs": 295,
+   "attackMs": 77.5,
+   "flatness": 0.988,
+   "pitched": false,
+   "rootHz": 6793.22,
+   "rootMidi": 116.38,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.349,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 0.993
+   }
+  },
+  {
+   "file": "units/XC1189224_00.wav",
+   "xc": "1189224",
+   "snr": 39.5,
+   "durationMs": 895,
+   "attackMs": 325.1,
+   "flatness": 0.523,
+   "pitched": true,
+   "rootHz": 1427.05,
+   "rootMidi": 89.37,
+   "pitchSpreadCents": 214.5,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.086,
+    "melody": 0.294,
+    "texture": 0.348
+   }
+  },
+  {
+   "file": "units/XC1189224_01.wav",
+   "xc": "1189224",
+   "snr": 36.5,
+   "durationMs": 705,
+   "attackMs": 61.5,
+   "flatness": 0.711,
+   "pitched": true,
+   "rootHz": 1451.99,
+   "rootMidi": 89.67,
+   "pitchSpreadCents": 234.1,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.067,
+    "melody": 0.179,
+    "texture": 0.471
+   }
+  },
+  {
+   "file": "units/XC1189224_02.wav",
+   "xc": "1189224",
+   "snr": 36.4,
+   "durationMs": 700,
+   "attackMs": 180.5,
+   "flatness": 0.611,
+   "pitched": true,
+   "rootHz": 1394.45,
+   "rootMidi": 88.97,
+   "pitchSpreadCents": 172.4,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.102,
+    "melody": 0.276,
+    "texture": 0.379
+   }
+  },
+  {
+   "file": "units/XC1189224_03.wav",
+   "xc": "1189224",
+   "snr": 34.7,
+   "durationMs": 650,
+   "attackMs": 227.3,
+   "flatness": 0.804,
+   "pitched": false,
+   "rootHz": 2864.62,
+   "rootMidi": 101.43,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 0.882
+   }
+  },
+  {
+   "file": "units/XC1189224_04.wav",
+   "xc": "1189224",
+   "snr": 34.6,
+   "durationMs": 270,
+   "attackMs": 163.2,
+   "flatness": 0.393,
+   "pitched": true,
+   "rootHz": 1386.42,
+   "rootMidi": 88.87,
+   "pitchSpreadCents": 41.1,
+   "roles": {
+    "percussion": 0.378,
+    "bass": 0.123,
+    "melody": 0.448,
+    "texture": 0.236
+   }
+  },
+  {
+   "file": "units/XC1189224_05.wav",
+   "xc": "1189224",
+   "snr": 30.5,
+   "durationMs": 310,
+   "attackMs": 29.3,
+   "flatness": 0.46,
+   "pitched": true,
+   "rootHz": 1394.45,
+   "rootMidi": 88.97,
+   "pitchSpreadCents": 31.6,
+   "roles": {
+    "percussion": 0.598,
+    "bass": 0.114,
+    "melody": 0.432,
+    "texture": 0.276
+   }
+  }
+ ],
+ "motif": {
+  "xc": "1077518",
+  "method": "basic-pitch",
+  "notes": [
+   [
+    1.254,
+    0.174,
+    99,
+    0.49
+   ],
+   [
+    1.265,
+    0.186,
+    87,
+    0.61
+   ],
+   [
+    4.925,
+    0.046,
+    99,
+    0.33
+   ],
+   [
+    6.54,
+    0.046,
+    99,
+    0.35
+   ]
+  ]
+ },
+ "photo": {
+  "file": "photo.jpg",
+  "credit": "(c) Matthieu Gauvain, some rights reserved (CC BY-NC), uploaded by Matthieu Gauvain",
+  "license": "cc-by-nc",
+  "source": "https://www.inaturalist.org/photos/355435204",
+  "wikipedia": "https://en.wikipedia.org/wiki/Red-wattled_lapwing",
+  "inatTaxonId": 4871,
+  "status": null
+ },
+ "roleScores": {
+  "percussion": 0.465,
+  "bass": 0.075,
+  "melody": 0.23,
+  "texture": 1.0
+ },
+ "suggestedRole": "texture"
+}

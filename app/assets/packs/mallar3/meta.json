@@ -1,0 +1,463 @@
+{
+ "code": "mallar3",
+ "common": "Mallard",
+ "scientific": "Anas platyrhynchos",
+ "family": "Ducks, Geese, and Waterfowl",
+ "familySci": "Anatidae",
+ "recentSightings": 1,
+ "recordings": [
+  {
+   "xc": "1199796",
+   "recordist": "João Ferreira Tomás",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "alarm call, call",
+   "quality": "A",
+   "place": "Tierra de Alba, Salamanca (near  Torrejón de Alba), Salamanca, Castilla y León",
+   "country": "Spain",
+   "date": "2026-12-05",
+   "originalFormat": "wav",
+   "originalRate": 44100,
+   "url": "https://xeno-canto.org/1199796"
+  },
+  {
+   "xc": "1142977",
+   "recordist": "David Darrell-Lambert",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "begging call, song",
+   "quality": "A",
+   "place": "Hamford Water NNR--South Hall Creek, Essex, England",
+   "country": "United Kingdom",
+   "date": "2026-06-08",
+   "originalFormat": "wav",
+   "originalRate": 48000,
+   "url": "https://xeno-canto.org/1142977"
+  },
+  {
+   "xc": "1135833",
+   "recordist": "Jeff Stewart",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "flight call",
+   "quality": "A",
+   "place": "Cavan-Monaghan (near  Millbrook), Peterborough County, Ontario",
+   "country": "Canada",
+   "date": "2023-02-26",
+   "originalFormat": "wav",
+   "originalRate": 48000,
+   "url": "https://xeno-canto.org/1135833"
+  }
+ ],
+ "units": [
+  {
+   "file": "units/XC1199796_00.wav",
+   "xc": "1199796",
+   "snr": 53.4,
+   "durationMs": 725,
+   "attackMs": 135.5,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2525.52,
+   "rootMidi": 99.25,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1199796_01.wav",
+   "xc": "1199796",
+   "snr": 48.1,
+   "durationMs": 740,
+   "attackMs": 586.0,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2018.92,
+   "rootMidi": 95.38,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1199796_02.wav",
+   "xc": "1199796",
+   "snr": 47.8,
+   "durationMs": 685,
+   "attackMs": 123.5,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2518.25,
+   "rootMidi": 99.2,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1199796_03.wav",
+   "xc": "1199796",
+   "snr": 37.0,
+   "durationMs": 1430,
+   "attackMs": 160.8,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2430.77,
+   "rootMidi": 98.59,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1199796_04.wav",
+   "xc": "1199796",
+   "snr": 36.8,
+   "durationMs": 555,
+   "attackMs": 175.2,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2315.32,
+   "rootMidi": 97.75,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.052,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1199796_05.wav",
+   "xc": "1199796",
+   "snr": 35.7,
+   "durationMs": 275,
+   "attackMs": 160.9,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2389.09,
+   "rootMidi": 98.29,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.372,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1142977_00.wav",
+   "xc": "1142977",
+   "snr": 28.1,
+   "durationMs": 415,
+   "attackMs": 246.6,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 1713.25,
+   "rootMidi": 92.53,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.212,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1142977_01.wav",
+   "xc": "1142977",
+   "snr": 28.0,
+   "durationMs": 440,
+   "attackMs": 14.5,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2231.82,
+   "rootMidi": 97.11,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.577,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1142977_02.wav",
+   "xc": "1142977",
+   "snr": 27.1,
+   "durationMs": 240,
+   "attackMs": 49.7,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2195.83,
+   "rootMidi": 96.83,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.502,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1142977_03.wav",
+   "xc": "1142977",
+   "snr": 27.0,
+   "durationMs": 215,
+   "attackMs": 29.6,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2032.56,
+   "rootMidi": 95.49,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.704,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1142977_04.wav",
+   "xc": "1142977",
+   "snr": 26.3,
+   "durationMs": 190,
+   "attackMs": 56.2,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 1552.63,
+   "rootMidi": 90.83,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.503,
+    "bass": 0.018,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1142977_05.wav",
+   "xc": "1142977",
+   "snr": 26.2,
+   "durationMs": 200,
+   "attackMs": 18.0,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 1845.0,
+   "rootMidi": 93.82,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.822,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1135833_00.wav",
+   "xc": "1135833",
+   "snr": 38.8,
+   "durationMs": 1445,
+   "attackMs": 238.8,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 840.14,
+   "rootMidi": 80.2,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.394,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1135833_01.wav",
+   "xc": "1135833",
+   "snr": 30.1,
+   "durationMs": 275,
+   "attackMs": 131.2,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 396.36,
+   "rootMidi": 67.19,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.372,
+    "bass": 0.6,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1135833_02.wav",
+   "xc": "1135833",
+   "snr": 20.1,
+   "durationMs": 300,
+   "attackMs": 80.8,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2380.0,
+   "rootMidi": 98.22,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.344,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  }
+ ],
+ "motif": {
+  "xc": "1199796",
+  "method": "pyin",
+  "notes": [
+   [
+    0.09,
+    0.05,
+    99,
+    0.8
+   ],
+   [
+    0.15,
+    0.06,
+    99,
+    0.8
+   ],
+   [
+    0.22,
+    0.04,
+    99,
+    0.8
+   ],
+   [
+    0.26,
+    0.07,
+    100,
+    0.8
+   ],
+   [
+    0.53,
+    0.06,
+    93,
+    0.8
+   ],
+   [
+    0.72,
+    0.05,
+    98,
+    0.8
+   ],
+   [
+    0.77,
+    0.05,
+    97,
+    0.8
+   ],
+   [
+    0.82,
+    0.04,
+    98,
+    0.8
+   ],
+   [
+    0.97,
+    0.06,
+    110,
+    0.8
+   ],
+   [
+    1.15,
+    0.04,
+    101,
+    0.8
+   ],
+   [
+    1.25,
+    0.2,
+    99,
+    0.8
+   ],
+   [
+    1.49,
+    0.08,
+    98,
+    0.8
+   ],
+   [
+    1.63,
+    0.04,
+    99,
+    0.8
+   ],
+   [
+    1.9,
+    0.04,
+    99,
+    0.8
+   ],
+   [
+    1.95,
+    0.06,
+    99,
+    0.8
+   ],
+   [
+    2.14,
+    0.09,
+    91,
+    0.8
+   ],
+   [
+    2.3,
+    0.05,
+    91,
+    0.8
+   ],
+   [
+    2.44,
+    0.04,
+    95,
+    0.8
+   ],
+   [
+    2.52,
+    0.05,
+    98,
+    0.8
+   ],
+   [
+    2.57,
+    0.04,
+    97,
+    0.8
+   ]
+  ]
+ },
+ "photo": {
+  "file": "photo.jpg",
+  "credit": "(c) anonymous, some rights reserved (CC BY-SA)",
+  "license": "cc-by-sa",
+  "source": "https://www.inaturalist.org/photos/95268822",
+  "wikipedia": "http://en.wikipedia.org/wiki/Mallard",
+  "inatTaxonId": 6930,
+  "status": null
+ },
+ "roleScores": {
+  "percussion": 0.55,
+  "bass": 0.145,
+  "melody": 0.0,
+  "texture": 1.0
+ },
+ "suggestedRole": "texture"
+}

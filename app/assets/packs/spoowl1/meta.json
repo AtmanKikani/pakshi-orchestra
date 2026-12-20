@@ -1,0 +1,433 @@
+{
+ "code": "spoowl1",
+ "common": "Spotted Owlet",
+ "scientific": "Athene brama",
+ "family": "Owls",
+ "familySci": "Strigidae",
+ "recentSightings": 1,
+ "recordings": [
+  {
+   "xc": "1025796",
+   "recordist": "Ujjal Kishor De",
+   "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "call, nocturnal flight call",
+   "quality": "A",
+   "place": "Unakoti (near  Kumarghat), Tripura",
+   "country": "India",
+   "date": "2025-08-03",
+   "originalFormat": "wav",
+   "originalRate": 44100,
+   "url": "https://xeno-canto.org/1025796"
+  },
+  {
+   "xc": "1009330",
+   "recordist": "David Darrell-Lambert",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "song",
+   "quality": "A",
+   "place": "eBird hotspot: Benjakiti Park",
+   "country": "Thailand",
+   "date": "2025-06-20",
+   "originalFormat": "wav",
+   "originalRate": 32000,
+   "url": "https://xeno-canto.org/1009330"
+  },
+  {
+   "xc": "636715",
+   "recordist": "Sandip das",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "call",
+   "quality": "A",
+   "place": "Bishnupur, Bankura, West Bengal",
+   "country": "India",
+   "date": "2020-03-21",
+   "originalFormat": "mp3",
+   "originalRate": 48000,
+   "url": "https://xeno-canto.org/636715"
+  }
+ ],
+ "units": [
+  {
+   "file": "units/XC1025796_00.wav",
+   "xc": "1025796",
+   "snr": 39.1,
+   "durationMs": 350,
+   "attackMs": 137.6,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 3894.29,
+   "rootMidi": 106.75,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.286,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1025796_01.wav",
+   "xc": "1025796",
+   "snr": 35.9,
+   "durationMs": 480,
+   "attackMs": 142.6,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2385.42,
+   "rootMidi": 98.26,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.138,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1025796_02.wav",
+   "xc": "1025796",
+   "snr": 34.2,
+   "durationMs": 290,
+   "attackMs": 39.5,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2489.66,
+   "rootMidi": 99.0,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.533,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1025796_03.wav",
+   "xc": "1025796",
+   "snr": 32.1,
+   "durationMs": 360,
+   "attackMs": 165.5,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2052.78,
+   "rootMidi": 95.66,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.275,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1025796_04.wav",
+   "xc": "1025796",
+   "snr": 28.3,
+   "durationMs": 315,
+   "attackMs": 143.8,
+   "flatness": 0.677,
+   "pitched": true,
+   "rootHz": 3898.81,
+   "rootMidi": 106.77,
+   "pitchSpreadCents": 29.1,
+   "roles": {
+    "percussion": 0.327,
+    "bass": 0.0,
+    "melody": 0.28,
+    "texture": 0.406
+   }
+  },
+  {
+   "file": "units/XC1025796_05.wav",
+   "xc": "1025796",
+   "snr": 26.5,
+   "durationMs": 310,
+   "attackMs": 89.3,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 3816.13,
+   "rootMidi": 106.4,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.332,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1009330_00.wav",
+   "xc": "1009330",
+   "snr": 19.7,
+   "durationMs": 200,
+   "attackMs": 82.1,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2350.0,
+   "rootMidi": 98.01,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.458,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1009330_01.wav",
+   "xc": "1009330",
+   "snr": 19.5,
+   "durationMs": 205,
+   "attackMs": 9.6,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2248.78,
+   "rootMidi": 97.24,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.889,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1009330_02.wav",
+   "xc": "1009330",
+   "snr": 19.2,
+   "durationMs": 195,
+   "attackMs": 32.3,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2533.33,
+   "rootMidi": 99.31,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.704,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC636715_00.wav",
+   "xc": "636715",
+   "snr": 38.8,
+   "durationMs": 1335,
+   "attackMs": 143.1,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2304.87,
+   "rootMidi": 97.67,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC636715_01.wav",
+   "xc": "636715",
+   "snr": 38.2,
+   "durationMs": 595,
+   "attackMs": 213.2,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2337.82,
+   "rootMidi": 97.92,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.006,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC636715_02.wav",
+   "xc": "636715",
+   "snr": 36.3,
+   "durationMs": 655,
+   "attackMs": 211.2,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2557.25,
+   "rootMidi": 99.47,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  }
+ ],
+ "motif": {
+  "xc": "1025796",
+  "method": "pyin",
+  "notes": [
+   [
+    0.0,
+    0.04,
+    94,
+    0.8
+   ],
+   [
+    0.05,
+    0.09,
+    92,
+    0.8
+   ],
+   [
+    0.18,
+    0.05,
+    101,
+    0.8
+   ],
+   [
+    0.24,
+    0.04,
+    99,
+    0.8
+   ],
+   [
+    1.03,
+    0.06,
+    95,
+    0.8
+   ],
+   [
+    1.11,
+    0.05,
+    95,
+    0.8
+   ],
+   [
+    1.65,
+    0.05,
+    70,
+    0.8
+   ],
+   [
+    1.71,
+    0.11,
+    67,
+    0.8
+   ],
+   [
+    1.82,
+    0.08,
+    66,
+    0.8
+   ],
+   [
+    1.93,
+    0.12,
+    67,
+    0.8
+   ],
+   [
+    2.76,
+    0.04,
+    87,
+    0.8
+   ],
+   [
+    2.83,
+    0.08,
+    86,
+    0.8
+   ],
+   [
+    2.91,
+    0.07,
+    87,
+    0.8
+   ],
+   [
+    3.37,
+    0.04,
+    96,
+    0.8
+   ],
+   [
+    3.42,
+    0.04,
+    96,
+    0.8
+   ],
+   [
+    3.74,
+    0.05,
+    100,
+    0.8
+   ],
+   [
+    3.88,
+    0.05,
+    99,
+    0.8
+   ],
+   [
+    3.94,
+    0.04,
+    99,
+    0.8
+   ],
+   [
+    4.0,
+    0.07,
+    99,
+    0.8
+   ],
+   [
+    4.26,
+    0.08,
+    104,
+    0.8
+   ],
+   [
+    4.41,
+    0.09,
+    100,
+    0.8
+   ],
+   [
+    4.82,
+    0.1,
+    101,
+    0.8
+   ],
+   [
+    4.92,
+    0.12,
+    100,
+    0.8
+   ],
+   [
+    5.07,
+    0.05,
+    100,
+    0.8
+   ]
+  ]
+ },
+ "photo": {
+  "file": "photo.jpg",
+  "credit": "(c) Ananya Mondal, some rights reserved (CC BY-SA), uploaded by Ananya Mondal",
+  "license": "cc-by-sa",
+  "source": "https://www.inaturalist.org/photos/89909173",
+  "wikipedia": "http://en.wikipedia.org/wiki/Spotted_owlet",
+  "inatTaxonId": 20012,
+  "status": null
+ },
+ "roleScores": {
+  "percussion": 0.54,
+  "bass": 0.0,
+  "melody": 0.047,
+  "texture": 1.0
+ },
+ "suggestedRole": "texture"
+}

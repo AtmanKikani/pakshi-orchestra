@@ -1,0 +1,154 @@
+{
+ "code": "copgoo1",
+ "common": "Cotton Pygmy-Goose",
+ "scientific": "Nettapus coromandelianus",
+ "family": "Ducks, Geese, and Waterfowl",
+ "familySci": "Anatidae",
+ "recentSightings": 1,
+ "recordings": [
+  {
+   "xc": "1014182",
+   "recordist": "Sam Hambly",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "flight call",
+   "quality": "A",
+   "place": "Bang Khaem (near  Nakhon Pathom), Mueang Nakhon Pathom District, Nakhon Pathom",
+   "country": "Thailand",
+   "date": "2025-07-09",
+   "originalFormat": "wav",
+   "originalRate": 44100,
+   "url": "https://xeno-canto.org/1014182"
+  }
+ ],
+ "units": [
+  {
+   "file": "units/XC1014182_00.wav",
+   "xc": "1014182",
+   "snr": 17.7,
+   "durationMs": 175,
+   "attackMs": 68.6,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 4811.43,
+   "rootMidi": 110.41,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.487,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1014182_01.wav",
+   "xc": "1014182",
+   "snr": 14.6,
+   "durationMs": 65,
+   "attackMs": 20.7,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2584.62,
+   "rootMidi": 99.65,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.89,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1014182_02.wav",
+   "xc": "1014182",
+   "snr": 13.4,
+   "durationMs": 130,
+   "attackMs": 30.1,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2484.62,
+   "rootMidi": 98.97,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.797,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1014182_03.wav",
+   "xc": "1014182",
+   "snr": 13.0,
+   "durationMs": 275,
+   "attackMs": 57.3,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 1189.09,
+   "rootMidi": 86.21,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.396,
+    "bass": 0.182,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1014182_04.wav",
+   "xc": "1014182",
+   "snr": 12.4,
+   "durationMs": 320,
+   "attackMs": 215.2,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2625.0,
+   "rootMidi": 99.92,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.321,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1014182_05.wav",
+   "xc": "1014182",
+   "snr": 12.2,
+   "durationMs": 70,
+   "attackMs": 12.6,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2585.71,
+   "rootMidi": 99.66,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.96,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  }
+ ],
+ "motif": {
+  "xc": "1014182",
+  "method": "pyin",
+  "notes": []
+ },
+ "photo": {
+  "file": "photo.jpg",
+  "credit": "(c) annotate, some rights reserved (CC BY-NC)",
+  "license": "cc-by-nc",
+  "source": "https://www.inaturalist.org/photos/485417961",
+  "wikipedia": "http://en.wikipedia.org/wiki/Cotton_pygmy_goose",
+  "inatTaxonId": 7128,
+  "status": null
+ },
+ "roleScores": {
+  "percussion": 0.882,
+  "bass": 0.061,
+  "melody": 0.0,
+  "texture": 1.0
+ },
+ "suggestedRole": "percussion"
+}

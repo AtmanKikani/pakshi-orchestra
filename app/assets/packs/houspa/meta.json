@@ -1,0 +1,499 @@
+{
+ "code": "houspa",
+ "common": "House Sparrow",
+ "scientific": "Passer domesticus",
+ "family": "Old World Sparrows",
+ "familySci": "Passeridae",
+ "recentSightings": 1,
+ "recordings": [
+  {
+   "xc": "1152146",
+   "recordist": "Philippe_Grange",
+   "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "type": "call, song",
+   "quality": "A",
+   "place": "Arrondissement de la Roche-sur-Yon (near  La Roche-sur-Yon), Vendée, Pays de la Loire",
+   "country": "France",
+   "date": "2026-07-02",
+   "originalFormat": "wav",
+   "originalRate": 48000,
+   "url": "https://xeno-canto.org/1152146"
+  },
+  {
+   "xc": "1082701",
+   "recordist": "David Darrell-Lambert",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "displaying",
+   "quality": "A",
+   "place": "Rainham Marshes, London",
+   "country": "United Kingdom",
+   "date": "2026-02-22",
+   "originalFormat": "wav",
+   "originalRate": 48000,
+   "url": "https://xeno-canto.org/1082701"
+  },
+  {
+   "xc": "1082700",
+   "recordist": "David Darrell-Lambert",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "call",
+   "quality": "A",
+   "place": "Rainham Marshes, London",
+   "country": "United Kingdom",
+   "date": "2026-02-22",
+   "originalFormat": "wav",
+   "originalRate": 48000,
+   "url": "https://xeno-canto.org/1082700"
+  }
+ ],
+ "units": [
+  {
+   "file": "units/XC1152146_00.wav",
+   "xc": "1152146",
+   "snr": 38.4,
+   "durationMs": 390,
+   "attackMs": 37.2,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 3369.23,
+   "rootMidi": 104.24,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.438,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1152146_01.wav",
+   "xc": "1152146",
+   "snr": 38.4,
+   "durationMs": 255,
+   "attackMs": 37.7,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 3403.92,
+   "rootMidi": 104.42,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.588,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1152146_02.wav",
+   "xc": "1152146",
+   "snr": 38.3,
+   "durationMs": 440,
+   "attackMs": 68.9,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2665.91,
+   "rootMidi": 100.19,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.183,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1152146_03.wav",
+   "xc": "1152146",
+   "snr": 37.3,
+   "durationMs": 305,
+   "attackMs": 79.0,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2701.64,
+   "rootMidi": 100.42,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.338,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1152146_04.wav",
+   "xc": "1152146",
+   "snr": 36.3,
+   "durationMs": 245,
+   "attackMs": 49.7,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 3069.39,
+   "rootMidi": 102.63,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.496,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1152146_05.wav",
+   "xc": "1152146",
+   "snr": 36.1,
+   "durationMs": 265,
+   "attackMs": 65.7,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 3109.43,
+   "rootMidi": 102.85,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.384,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1082701_00.wav",
+   "xc": "1082701",
+   "snr": 40.4,
+   "durationMs": 280,
+   "attackMs": 24.5,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 5203.57,
+   "rootMidi": 111.77,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.674,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1082701_01.wav",
+   "xc": "1082701",
+   "snr": 39.0,
+   "durationMs": 155,
+   "attackMs": 16.8,
+   "flatness": 0.539,
+   "pitched": true,
+   "rootHz": 3868.8,
+   "rootMidi": 106.64,
+   "pitchSpreadCents": 177.5,
+   "roles": {
+    "percussion": 0.884,
+    "bass": 0.0,
+    "melody": 0.231,
+    "texture": 0.338
+   }
+  },
+  {
+   "file": "units/XC1082701_02.wav",
+   "xc": "1082701",
+   "snr": 37.5,
+   "durationMs": 245,
+   "attackMs": 157.4,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 4208.16,
+   "rootMidi": 108.09,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.407,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1082701_03.wav",
+   "xc": "1082701",
+   "snr": 37.4,
+   "durationMs": 495,
+   "attackMs": 27.5,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 4193.94,
+   "rootMidi": 108.03,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.402,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1082701_04.wav",
+   "xc": "1082701",
+   "snr": 36.9,
+   "durationMs": 1040,
+   "attackMs": 642.7,
+   "flatness": 0.847,
+   "pitched": false,
+   "rootHz": 3111.54,
+   "rootMidi": 102.86,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 0.908
+   }
+  },
+  {
+   "file": "units/XC1082701_05.wav",
+   "xc": "1082701",
+   "snr": 36.7,
+   "durationMs": 200,
+   "attackMs": 57.1,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 3740.0,
+   "rootMidi": 106.05,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.483,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1082700_00.wav",
+   "xc": "1082700",
+   "snr": 37.4,
+   "durationMs": 340,
+   "attackMs": 52.7,
+   "flatness": 0.584,
+   "pitched": true,
+   "rootHz": 3278.5,
+   "rootMidi": 103.77,
+   "pitchSpreadCents": 48.8,
+   "roles": {
+    "percussion": 0.361,
+    "bass": 0.0,
+    "melody": 0.377,
+    "texture": 0.35
+   }
+  },
+  {
+   "file": "units/XC1082700_01.wav",
+   "xc": "1082700",
+   "snr": 34.4,
+   "durationMs": 620,
+   "attackMs": 109.0,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 4264.52,
+   "rootMidi": 108.32,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1082700_02.wav",
+   "xc": "1082700",
+   "snr": 33.3,
+   "durationMs": 270,
+   "attackMs": 150.9,
+   "flatness": 0.506,
+   "pitched": true,
+   "rootHz": 3595.94,
+   "rootMidi": 105.37,
+   "pitchSpreadCents": 293.3,
+   "roles": {
+    "percussion": 0.378,
+    "bass": 0.0,
+    "melody": 0.232,
+    "texture": 0.38
+   }
+  },
+  {
+   "file": "units/XC1082700_03.wav",
+   "xc": "1082700",
+   "snr": 32.0,
+   "durationMs": 610,
+   "attackMs": 212.3,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 4411.48,
+   "rootMidi": 108.91,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1082700_04.wav",
+   "xc": "1082700",
+   "snr": 30.6,
+   "durationMs": 130,
+   "attackMs": 31.1,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 3500.0,
+   "rootMidi": 104.9,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.789,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1082700_05.wav",
+   "xc": "1082700",
+   "snr": 30.5,
+   "durationMs": 330,
+   "attackMs": 52.8,
+   "flatness": 0.423,
+   "pitched": true,
+   "rootHz": 3222.23,
+   "rootMidi": 103.47,
+   "pitchSpreadCents": 337.0,
+   "roles": {
+    "percussion": 0.372,
+    "bass": 0.0,
+    "melody": 0.26,
+    "texture": 0.354
+   }
+  }
+ ],
+ "motif": {
+  "xc": "1152146",
+  "method": "pyin",
+  "notes": [
+   [
+    0.67,
+    0.09,
+    107,
+    0.8
+   ],
+   [
+    0.76,
+    0.08,
+    106,
+    0.8
+   ],
+   [
+    0.84,
+    0.05,
+    105,
+    0.8
+   ],
+   [
+    1.14,
+    0.09,
+    104,
+    0.8
+   ],
+   [
+    2.19,
+    0.08,
+    104,
+    0.8
+   ],
+   [
+    2.29,
+    0.04,
+    105,
+    0.8
+   ],
+   [
+    3.55,
+    0.07,
+    104,
+    0.8
+   ],
+   [
+    3.63,
+    0.09,
+    104,
+    0.8
+   ],
+   [
+    4.44,
+    0.11,
+    104,
+    0.8
+   ],
+   [
+    4.55,
+    0.04,
+    105,
+    0.8
+   ],
+   [
+    5.26,
+    0.05,
+    109,
+    0.8
+   ],
+   [
+    5.39,
+    0.11,
+    105,
+    0.8
+   ],
+   [
+    5.5,
+    0.04,
+    106,
+    0.8
+   ],
+   [
+    6.33,
+    0.1,
+    103,
+    0.8
+   ],
+   [
+    6.45,
+    0.07,
+    105,
+    0.8
+   ],
+   [
+    7.34,
+    0.09,
+    103,
+    0.8
+   ],
+   [
+    7.43,
+    0.07,
+    104,
+    0.8
+   ]
+  ]
+ },
+ "photo": {
+  "file": "photo.jpg",
+  "credit": "(c) Ximo Galarza, some rights reserved (CC BY-NC-SA)",
+  "license": "cc-by-nc-sa",
+  "source": "https://www.inaturalist.org/photos/4608133",
+  "wikipedia": "http://en.wikipedia.org/wiki/House_sparrow",
+  "inatTaxonId": 13858,
+  "status": null
+ },
+ "roleScores": {
+  "percussion": 0.573,
+  "bass": 0.0,
+  "melody": 0.122,
+  "texture": 1.0
+ },
+ "suggestedRole": "texture"
+}

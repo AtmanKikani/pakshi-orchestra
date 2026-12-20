@@ -86,6 +86,116 @@
    "recentSightings": 1
   },
   {
+   "code": "comtai1",
+   "common": "Common Tailorbird",
+   "scientific": "Orthotomus sutorius",
+   "family": "Cisticolas and Allies",
+   "suggestedRole": "percussion",
+   "units": 18,
+   "photo": true,
+   "recentSightings": 1
+  },
+  {
+   "code": "rewlap1",
+   "common": "Red-wattled Lapwing",
+   "scientific": "Vanellus indicus",
+   "family": "Plovers and Lapwings",
+   "suggestedRole": "texture",
+   "units": 18,
+   "photo": true,
+   "recentSightings": 1
+  },
+  {
+   "code": "bladro1",
+   "common": "Black Drongo",
+   "scientific": "Dicrurus macrocercus",
+   "family": "Drongos",
+   "suggestedRole": "melody",
+   "units": 12,
+   "photo": true,
+   "recentSightings": 1
+  },
+  {
+   "code": "rorpar",
+   "common": "Rose-ringed Parakeet",
+   "scientific": "Psittacula krameri",
+   "family": "Old World Parrots",
+   "suggestedRole": "texture",
+   "units": 18,
+   "photo": true,
+   "recentSightings": 1
+  },
+  {
+   "code": "junbab2",
+   "common": "Jungle Babbler",
+   "scientific": "Argya striata",
+   "family": "Laughingthrushes and Allies",
+   "suggestedRole": "percussion",
+   "units": 12,
+   "photo": true,
+   "recentSightings": 1
+  },
+  {
+   "code": "houspa",
+   "common": "House Sparrow",
+   "scientific": "Passer domesticus",
+   "family": "Old World Sparrows",
+   "suggestedRole": "texture",
+   "units": 18,
+   "photo": true,
+   "recentSightings": 1
+  },
+  {
+   "code": "ashpri1",
+   "common": "Ashy Prinia",
+   "scientific": "Prinia socialis",
+   "family": "Cisticolas and Allies",
+   "suggestedRole": "texture",
+   "units": 18,
+   "photo": true,
+   "recentSightings": 1
+  },
+  {
+   "code": "inghor2",
+   "common": "Indian Gray Hornbill",
+   "scientific": "Ocyceros birostris",
+   "family": "Hornbills",
+   "suggestedRole": "texture",
+   "units": 16,
+   "photo": true,
+   "recentSightings": 1
+  },
+  {
+   "code": "spoowl1",
+   "common": "Spotted Owlet",
+   "scientific": "Athene brama",
+   "family": "Owls",
+   "suggestedRole": "texture",
+   "units": 12,
+   "photo": true,
+   "recentSightings": 1
+  },
+  {
+   "code": "laudov1",
+   "common": "Laughing Dove",
+   "scientific": "Spilopelia senegalensis",
+   "family": "Pigeons and Doves",
+   "suggestedRole": "texture",
+   "units": 14,
+   "photo": true,
+   "recentSightings": 1
+  },
+  {
+   "code": "bahgoo",
+   "common": "Bar-headed Goose",
+   "scientific": "Anser indicus",
+   "family": "Ducks, Geese, and Waterfowl",
+   "suggestedRole": "texture",
+   "units": 17,
+   "photo": true,
+   "recentSightings": 1
+  },
+  {
    "code": "barswa",
    "common": "Barn Swallow",
    "scientific": "Hirundo rustica",
@@ -101,6 +211,16 @@
    "scientific": "Ploceus benghalensis",
    "family": "Weavers and Allies",
    "suggestedRole": "texture",
+   "units": 6,
+   "photo": true,
+   "recentSightings": 1
+  },
+  {
+   "code": "copgoo1",
+   "common": "Cotton Pygmy-Goose",
+   "scientific": "Nettapus coromandelianus",
+   "family": "Ducks, Geese, and Waterfowl",
+   "suggestedRole": "percussion",
    "units": 6,
    "photo": true,
    "recentSightings": 1
@@ -136,9 +256,39 @@
    "recentSightings": 1
   },
   {
+   "code": "eurwig",
+   "common": "Eurasian Wigeon",
+   "scientific": "Mareca penelope",
+   "family": "Ducks, Geese, and Waterfowl",
+   "suggestedRole": "texture",
+   "units": 18,
+   "photo": true,
+   "recentSightings": 1
+  },
+  {
    "code": "gadwal",
    "common": "Gadwall",
    "scientific": "Mareca strepera",
+   "family": "Ducks, Geese, and Waterfowl",
+   "suggestedRole": "texture",
+   "units": 18,
+   "photo": true,
+   "recentSightings": 1
+  },
+  {
+   "code": "gargan",
+   "common": "Garganey",
+   "scientific": "Spatula querquedula",
+   "family": "Ducks, Geese, and Waterfowl",
+   "suggestedRole": "percussion",
+   "units": 12,
+   "photo": true,
+   "recentSightings": 1
+  },
+  {
+   "code": "gragoo",
+   "common": "Graylag Goose",
+   "scientific": "Anser anser",
    "family": "Ducks, Geese, and Waterfowl",
    "suggestedRole": "texture",
    "units": 18,
@@ -162,6 +312,26 @@
    "family": "Ducks, Geese, and Waterfowl",
    "suggestedRole": "texture",
    "units": 6,
+   "photo": true,
+   "recentSightings": 1
+  },
+  {
+   "code": "lewduc1",
+   "common": "Lesser Whistling-Duck",
+   "scientific": "Dendrocygna javanica",
+   "family": "Ducks, Geese, and Waterfowl",
+   "suggestedRole": "texture",
+   "units": 18,
+   "photo": true,
+   "recentSightings": 1
+  },
+  {
+   "code": "mallar3",
+   "common": "Mallard",
+   "scientific": "Anas platyrhynchos",
+   "family": "Ducks, Geese, and Waterfowl",
+   "suggestedRole": "texture",
+   "units": 15,
    "photo": true,
    "recentSightings": 1
   },
@@ -212,6 +382,16 @@
    "family": "Starlings",
    "suggestedRole": "percussion",
    "units": 12,
+   "photo": true,
+   "recentSightings": 1
+  },
+  {
+   "code": "rudshe",
+   "common": "Ruddy Shelduck",
+   "scientific": "Tadorna ferruginea",
+   "family": "Ducks, Geese, and Waterfowl",
+   "suggestedRole": "texture",
+   "units": 18,
    "photo": true,
    "recentSightings": 1
   },

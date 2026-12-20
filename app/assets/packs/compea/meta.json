@@ -420,13 +420,6 @@
    ]
   ]
  },
- "roleScores": {
-  "percussion": 0.292,
-  "bass": 0.282,
-  "melody": 0.045,
-  "texture": 1.0
- },
- "suggestedRole": "texture",
  "photo": {
   "file": "photo.jpg",
   "credit": "(c) NHMLA Community Science Program, some rights reserved (CC BY-NC)",
@@ -435,5 +428,12 @@
   "wikipedia": "http://en.wikipedia.org/wiki/Indian_peafowl",
   "inatTaxonId": 1204,
   "status": null
- }
+ },
+ "roleScores": {
+  "percussion": 0.292,
+  "bass": 0.282,
+  "melody": 0.045,
+  "texture": 1.0
+ },
+ "suggestedRole": "texture"
 }

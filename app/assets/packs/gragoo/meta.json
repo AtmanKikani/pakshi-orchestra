@@ -1,0 +1,421 @@
+{
+ "code": "gragoo",
+ "common": "Graylag Goose",
+ "scientific": "Anser anser",
+ "family": "Ducks, Geese, and Waterfowl",
+ "familySci": "Anatidae",
+ "recentSightings": 1,
+ "recordings": [
+  {
+   "xc": "1176513",
+   "recordist": "David Darrell-Lambert",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "flight call",
+   "quality": "A",
+   "place": "Titchwell RSPB",
+   "country": "United Kingdom",
+   "date": "2026-09-05",
+   "originalFormat": "wav",
+   "originalRate": 48000,
+   "url": "https://xeno-canto.org/1176513"
+  },
+  {
+   "xc": "905324",
+   "recordist": "Franco Vushurovich",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "song",
+   "quality": "A",
+   "place": "Bosque de los Constituyentes, Rosario",
+   "country": "Argentina",
+   "date": "2024-05-19",
+   "originalFormat": "wav",
+   "originalRate": 44100,
+   "url": "https://xeno-canto.org/905324"
+  },
+  {
+   "xc": "896925",
+   "recordist": "Lars Edenius",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "flight call",
+   "quality": "A",
+   "place": "Yttertavle, Umeå, Västerbottens län",
+   "country": "Sweden",
+   "date": "2024-04-17",
+   "originalFormat": "mp3",
+   "originalRate": 44100,
+   "url": "https://xeno-canto.org/896925"
+  }
+ ],
+ "units": [
+  {
+   "file": "units/XC1176513_00.wav",
+   "xc": "1176513",
+   "snr": 32.3,
+   "durationMs": 810,
+   "attackMs": 77.6,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 1467.9,
+   "rootMidi": 89.86,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.053,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1176513_01.wav",
+   "xc": "1176513",
+   "snr": 30.4,
+   "durationMs": 445,
+   "attackMs": 11.3,
+   "flatness": 0.571,
+   "pitched": true,
+   "rootHz": 730.2,
+   "rootMidi": 77.77,
+   "pitchSpreadCents": 80.9,
+   "roles": {
+    "percussion": 0.599,
+    "bass": 0.617,
+    "melody": 0.254,
+    "texture": 0.343
+   }
+  },
+  {
+   "file": "units/XC1176513_02.wav",
+   "xc": "1176513",
+   "snr": 29.7,
+   "durationMs": 655,
+   "attackMs": 234.5,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 1700.76,
+   "rootMidi": 92.41,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1176513_03.wav",
+   "xc": "1176513",
+   "snr": 27.5,
+   "durationMs": 425,
+   "attackMs": 29.8,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 3091.76,
+   "rootMidi": 102.75,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.462,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1176513_04.wav",
+   "xc": "1176513",
+   "snr": 26.3,
+   "durationMs": 425,
+   "attackMs": 87.4,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 1696.47,
+   "rootMidi": 92.36,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.201,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1176513_05.wav",
+   "xc": "1176513",
+   "snr": 23.4,
+   "durationMs": 415,
+   "attackMs": 321.1,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 1293.98,
+   "rootMidi": 87.67,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.212,
+    "bass": 0.13,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC905324_00.wav",
+   "xc": "905324",
+   "snr": 42.5,
+   "durationMs": 910,
+   "attackMs": 290.7,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 1347.25,
+   "rootMidi": 88.37,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.105,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC905324_01.wav",
+   "xc": "905324",
+   "snr": 42.1,
+   "durationMs": 1120,
+   "attackMs": 376.9,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 902.68,
+   "rootMidi": 81.44,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.35,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC905324_02.wav",
+   "xc": "905324",
+   "snr": 41.5,
+   "durationMs": 590,
+   "attackMs": 256.2,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 971.19,
+   "rootMidi": 82.71,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.011,
+    "bass": 0.305,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC905324_03.wav",
+   "xc": "905324",
+   "snr": 41.3,
+   "durationMs": 755,
+   "attackMs": 381.2,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 1401.32,
+   "rootMidi": 89.05,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.081,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC905324_04.wav",
+   "xc": "905324",
+   "snr": 41.1,
+   "durationMs": 970,
+   "attackMs": 638.0,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 1130.93,
+   "rootMidi": 85.34,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.212,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC905324_05.wav",
+   "xc": "905324",
+   "snr": 40.9,
+   "durationMs": 975,
+   "attackMs": 379.6,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 1386.67,
+   "rootMidi": 88.87,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.088,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC896925_00.wav",
+   "xc": "896925",
+   "snr": 50.3,
+   "durationMs": 1015,
+   "attackMs": 286.9,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 1533.99,
+   "rootMidi": 90.62,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.026,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC896925_01.wav",
+   "xc": "896925",
+   "snr": 44.7,
+   "durationMs": 1055,
+   "attackMs": 122.5,
+   "flatness": 0.974,
+   "pitched": false,
+   "rootHz": 1158.29,
+   "rootMidi": 85.76,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.198,
+    "melody": 0.0,
+    "texture": 0.984
+   }
+  },
+  {
+   "file": "units/XC896925_02.wav",
+   "xc": "896925",
+   "snr": 44.0,
+   "durationMs": 700,
+   "attackMs": 101.4,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 1210.0,
+   "rootMidi": 86.51,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.171,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC896925_03.wav",
+   "xc": "896925",
+   "snr": 43.4,
+   "durationMs": 700,
+   "attackMs": 174.1,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 1111.43,
+   "rootMidi": 85.04,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.223,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC896925_04.wav",
+   "xc": "896925",
+   "snr": 38.2,
+   "durationMs": 870,
+   "attackMs": 164.8,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 1645.98,
+   "rootMidi": 91.84,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC896925_05.wav",
+   "xc": "896925",
+   "snr": 32.8,
+   "durationMs": 620,
+   "attackMs": 156.7,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 1211.29,
+   "rootMidi": 86.53,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.17,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  }
+ ],
+ "motif": {
+  "xc": "1176513",
+  "method": "basic-pitch",
+  "notes": [
+   [
+    1.091,
+    0.104,
+    79,
+    0.49
+   ],
+   [
+    2.846,
+    0.104,
+    78,
+    0.47
+   ],
+   [
+    2.846,
+    0.104,
+    90,
+    0.38
+   ],
+   [
+    3.124,
+    0.046,
+    77,
+    0.38
+   ]
+  ]
+ },
+ "photo": {
+  "file": "photo.jpg",
+  "credit": "(c) Frans Vandewalle, some rights reserved (CC BY-NC)",
+  "license": "cc-by-nc",
+  "source": "https://www.inaturalist.org/photos/61334030",
+  "wikipedia": "http://en.wikipedia.org/wiki/Greylag_goose",
+  "inatTaxonId": 7018,
+  "status": null
+ },
+ "roleScores": {
+  "percussion": 0.165,
+  "bass": 0.264,
+  "melody": 0.028,
+  "texture": 1.0
+ },
+ "suggestedRole": "texture"
+}
