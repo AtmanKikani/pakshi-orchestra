@@ -83,7 +83,12 @@ class AppState extends ChangeNotifier {
     lane
       ..part = part
       ..unit = sp.bestUnitFor(part.family);
-    sketcher.fill(project!);
+    final p = project!;
+    if (p.status == 'extended') {
+      Arranger(catalog).arrange(p, pieceForm(p.bars)); // keep the piece's length and form
+    } else {
+      sketcher.fill(p);
+    }
     notifyListeners();
   }
 

@@ -65,15 +65,23 @@ flutter:
   uses-material-design: true
   assets:
     - assets/instruments/
+    - assets/instruments/bassdrum/
+    - assets/instruments/bongos/
     - assets/instruments/cello/
     - assets/instruments/clarinet/
+    - assets/instruments/cymbal/
     - assets/instruments/flute/
+    - assets/instruments/glockenspiel/
     - assets/instruments/harp/
     - assets/instruments/horn/
     - assets/instruments/marimba/
     - assets/instruments/piano/
+    - assets/instruments/pizz/
+    - assets/instruments/snaredrum/
     - assets/instruments/strings/
+    - assets/instruments/timpani/
     - assets/instruments/violin/
+    - assets/instruments/xylophone/
     - assets/packs/
     - assets/packs/ashpri1/
     - assets/packs/ashpri1/units/

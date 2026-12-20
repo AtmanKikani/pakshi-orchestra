@@ -111,6 +111,7 @@ class AudioEngine {
     u.cents,
     u.amp,
     u.hop,
+    unpitched: ins.unpitched,
   );
 
   Future<Float32List> render(Project p, Catalog catalog, InstrumentSet instruments, {required bool loop}) async {

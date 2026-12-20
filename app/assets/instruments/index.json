@@ -11,6 +11,7 @@
     100
    ],
    "sustained": true,
+   "unpitched": false,
    "zones": [
     {
      "file": "00.wav",
@@ -62,6 +63,7 @@
     96
    ],
    "sustained": true,
+   "unpitched": false,
    "zones": [
     {
      "file": "00.wav",
@@ -103,6 +105,7 @@
     81
    ],
    "sustained": true,
+   "unpitched": false,
    "zones": [
     {
      "file": "00.wav",
@@ -154,6 +157,7 @@
     96
    ],
    "sustained": true,
+   "unpitched": false,
    "zones": [
     {
      "file": "00.wav",
@@ -200,6 +204,7 @@
     91
    ],
    "sustained": true,
+   "unpitched": false,
    "zones": [
     {
      "file": "00.wav",
@@ -246,6 +251,7 @@
     77
    ],
    "sustained": true,
+   "unpitched": false,
    "zones": [
     {
      "file": "00.wav",
@@ -277,6 +283,7 @@
     108
    ],
    "sustained": false,
+   "unpitched": false,
    "zones": [
     {
      "file": "00.wav",
@@ -398,6 +405,7 @@
     103
    ],
    "sustained": false,
+   "unpitched": false,
    "zones": [
     {
      "file": "00.wav",
@@ -464,6 +472,7 @@
     96
    ],
    "sustained": false,
+   "unpitched": false,
    "zones": [
     {
      "file": "00.wav",
@@ -504,6 +513,237 @@
      "file": "07.wav",
      "root": 88.95,
      "source": "Percussion/Marimba/Marimba_hit_Outrigger_F5_loud_01.wav"
+    }
+   ]
+  },
+  {
+   "id": "pizz",
+   "label": "Pizzicato strings",
+   "range": [
+    55,
+    96
+   ],
+   "sustained": false,
+   "unpitched": false,
+   "zones": [
+    {
+     "file": "00.wav",
+     "root": 54.95,
+     "source": "Strings/Violin Section/Pizz/VlnEns_Pizz_G2_v2_rr1.wav"
+    },
+    {
+     "file": "01.wav",
+     "root": 59.05,
+     "source": "Strings/Violin Section/Pizz/VlnEns_Pizz_B2_v2_rr1.wav"
+    },
+    {
+     "file": "02.wav",
+     "root": 66.05,
+     "source": "Strings/Violin Section/Pizz/VlnEns_Pizz_F#3_v2_rr1.wav"
+    },
+    {
+     "file": "03.wav",
+     "root": 70.95,
+     "source": "Strings/Violin Section/Pizz/VlnEns_Pizz_B4_v2_rr1.wav"
+    },
+    {
+     "file": "04.wav",
+     "root": 76.05,
+     "source": "Strings/Violin Section/Pizz/VlnEns_Pizz_E4_v2_rr1.wav"
+    },
+    {
+     "file": "05.wav",
+     "root": 86.05,
+     "source": "Strings/Violin Section/Pizz/VlnEns_Pizz_D5_v2_rr1.wav"
+    }
+   ]
+  },
+  {
+   "id": "xylophone",
+   "label": "Xylophone",
+   "range": [
+    65,
+    108
+   ],
+   "sustained": false,
+   "unpitched": false,
+   "zones": [
+    {
+     "file": "00.wav",
+     "root": 67.15,
+     "source": "Percussion/Xylo/Xylo_Medium_G3_ff_01_far.wav"
+    },
+    {
+     "file": "01.wav",
+     "root": 72.15,
+     "source": "Percussion/Xylo/Xylo_Medium_C4_ff_01_far.wav"
+    },
+    {
+     "file": "02.wav",
+     "root": 79.15,
+     "source": "Percussion/Xylo/Xylo_Medium_G4_ff_01_far.wav"
+    },
+    {
+     "file": "03.wav",
+     "root": 84.15,
+     "source": "Percussion/Xylo/Xylo_Medium_C5_ff_01_far.wav"
+    },
+    {
+     "file": "04.wav",
+     "root": 91.15,
+     "source": "Percussion/Xylo/Xylo_Medium_G5_ff_01_far.wav"
+    },
+    {
+     "file": "05.wav",
+     "root": 96.15,
+     "source": "Percussion/Xylo/Xylo_Medium_C6_ff_01_far.wav"
+    },
+    {
+     "file": "06.wav",
+     "root": 103.25,
+     "source": "Percussion/Xylo/Xylo_Medium_G6_ff_01_far.wav"
+    },
+    {
+     "file": "07.wav",
+     "root": 108.25,
+     "source": "Percussion/Xylo/Xylo_Medium_C7_ff_01_far.wav"
+    }
+   ]
+  },
+  {
+   "id": "glockenspiel",
+   "label": "Glockenspiel",
+   "range": [
+    79,
+    108
+   ],
+   "sustained": false,
+   "unpitched": false,
+   "zones": [
+    {
+     "file": "00.wav",
+     "root": 79.05,
+     "source": "Percussion/Glock/glock_medium_G4.wav"
+    },
+    {
+     "file": "01.wav",
+     "root": 84.15,
+     "source": "Percussion/Glock/glock_medium_C5.wav"
+    },
+    {
+     "file": "02.wav",
+     "root": 91.15,
+     "source": "Percussion/Glock/glock_medium_G5.wav"
+    },
+    {
+     "file": "03.wav",
+     "root": 96.15,
+     "source": "Percussion/Glock/glock_medium_C6.wav"
+    },
+    {
+     "file": "04.wav",
+     "root": 103.15,
+     "source": "Percussion/Glock/glock_medium_G6.wav"
+    },
+    {
+     "file": "05.wav",
+     "root": 108.35,
+     "source": "Percussion/Glock/glock_medium_C7.wav"
+    }
+   ]
+  },
+  {
+   "id": "timpani",
+   "label": "Timpani",
+   "range": [
+    34,
+    50
+   ],
+   "sustained": false,
+   "unpitched": false,
+   "zones": [
+    {
+     "file": "00.wav",
+     "root": 37.25,
+     "source": "Percussion/Timpani/Timpani3_Hit_v3_rr1_Sum.wav"
+    },
+    {
+     "file": "01.wav",
+     "root": 42.05,
+     "source": "Percussion/Timpani/Timpani5_Hit_v3_rr1_Sum.wav"
+    }
+   ]
+  },
+  {
+   "id": "bassdrum",
+   "label": "Bass drum",
+   "range": [
+    0,
+    127
+   ],
+   "sustained": false,
+   "unpitched": true,
+   "zones": [
+    {
+     "file": "00.wav",
+     "root": 60.0,
+     "source": "VSCO 1 Percussion/drums/bass/bdrum_f_1.wav"
+    }
+   ]
+  },
+  {
+   "id": "snaredrum",
+   "label": "Snare drum",
+   "range": [
+    0,
+    127
+   ],
+   "sustained": false,
+   "unpitched": true,
+   "zones": [
+    {
+     "file": "00.wav",
+     "root": 60.0,
+     "source": "VSCO 1 Percussion/drums/snare/OldSnare/snare_f.wav"
+    }
+   ]
+  },
+  {
+   "id": "bongos",
+   "label": "Bongos",
+   "range": [
+    0,
+    127
+   ],
+   "sustained": false,
+   "unpitched": true,
+   "zones": [
+    {
+     "file": "00.wav",
+     "root": 60.0,
+     "source": "VSCO 1 Percussion/drums/other/Bongos/LowBongo1.wav"
+    },
+    {
+     "file": "01.wav",
+     "root": 67.0,
+     "source": "VSCO 1 Percussion/drums/other/Bongos/HighBongo1.wav"
+    }
+   ]
+  },
+  {
+   "id": "cymbal",
+   "label": "Cymbal",
+   "range": [
+    0,
+    127
+   ],
+   "sustained": false,
+   "unpitched": true,
+   "zones": [
+    {
+     "file": "00.wav",
+     "root": 60.0,
+     "source": "VSCO 1 Percussion/varMetal/Cymbals/clash/crash_hit_mp_loose.wav"
     }
    ]
   }

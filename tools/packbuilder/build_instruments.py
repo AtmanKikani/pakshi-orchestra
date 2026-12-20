@@ -28,7 +28,7 @@ OUT = ROOT / "app" / "assets" / "instruments"
 RAW = "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/master/"
 MAX_SEC = 3.5
 
-# id, label, folder, file filter, playable range (MIDI), sustained?
+# id, label, folder, file filter, playable range (MIDI), sustained?, unpitched?
 INSTRUMENTS = [
     ("violin", "Violin", "Strings/Solo Violin/Arco Vib", r"_f\.wav$", (55, 100), True),
     ("strings", "Strings", "Strings/Violin Section/susVib", r"_v2\.wav$", (55, 96), True),
@@ -39,6 +39,14 @@ INSTRUMENTS = [
     ("piano", "Piano", "Keys/Upright Piano", r"Player_dyn2_rr1_0(0[0-9]|[1-4][0-9])\.wav$", (21, 108), False),
     ("harp", "Harp", "Strings/Harp", r"_mf\.wav$", (24, 103), False),
     ("marimba", "Marimba", "Percussion/Marimba", r"loud_01\.wav$", (45, 96), False),
+    ("pizz", "Pizzicato strings", "Strings/Violin Section/Pizz", r"_v2_rr1\.wav$", (55, 96), False),
+    ("xylophone", "Xylophone", "Percussion/Xylo", r"\.wav$", (65, 108), False),
+    ("glockenspiel", "Glockenspiel", "Percussion/Glock", r"\.wav$", (79, 108), False),
+    ("timpani", "Timpani", "Percussion/Timpani", r"_Hit_v3_rr1_Sum\.wav$", (34, 50), False),
+    ("bassdrum", "Bass drum", "VSCO 1 Percussion/drums/bass", r"/bdrum_f_1\.wav$", (0, 127), False, True),
+    ("snaredrum", "Snare drum", "VSCO 1 Percussion/drums/snare", r"/snare_f\.wav$", (0, 127), False, True),
+    ("bongos", "Bongos", "VSCO 1 Percussion/drums/other", r"/(Low|High)Bongo1\.wav$", (0, 127), False, True),
+    ("cymbal", "Cymbal", "VSCO 1 Percussion/varMetal/Cymbals", r"/crash_hit_mp_loose\.wav$", (0, 127), False, True),
 ]
 
 
@@ -75,14 +83,21 @@ def main():
                     cache_name="vsco-tree.json")
     index = {"source": "VSCO 2 Community Edition (CC0)", "url": "https://github.com/sgossner/VSCO-2-CE",
              "sampleRate": SR, "instruments": []}
-    for iid, label, folder, pattern, (lo, hi), sustained in INSTRUMENTS:
+    for iid, label, folder, pattern, (lo, hi), sustained, *rest in INSTRUMENTS:
+        unpitched = bool(rest and rest[0])
         files = sorted(x["path"] for x in tree["tree"]
                        if x["type"] == "blob" and x["path"].startswith(folder + "/") and re.search(pattern, x["path"]))
+        if unpitched:
+            files.sort(key=lambda f: ("High" in f, f))  # low drum first
         log(f"\n== {label}: {len(files)} candidate files")
         zones = []
         for path in files:
             raw = get_bytes(RAW + urllib.parse.quote(path), "vsco-" + path.replace("/", "_"))
             y = prepare(raw, sustained)
+            if unpitched:
+                # drums: no pitch to measure; low sounds first, spread around middle C for zone choice
+                zones.append((60.0 + 7 * len(zones), y, path))
+                continue
             root = measure_root(y)
             if root is None or not lo - 3 <= root <= hi + 3:
                 log(f"   skip {Path(path).name}: pitch {root}")
@@ -104,7 +119,7 @@ def main():
             out.append({"file": name, "root": round(root, 2), "source": path})
             log(f"   {name} root {root:6.2f}  {Path(path).name}")
         index["instruments"].append({"id": iid, "label": label, "range": [lo, hi], "sustained": sustained,
-                                     "zones": out})
+                                     "unpitched": unpitched, "zones": out})
     (OUT / "index.json").write_text(json.dumps(index, indent=1))
     log(f"\nWrote {len(index['instruments'])} instruments to {OUT}")
 

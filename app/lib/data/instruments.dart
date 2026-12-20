@@ -10,8 +10,9 @@ class Instrument {
   final String id, label;
   final int lo, hi;
   final bool sustained;
+  final bool unpitched; // drums: the call shapes them, but they keep their own pitch
   final List<Zone> zones;
-  Instrument(this.id, this.label, this.lo, this.hi, this.sustained, this.zones);
+  Instrument(this.id, this.label, this.lo, this.hi, this.sustained, this.zones, {this.unpitched = false});
 
   factory Instrument.fromJson(String base, Map<String, dynamic> j) => Instrument(
     j['id'] as String,

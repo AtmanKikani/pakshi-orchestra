@@ -146,11 +146,8 @@ class _SketchScreenState extends State<SketchScreen> {
                     itemBuilder: (_, i) => _LaneRow(
                       lane: p.lanes[i],
                       onPart: () async {
-                        final pick = await showRolePicker(context, p.lanes[i]);
-                        if (pick != null) {
-                          app.setPart(p.lanes[i], pick.$1, sound: pick.$2);
-                          _changed();
-                        }
+                        await showRolePicker(context, p.lanes[i]); // choices apply as they're tapped
+                        _changed();
                       },
                     ),
                   ),

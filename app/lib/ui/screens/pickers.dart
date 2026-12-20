@@ -81,6 +81,7 @@ class _RolePickerState extends State<_RolePicker> {
               value: sound,
               onChanged: (v) {
                 setState(() => sound = v);
+                AppState.i.setPart(widget.lane, sel, sound: v); // saved straight away, no button needed
                 _preview(sp, sel);
               },
             ),
@@ -141,7 +142,10 @@ class _RolePickerState extends State<_RolePicker> {
           ),
           Expanded(
             child: InkWell(
-              onTap: () => setState(() => sel = part),
+              onTap: () {
+                setState(() => sel = part);
+                AppState.i.setPart(widget.lane, part);
+              },
               child: Padding(
                 padding: const EdgeInsets.symmetric(vertical: 6),
                 child: Column(

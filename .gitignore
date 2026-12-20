@@ -11,3 +11,5 @@ keys.txt
 dist/
 app/.dart_defines.env
 tools/*.log
+tools/model/weights/
+tools/model/src/

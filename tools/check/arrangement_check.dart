@@ -32,6 +32,8 @@ void main(List<String> args) {
     }
     print('${g.name.padRight(9)} sketch ${p.bars} bars, piece ${ext.bars} bars; in key $inKey/$total; '
         'parts: ${p.lanes.map((l) => '${cat.byCode[l.speciesCode]!.common.split(' ').last}=${l.part.name}:${l.notes.length}/${ext.lanes[p.lanes.indexOf(l)].notes.length}').join(' ')}');
+    final out = Platform.environment['SKETCH_OUT'];
+    if (out != null) File('$out/sketch-${g.id}.json').writeAsStringSync(p.encode());
     if (g.id == 'lofi') {
       for (final l in p.lanes) {
         print('   ${l.part.name.padRight(6)} ${l.notes.map((n) => '${n.step}:${noteNames[n.midi % 12]}${n.midi ~/ 12 - 1}').join(' ')}');

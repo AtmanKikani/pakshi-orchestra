@@ -392,17 +392,8 @@ class _StudioScreenState extends State<StudioScreen> {
               color: Pk.role(lane.part.family),
               dropdown: true,
               onTap: () async {
-                final pick = await showRolePicker(context, lane);
-                if (pick != null) {
-                  lane.sound = pick.$2;
-                  if (pick.$1 != lane.part) {
-                    lane
-                      ..part = pick.$1
-                      ..unit = sp.bestUnitFor(pick.$1.family);
-                    AppState.i.sketcher.fill(p);
-                  }
-                  _changed();
-                }
+                await showRolePicker(context, lane); // choices apply as they're tapped
+                _changed();
               },
             ),
             const Spacer(),

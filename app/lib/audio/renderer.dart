@@ -33,7 +33,9 @@ class LaneInstrument {
   final Float32List cents; // call pitch around its root, per hop
   final Float32List amp; // call loudness 0..1, per hop
   final double hop;
-  LaneInstrument(this.zones, this.zoneRoots, this.lo, this.hi, this.sustained, this.cents, this.amp, this.hop);
+  final bool unpitched;
+  LaneInstrument(this.zones, this.zoneRoots, this.lo, this.hi, this.sustained, this.cents, this.amp, this.hop,
+      {this.unpitched = false});
 }
 
 /// Offline mixer. Every note is rendered with band-limited windowed-sinc
@@ -251,14 +253,17 @@ Float32List renderGesture(LaneInstrument inst, double target, double noteSec) {
   for (var i = 1; i < inst.zones.length; i++) {
     if ((inst.zoneRoots[i] - target).abs() < (inst.zoneRoots[z] - target).abs()) z = i;
   }
+  if (inst.unpitched) z = target < 60 ? 0 : inst.zones.length - 1; // low part, low drum
   final src = inst.zones[z];
-  final base = target - inst.zoneRoots[z];
+  // a drum keeps its own pitch and only leans a little with the call
+  final base = inst.unpitched ? 0.0 : target - inst.zoneRoots[z];
+  final bendScale = inst.unpitched ? 0.15 : 1.0;
   final n = ((bodySec + releaseSec) * engineRate).round();
   final out = Float32List(n);
   final frameSec = inst.hop * tScale;
   final last = inst.cents.length - 1;
   final smooth = 1 - exp(-1 / (0.006 * engineRate)); // 6 ms glide so the contour never zippers
-  var semis = base + inst.cents[0] / 100;
+  var semis = base + inst.cents[0] / 100 * bendScale;
   var env = 0.0;
   var pos = 0.0;
   for (var j = 0; j < n; j++) {
@@ -269,7 +274,7 @@ Float32List renderGesture(LaneInstrument inst, double target, double noteSec) {
     final fr = min(1.0, f - i0);
     final c = inst.cents[i0] + (inst.cents[i1] - inst.cents[i0]) * fr;
     final a = inst.amp[i0] + (inst.amp[i1] - inst.amp[i0]) * fr;
-    semis += (base + c / 100 - semis) * smooth;
+    semis += (base + c / 100 * bendScale - semis) * smooth;
     var want = inst.sustained ? pow(max(0.0, a), 0.6).toDouble() : 1.0;
     if (inst.sustained && t > gestureSec) want = pow(max(0.0, inst.amp[last]), 0.6).toDouble();
     if (t > bodySec) want = 0; // release
