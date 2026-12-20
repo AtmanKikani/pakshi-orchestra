@@ -1,0 +1,511 @@
+{
+ "source": "VSCO 2 Community Edition (CC0)",
+ "url": "https://github.com/sgossner/VSCO-2-CE",
+ "sampleRate": 48000,
+ "instruments": [
+  {
+   "id": "violin",
+   "label": "Violin",
+   "range": [
+    55,
+    100
+   ],
+   "sustained": true,
+   "zones": [
+    {
+     "file": "00.wav",
+     "root": 54.95,
+     "source": "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_G3_f.wav"
+    },
+    {
+     "file": "01.wav",
+     "root": 59.95,
+     "source": "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_C4_f.wav"
+    },
+    {
+     "file": "02.wav",
+     "root": 64.05,
+     "source": "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_E4_f.wav"
+    },
+    {
+     "file": "03.wav",
+     "root": 69.15,
+     "source": "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_A4_f.wav"
+    },
+    {
+     "file": "04.wav",
+     "root": 76.15,
+     "source": "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_E5_f.wav"
+    },
+    {
+     "file": "05.wav",
+     "root": 81.05,
+     "source": "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_A5_f.wav"
+    },
+    {
+     "file": "06.wav",
+     "root": 88.15,
+     "source": "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_E6_f.wav"
+    },
+    {
+     "file": "07.wav",
+     "root": 93.15,
+     "source": "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_A6_f.wav"
+    }
+   ]
+  },
+  {
+   "id": "strings",
+   "label": "Strings",
+   "range": [
+    55,
+    96
+   ],
+   "sustained": true,
+   "zones": [
+    {
+     "file": "00.wav",
+     "root": 55.05,
+     "source": "Strings/Violin Section/susVib/VlnEns_susVib_G2_v2.wav"
+    },
+    {
+     "file": "01.wav",
+     "root": 59.05,
+     "source": "Strings/Violin Section/susVib/VlnEns_susVib_B2_v2.wav"
+    },
+    {
+     "file": "02.wav",
+     "root": 65.95,
+     "source": "Strings/Violin Section/susVib/VlnEns_susVib_F#3_v2.wav"
+    },
+    {
+     "file": "03.wav",
+     "root": 72.0,
+     "source": "Strings/Violin Section/susVib/VlnEns_susVib_C4_v2.wav"
+    },
+    {
+     "file": "04.wav",
+     "root": 76.05,
+     "source": "Strings/Violin Section/susVib/VlnEns_susVib_E4_v2.wav"
+    },
+    {
+     "file": "05.wav",
+     "root": 83.05,
+     "source": "Strings/Violin Section/susVib/VlnEns_susVib_B4_v2.wav"
+    }
+   ]
+  },
+  {
+   "id": "cello",
+   "label": "Cello",
+   "range": [
+    36,
+    81
+   ],
+   "sustained": true,
+   "zones": [
+    {
+     "file": "00.wav",
+     "root": 35.95,
+     "source": "Strings/Cello Section/susvib/susvib_C1_v3_1.wav"
+    },
+    {
+     "file": "01.wav",
+     "root": 39.95,
+     "source": "Strings/Cello Section/susvib/susvib_E1_v3_1.wav"
+    },
+    {
+     "file": "02.wav",
+     "root": 47.05,
+     "source": "Strings/Cello Section/susvib/susvib_B1_v3_1.wav"
+    },
+    {
+     "file": "03.wav",
+     "root": 53.05,
+     "source": "Strings/Cello Section/susvib/susvib_F2_v3_1.wav"
+    },
+    {
+     "file": "04.wav",
+     "root": 56.95,
+     "source": "Strings/Cello Section/susvib/susvib_A2_v3_1.wav"
+    },
+    {
+     "file": "05.wav",
+     "root": 64.05,
+     "source": "Strings/Cello Section/susvib/susvib_E3_v3_1.wav"
+    },
+    {
+     "file": "06.wav",
+     "root": 71.05,
+     "source": "Strings/Cello Section/susvib/susvib_B3_v3_1.wav"
+    },
+    {
+     "file": "07.wav",
+     "root": 76.95,
+     "source": "Strings/Cello Section/susvib/susvib_F4_v3_1.wav"
+    }
+   ]
+  },
+  {
+   "id": "flute",
+   "label": "Flute",
+   "range": [
+    60,
+    96
+   ],
+   "sustained": true,
+   "zones": [
+    {
+     "file": "00.wav",
+     "root": 59.95,
+     "source": "Woodwinds/Flute/susvib/LDFlute_susvib_C3_v1_1.wav"
+    },
+    {
+     "file": "01.wav",
+     "root": 63.95,
+     "source": "Woodwinds/Flute/susvib/LDFlute_susvib_E3_v1_1.wav"
+    },
+    {
+     "file": "02.wav",
+     "root": 68.95,
+     "source": "Woodwinds/Flute/susvib/LDFlute_susvib_A3_v1_1.wav"
+    },
+    {
+     "file": "03.wav",
+     "root": 76.05,
+     "source": "Woodwinds/Flute/susvib/LDFlute_susvib_E4_v1_1.wav"
+    },
+    {
+     "file": "04.wav",
+     "root": 81.05,
+     "source": "Woodwinds/Flute/susvib/LDFlute_susvib_A4_v1_1.wav"
+    },
+    {
+     "file": "05.wav",
+     "root": 88.05,
+     "source": "Woodwinds/Flute/susvib/LDFlute_susvib_E5_v1_1.wav"
+    },
+    {
+     "file": "06.wav",
+     "root": 93.05,
+     "source": "Woodwinds/Flute/susvib/LDFlute_susvib_A5_v1_1.wav"
+    }
+   ]
+  },
+  {
+   "id": "clarinet",
+   "label": "Clarinet",
+   "range": [
+    50,
+    91
+   ],
+   "sustained": true,
+   "zones": [
+    {
+     "file": "00.wav",
+     "root": 50.05,
+     "source": "Woodwinds/Clarinet/susLong/DCClar_susLong_D2_v2_rr1_sum.wav"
+    },
+    {
+     "file": "01.wav",
+     "root": 58.05,
+     "source": "Woodwinds/Clarinet/susLong/DCClar_susLong_A#2_v2_rr1_sum.wav"
+    },
+    {
+     "file": "02.wav",
+     "root": 62.05,
+     "source": "Woodwinds/Clarinet/susLong/DCClar_susLong_D3_v2_rr1_sum.wav"
+    },
+    {
+     "file": "03.wav",
+     "root": 70.05,
+     "source": "Woodwinds/Clarinet/susLong/DCClar_susLong_A#3_v2_rr1_sum.wav"
+    },
+    {
+     "file": "04.wav",
+     "root": 74.05,
+     "source": "Woodwinds/Clarinet/susLong/DCClar_susLong_D4_v2_rr1_sum.wav"
+    },
+    {
+     "file": "05.wav",
+     "root": 82.05,
+     "source": "Woodwinds/Clarinet/susLong/DCClar_susLong_A#4_v2_rr1_sum.wav"
+    },
+    {
+     "file": "06.wav",
+     "root": 86.05,
+     "source": "Woodwinds/Clarinet/susLong/DCClar_susLong_D5_v2_rr1_sum.wav"
+    }
+   ]
+  },
+  {
+   "id": "horn",
+   "label": "French horn",
+   "range": [
+    34,
+    77
+   ],
+   "sustained": true,
+   "zones": [
+    {
+     "file": "00.wav",
+     "root": 35.95,
+     "source": "Brass/F Horn/sus/MOHorn_sus_C1_v2_1.wav"
+    },
+    {
+     "file": "01.wav",
+     "root": 43.05,
+     "source": "Brass/F Horn/sus/MOHorn_sus_G1_v2_1.wav"
+    },
+    {
+     "file": "02.wav",
+     "root": 49.95,
+     "source": "Brass/F Horn/sus/MOHorn_sus_D2_v2_1.wav"
+    },
+    {
+     "file": "03.wav",
+     "root": 57.05,
+     "source": "Brass/F Horn/sus/MOHorn_sus_A2_v2_1.wav"
+    }
+   ]
+  },
+  {
+   "id": "piano",
+   "label": "Piano",
+   "range": [
+    21,
+    108
+   ],
+   "sustained": false,
+   "zones": [
+    {
+     "file": "00.wav",
+     "root": 21.05,
+     "source": "Keys/Upright Piano/Player_dyn2_rr1_000.wav"
+    },
+    {
+     "file": "01.wav",
+     "root": 25.15,
+     "source": "Keys/Upright Piano/Player_dyn2_rr1_002.wav"
+    },
+    {
+     "file": "02.wav",
+     "root": 29.15,
+     "source": "Keys/Upright Piano/Player_dyn2_rr1_004.wav"
+    },
+    {
+     "file": "03.wav",
+     "root": 32.95,
+     "source": "Keys/Upright Piano/Player_dyn2_rr1_006.wav"
+    },
+    {
+     "file": "04.wav",
+     "root": 36.95,
+     "source": "Keys/Upright Piano/Player_dyn2_rr1_008.wav"
+    },
+    {
+     "file": "05.wav",
+     "root": 41.05,
+     "source": "Keys/Upright Piano/Player_dyn2_rr1_010.wav"
+    },
+    {
+     "file": "06.wav",
+     "root": 44.95,
+     "source": "Keys/Upright Piano/Player_dyn2_rr1_012.wav"
+    },
+    {
+     "file": "07.wav",
+     "root": 49.05,
+     "source": "Keys/Upright Piano/Player_dyn2_rr1_014.wav"
+    },
+    {
+     "file": "08.wav",
+     "root": 53.05,
+     "source": "Keys/Upright Piano/Player_dyn2_rr1_016.wav"
+    },
+    {
+     "file": "09.wav",
+     "root": 57.05,
+     "source": "Keys/Upright Piano/Player_dyn2_rr1_018.wav"
+    },
+    {
+     "file": "10.wav",
+     "root": 61.05,
+     "source": "Keys/Upright Piano/Player_dyn2_rr1_020.wav"
+    },
+    {
+     "file": "11.wav",
+     "root": 65.05,
+     "source": "Keys/Upright Piano/Player_dyn2_rr1_022.wav"
+    },
+    {
+     "file": "12.wav",
+     "root": 69.05,
+     "source": "Keys/Upright Piano/Player_dyn2_rr1_024.wav"
+    },
+    {
+     "file": "13.wav",
+     "root": 73.05,
+     "source": "Keys/Upright Piano/Player_dyn2_rr1_026.wav"
+    },
+    {
+     "file": "14.wav",
+     "root": 77.05,
+     "source": "Keys/Upright Piano/Player_dyn2_rr1_028.wav"
+    },
+    {
+     "file": "15.wav",
+     "root": 81.05,
+     "source": "Keys/Upright Piano/Player_dyn2_rr1_030.wav"
+    },
+    {
+     "file": "16.wav",
+     "root": 85.15,
+     "source": "Keys/Upright Piano/Player_dyn2_rr1_032.wav"
+    },
+    {
+     "file": "17.wav",
+     "root": 89.15,
+     "source": "Keys/Upright Piano/Player_dyn2_rr1_034.wav"
+    },
+    {
+     "file": "18.wav",
+     "root": 93.15,
+     "source": "Keys/Upright Piano/Player_dyn2_rr1_036.wav"
+    },
+    {
+     "file": "19.wav",
+     "root": 97.15,
+     "source": "Keys/Upright Piano/Player_dyn2_rr1_038.wav"
+    },
+    {
+     "file": "20.wav",
+     "root": 101.65,
+     "source": "Keys/Upright Piano/Player_dyn2_rr1_040.wav"
+    },
+    {
+     "file": "21.wav",
+     "root": 105.75,
+     "source": "Keys/Upright Piano/Player_dyn2_rr1_042.wav"
+    }
+   ]
+  },
+  {
+   "id": "harp",
+   "label": "Harp",
+   "range": [
+    24,
+    103
+   ],
+   "sustained": false,
+   "zones": [
+    {
+     "file": "00.wav",
+     "root": 34.85,
+     "source": "Strings/Harp/KSHarp_B1_mf.wav"
+    },
+    {
+     "file": "01.wav",
+     "root": 40.95,
+     "source": "Strings/Harp/KSHarp_F2_mf.wav"
+    },
+    {
+     "file": "02.wav",
+     "root": 44.95,
+     "source": "Strings/Harp/KSHarp_A2_mf.wav"
+    },
+    {
+     "file": "03.wav",
+     "root": 51.95,
+     "source": "Strings/Harp/KSHarp_E3_mf.wav"
+    },
+    {
+     "file": "04.wav",
+     "root": 58.85,
+     "source": "Strings/Harp/KSHarp_B3_mf.wav"
+    },
+    {
+     "file": "05.wav",
+     "root": 65.05,
+     "source": "Strings/Harp/KSHarp_F4_mf.wav"
+    },
+    {
+     "file": "06.wav",
+     "root": 68.95,
+     "source": "Strings/Harp/KSHarp_A4_mf.wav"
+    },
+    {
+     "file": "07.wav",
+     "root": 75.65,
+     "source": "Strings/Harp/KSHarp_A6_mf.wav"
+    },
+    {
+     "file": "08.wav",
+     "root": 82.95,
+     "source": "Strings/Harp/KSHarp_B5_mf.wav"
+    },
+    {
+     "file": "09.wav",
+     "root": 88.95,
+     "source": "Strings/Harp/KSHarp_F6_mf.wav"
+    },
+    {
+     "file": "10.wav",
+     "root": 94.95,
+     "source": "Strings/Harp/KSHarp_B6_mf.wav"
+    }
+   ]
+  },
+  {
+   "id": "marimba",
+   "label": "Marimba",
+   "range": [
+    45,
+    96
+   ],
+   "sustained": false,
+   "zones": [
+    {
+     "file": "00.wav",
+     "root": 48.05,
+     "source": "Percussion/Marimba/Marimba_hit_Outrigger_C2_loud_01.wav"
+    },
+    {
+     "file": "01.wav",
+     "root": 55.05,
+     "source": "Percussion/Marimba/Marimba_hit_Outrigger_G2_loud_01.wav"
+    },
+    {
+     "file": "02.wav",
+     "root": 59.05,
+     "source": "Percussion/Marimba/Marimba_hit_Outrigger_B2_loud_01.wav"
+    },
+    {
+     "file": "03.wav",
+     "root": 65.05,
+     "source": "Percussion/Marimba/Marimba_hit_Outrigger_F3_loud_01.wav"
+    },
+    {
+     "file": "04.wav",
+     "root": 72.05,
+     "source": "Percussion/Marimba/Marimba_hit_Outrigger_C4_loud_01.wav"
+    },
+    {
+     "file": "05.wav",
+     "root": 78.95,
+     "source": "Percussion/Marimba/Marimba_hit_Outrigger_G4_loud_01.wav"
+    },
+    {
+     "file": "06.wav",
+     "root": 83.05,
+     "source": "Percussion/Marimba/Marimba_hit_Outrigger_B4_loud_01.wav"
+    },
+    {
+     "file": "07.wav",
+     "root": 88.95,
+     "source": "Percussion/Marimba/Marimba_hit_Outrigger_F5_loud_01.wav"
+    }
+   ]
+  }
+ ]
+}

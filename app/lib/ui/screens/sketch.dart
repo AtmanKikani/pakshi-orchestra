@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import '../../app_state.dart';
 import '../../audio/engine.dart';
 import '../../data/catalog.dart';
+import '../../data/instruments.dart';
 import '../../music/genres.dart';
 import '../../music/model.dart';
 import '../theme.dart';
@@ -145,9 +146,9 @@ class _SketchScreenState extends State<SketchScreen> {
                     itemBuilder: (_, i) => _LaneRow(
                       lane: p.lanes[i],
                       onPart: () async {
-                        final part = await showRolePicker(context, p.lanes[i]);
-                        if (part != null) {
-                          app.setPart(p.lanes[i], part);
+                        final pick = await showRolePicker(context, p.lanes[i]);
+                        if (pick != null) {
+                          app.setPart(p.lanes[i], pick.$1, sound: pick.$2);
                           _changed();
                         }
                       },
@@ -264,14 +265,22 @@ class _LaneRow extends StatelessWidget {
           Row(
             children: [
               GestureDetector(
-                onTap: () => AudioEngine.instance.previewUnit(sp.units[lane.unit]),
+                onTap: () =>
+                    AudioEngine.instance.previewCall(sp.units[lane.unit], AppState.i.instruments.byId[lane.sound]),
                 child: BirdAvatar(species: sp, size: 28, ring: color),
               ),
               const SizedBox(width: 8),
               Expanded(
                 child: Text(sp.common, style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w600)),
               ),
-              RoleChip(label: lane.part.label, color: color, dropdown: true, onTap: onPart),
+              RoleChip(
+                label: lane.isBird
+                    ? lane.part.label
+                    : '${lane.part.label} · ${soundLabel(lane.sound, AppState.i.instruments)}',
+                color: color,
+                dropdown: true,
+                onTap: onPart,
+              ),
             ],
           ),
           const SizedBox(height: 6),

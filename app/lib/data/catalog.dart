@@ -1,3 +1,5 @@
+import 'dart:typed_data';
+
 const roleFamilies = ['percussion', 'bass', 'melody', 'texture'];
 
 class CallUnit {
@@ -11,6 +13,12 @@ class CallUnit {
   final double rootHz;
   final double snr;
   final Map<String, double> roles;
+
+  /// Intonation every [hop] seconds: pitch in cents around [rootMidi], loudness 0..1.
+  final double hop;
+  final Float32List cents;
+  final Float32List amp;
+  final bool contourPitched;
   CallUnit.fromJson(String base, Map<String, dynamic> j)
     : asset = '$base/${j['file']}',
       xc = int.parse('${j['xc']}'),
@@ -21,7 +29,17 @@ class CallUnit {
       rootMidi = (j['rootMidi'] as num).toDouble(),
       rootHz = (j['rootHz'] as num).toDouble(),
       snr = (j['snr'] as num).toDouble(),
-      roles = (j['roles'] as Map).map((k, v) => MapEntry(k as String, (v as num).toDouble()));
+      roles = (j['roles'] as Map).map((k, v) => MapEntry(k as String, (v as num).toDouble())),
+      hop = ((j['contour']?['hop'] ?? 0.005) as num).toDouble(),
+      cents = Float32List.fromList(
+        ((j['contour']?['cents'] as List?) ?? const [0]).map((v) => (v as num).toDouble()).toList(),
+      ),
+      amp = Float32List.fromList(
+        ((j['contour']?['amp'] as List?) ?? const [100]).map((v) => (v as num).toDouble() / 100).toList(),
+      ),
+      contourPitched = j['contour']?['pitched'] as bool? ?? false;
+
+  double get seconds => durationMs / 1000;
 }
 
 class Recording {

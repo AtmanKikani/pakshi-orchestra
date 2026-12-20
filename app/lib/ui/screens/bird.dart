@@ -1,15 +1,28 @@
+import 'dart:io';
+
 import 'package:material_ui/material_ui.dart';
+import 'package:path_provider/path_provider.dart';
+import 'package:share_plus/share_plus.dart';
 
 import '../../app_state.dart';
 import '../../audio/engine.dart';
 import '../../data/catalog.dart';
+import '../../music/midi.dart';
 import '../theme.dart';
+import '../widgets/sound_chooser.dart';
 import '../widgets/bird_avatar.dart';
 import 'sketch.dart';
 
-class BirdScreen extends StatelessWidget {
+class BirdScreen extends StatefulWidget {
   final Species s;
   const BirdScreen(this.s, {super.key});
+  @override
+  State<BirdScreen> createState() => _BirdScreenState();
+}
+
+class _BirdScreenState extends State<BirdScreen> {
+  String hearAs = 'bird';
+  Species get s => widget.s;
 
   @override
   Widget build(BuildContext context) {
@@ -78,6 +91,10 @@ class BirdScreen extends StatelessWidget {
                       ],
                     ),
                     const SizedBox(height: 8),
+                    const Text('Hear each call as', style: TextStyle(fontSize: 12, color: Pk.muted)),
+                    const SizedBox(height: 6),
+                    SoundChooser(value: hearAs, onChanged: (v) => setState(() => hearAs = v)),
+                    const SizedBox(height: 10),
                     for (final (i, u) in s.units.indexed) _unitRow(i, u),
                     const SizedBox(height: 16),
                     const Text('Recordings', style: TextStyle(fontSize: 15, fontWeight: FontWeight.w600)),
@@ -115,6 +132,20 @@ class BirdScreen extends StatelessWidget {
     );
   }
 
+  Future<void> _shareMidi(CallUnit u) async {
+    final ins = AppState.i.instruments.byId[hearAs];
+    final bytes = callToMidi(s, u, program: ins?.gmProgram ?? 40);
+    final dir = await getTemporaryDirectory();
+    final f = File('${dir.path}/${s.common.replaceAll(' ', '_')}_XC${u.xc}.mid');
+    await f.writeAsBytes(bytes);
+    await SharePlus.instance.share(
+      ShareParams(
+        files: [XFile(f.path, mimeType: 'audio/midi')],
+        text: '${s.common} call as MIDI (pitch bend range 24)',
+      ),
+    );
+  }
+
   Widget _stat(String k, String v, {Color? color}) => Expanded(
     child: Container(
       margin: const EdgeInsets.only(right: 8),
@@ -143,7 +174,10 @@ class BirdScreen extends StatelessWidget {
       decoration: BoxDecoration(color: Pk.surface, borderRadius: BorderRadius.circular(12)),
       child: Row(
         children: [
-          IconButton(icon: const Icon(Icons.play_arrow_rounded), onPressed: () => AudioEngine.instance.previewUnit(u)),
+          IconButton(
+            icon: const Icon(Icons.play_arrow_rounded),
+            onPressed: () => AudioEngine.instance.previewCall(u, AppState.i.instruments.byId[hearAs]),
+          ),
           Expanded(
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
@@ -159,6 +193,11 @@ class BirdScreen extends StatelessWidget {
             ),
           ),
           RoleChip(label: cap(best), color: Pk.role(best)),
+          IconButton(
+            tooltip: 'Share as MIDI',
+            icon: const Icon(Icons.piano, size: 20, color: Pk.muted),
+            onPressed: () => _shareMidi(u),
+          ),
         ],
       ),
     );

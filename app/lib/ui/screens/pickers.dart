@@ -6,10 +6,13 @@ import '../../data/catalog.dart';
 import '../../music/genres.dart';
 import '../../music/model.dart';
 import '../theme.dart';
+import '../../data/instruments.dart';
 import '../widgets/bird_avatar.dart';
+import '../widgets/sound_chooser.dart';
 
-Future<Part?> showRolePicker(BuildContext context, Lane lane) =>
-    showModalBottomSheet<Part>(context: context, isScrollControlled: true, builder: (_) => _RolePicker(lane));
+/// Picks a bird's part and what plays it (the call itself, or an instrument).
+Future<(Part, String)?> showRolePicker(BuildContext context, Lane lane) =>
+    showModalBottomSheet<(Part, String)>(context: context, isScrollControlled: true, builder: (_) => _RolePicker(lane));
 
 class _RolePicker extends StatefulWidget {
   final Lane lane;
@@ -20,6 +23,10 @@ class _RolePicker extends StatefulWidget {
 
 class _RolePickerState extends State<_RolePicker> {
   late Part sel = widget.lane.part;
+  late String sound = widget.lane.sound;
+
+  void _preview(Species sp, Part part) =>
+      AudioEngine.instance.previewCall(sp.units[sp.bestUnitFor(part.family)], AppState.i.instruments.byId[sound]);
 
   @override
   Widget build(BuildContext context) {
@@ -63,6 +70,23 @@ class _RolePickerState extends State<_RolePicker> {
               ],
             ),
             const SizedBox(height: 12),
+            const Text('Played by', style: TextStyle(fontSize: 13, fontWeight: FontWeight.w600)),
+            const SizedBox(height: 2),
+            const Text(
+              'An instrument plays the call\'s own glides and swells, like a violinist imitating the bird.',
+              style: TextStyle(fontSize: 12, color: Pk.muted),
+            ),
+            const SizedBox(height: 8),
+            SoundChooser(
+              value: sound,
+              onChanged: (v) {
+                setState(() => sound = v);
+                _preview(sp, sel);
+              },
+            ),
+            const SizedBox(height: 14),
+            const Text('Part', style: TextStyle(fontSize: 13, fontWeight: FontWeight.w600)),
+            const SizedBox(height: 8),
             for (final part in Part.values) _partRow(sp, part),
             const SizedBox(height: 10),
             if (betterFits.isNotEmpty)
@@ -86,8 +110,11 @@ class _RolePickerState extends State<_RolePicker> {
                 foregroundColor: Pk.bg,
                 shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
               ),
-              onPressed: () => Navigator.pop(context, sel),
-              child: Text('Use as ${sel.label}', style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 16)),
+              onPressed: () => Navigator.pop(context, (sel, sound)),
+              child: Text(
+                'Use as ${sel.label}${sound == 'bird' ? '' : ' · ${soundLabel(sound, AppState.i.instruments)}'}',
+                style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 16),
+              ),
             ),
           ],
         ),
@@ -110,7 +137,7 @@ class _RolePickerState extends State<_RolePicker> {
           IconButton(
             tooltip: 'Preview',
             icon: const Icon(Icons.play_arrow_rounded, size: 18),
-            onPressed: () => AudioEngine.instance.previewUnit(sp.units[sp.bestUnitFor(part.family)]),
+            onPressed: () => _preview(sp, part),
           ),
           Expanded(
             child: InkWell(

@@ -2,6 +2,7 @@ import 'package:flutter/foundation.dart';
 
 import 'audio/engine.dart';
 import 'data/catalog.dart';
+import 'data/instruments.dart';
 import 'data/store.dart';
 import 'music/generator.dart';
 import 'music/genres.dart';
@@ -10,9 +11,12 @@ import 'music/model.dart';
 /// App-wide state: the catalogue, the birds picked on a walk, favourites
 /// and the project open in Sketch or Studio.
 class AppState extends ChangeNotifier {
-  AppState(this.catalog, this.favourites) : sketcher = SketchGenerator(catalog), extender = RuleExtender(catalog);
+  AppState(this.catalog, this.favourites, this.instruments)
+    : sketcher = SketchGenerator(catalog),
+      extender = RuleExtender(catalog);
 
   final Catalog catalog;
+  final InstrumentSet instruments;
   final Set<String> favourites;
   final SketchGenerator sketcher;
   final NoteExtender extender;
@@ -64,8 +68,13 @@ class AppState extends ChangeNotifier {
     notifyListeners();
   }
 
-  void setPart(Lane lane, Part part) {
+  void setPart(Lane lane, Part part, {String? sound}) {
     final sp = catalog.byCode[lane.speciesCode]!;
+    if (sound != null) lane.sound = sound;
+    if (lane.part == part) {
+      notifyListeners();
+      return; // only the sound changed: keep the notes
+    }
     lane
       ..part = part
       ..unit = sp.bestUnitFor(part.family);

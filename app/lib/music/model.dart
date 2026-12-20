@@ -45,6 +45,10 @@ class Lane {
   double volume;
   double pan;
   bool muted;
+
+  /// 'bird' plays the call itself; an instrument id (violin, piano...) plays
+  /// that instrument in the call's intonation.
+  String sound;
   List<Note> notes;
   Lane({
     required this.speciesCode,
@@ -53,8 +57,11 @@ class Lane {
     this.volume = 0.8,
     this.pan = 0,
     this.muted = false,
+    this.sound = 'bird',
     List<Note>? notes,
   }) : notes = notes ?? [];
+
+  bool get isBird => sound == 'bird';
 
   Map<String, dynamic> toJson() => {
     'sp': speciesCode,
@@ -63,6 +70,7 @@ class Lane {
     'vol': volume,
     'pan': pan,
     'mute': muted,
+    'snd': sound,
     'n': notes.map((n) => n.toJson()).toList(),
   };
   factory Lane.fromJson(Map<String, dynamic> j) => Lane(
@@ -72,6 +80,7 @@ class Lane {
     volume: (j['vol'] as num).toDouble(),
     pan: (j['pan'] as num).toDouble(),
     muted: j['mute'] as bool? ?? false,
+    sound: j['snd'] as String? ?? 'bird',
     notes: (j['n'] as List).map((e) => Note.fromJson(e as Map<String, dynamic>)).toList(),
   );
 }

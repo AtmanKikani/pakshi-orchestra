@@ -78,8 +78,16 @@ def get_bytes(url, cache_name):
     p = CACHE / "files" / cache_name
     if p.exists():
         return p.read_bytes()
-    r = requests.get(url, headers=UA, timeout=180)
-    r.raise_for_status()
+    for attempt in range(6):  # this connection drops often; retry with backoff
+        try:
+            r = requests.get(url, headers=UA, timeout=180)
+            r.raise_for_status()
+            break
+        except (requests.ConnectionError, requests.Timeout, requests.exceptions.ChunkedEncodingError) as e:
+            if attempt == 5:
+                raise
+            log(f"   retry {attempt + 1} after {type(e).__name__}")
+            time.sleep(3 * 2 ** attempt)
     p.parent.mkdir(parents=True, exist_ok=True)
     p.write_bytes(r.content)
     return r.content
@@ -405,6 +413,81 @@ def inat_photo(sci: str, dest: Path):
 
 # ---------------------------------------------------------------- main
 
+# ---------------------------------------------------------------- intonation
+
+def contour(y: np.ndarray, root_hz: float):
+    """The call's intonation: pitch in cents around its root and loudness, every 5 ms.
+    Instruments in the app follow this to play "in the style" of the call."""
+    import librosa
+    hop = 240
+    f0, vflag, _ = librosa.pyin(y.astype(np.float32), fmin=100, fmax=10000, sr=SR, frame_length=2048, hop_length=hop)
+    rms = librosa.feature.rms(y=y.astype(np.float32), frame_length=960, hop_length=hop)[0]
+    n = min(len(f0), len(rms))
+    f0, vflag, rms = f0[:n], vflag[:n], rms[:n]
+    amp = rms / (rms.max() or 1)
+    loud = amp > 0.1
+    cents = np.full(n, np.nan)
+    ok = vflag & loud & np.isfinite(f0)
+    cents[ok] = 1200 * np.log2(f0[ok] / root_hz)
+    pitched = ok.sum() >= max(3, 0.2 * loud.sum())
+    if not pitched:
+        cents[:] = 0.0
+    else:
+        idx = np.arange(n)
+        cents = np.interp(idx, idx[ok], cents[ok])  # hold and bridge across unvoiced frames
+        from scipy.ndimage import median_filter
+        cents = median_filter(cents, size=5, mode="nearest")  # removes single-frame octave slips
+        cents = np.clip(cents, -2400, 2400)
+    return {"hop": hop / SR, "pitched": bool(pitched),
+            "cents": [int(round(c)) for c in cents], "amp": [int(round(a * 100)) for a in amp]}
+
+
+def write_call_midi(path: Path, unit: dict):
+    """One call as a MIDI file: a single note whose pitch bends (range 24 semitones)
+    and expression (CC11) follow the call, so any instrument can play its intonation."""
+    import mido
+    c = unit["contour"]
+    mid = mido.MidiFile(ticks_per_beat=480)
+    tr = mido.MidiTrack()
+    mid.tracks.append(tr)
+    tr.append(mido.MetaMessage("set_tempo", tempo=500000))  # 120 BPM: 1 tick = 1.04 ms
+    tr.append(mido.MetaMessage("track_name", name=path.stem))
+    for cc, v in ((101, 0), (100, 0), (6, 24), (38, 0)):  # RPN 0: bend range +-24 semitones
+        tr.append(mido.Message("control_change", control=cc, value=v))
+    root = unit["rootMidi"]
+    note = int(min(127, max(0, round(root))))
+    offset = (root - note) * 100
+    ticks_per_s = 960
+    step = c["hop"]
+    tr.append(mido.Message("control_change", control=11, value=int(c["amp"][0] * 1.27)))
+    tr.append(mido.Message("note_on", note=note, velocity=100))
+    last_t, last_bend, last_cc = 0, None, None
+    for i, (ct, a) in enumerate(zip(c["cents"], c["amp"])):
+        t = int(round(i * step * ticks_per_s))
+        bend = int(max(-8192, min(8191, (ct + offset) / 2400 * 8191)))
+        cc = int(a * 1.27)
+        if i % 2 == 0 and (bend != last_bend or cc != last_cc):  # every 10 ms when something changes
+            dt = t - last_t
+            if bend != last_bend:
+                tr.append(mido.Message("pitchwheel", pitch=bend, time=dt))
+                dt = 0
+            if cc != last_cc:
+                tr.append(mido.Message("control_change", control=11, value=cc, time=dt))
+            last_t, last_bend, last_cc = t, bend, cc
+    end = int(round(len(c["cents"]) * step * ticks_per_s))
+    tr.append(mido.Message("note_off", note=note, velocity=0, time=max(0, end - last_t)))
+    path.parent.mkdir(parents=True, exist_ok=True)
+    mid.save(path)
+
+
+def add_intonation(meta, pack_dir: Path):
+    for u in meta["units"]:
+        if "contour" not in u:
+            y, _ = sf.read(pack_dir / u["file"], dtype="float64")
+            u["contour"] = contour(y, u["rootHz"])
+        write_call_midi(ROOT / "midi" / meta["code"] / (Path(u["file"]).stem + ".mid"), u)
+
+
 def summarise(meta):
     """Species role scores: mean of the better half of its calls, so one odd call
     doesn't decide. Texture is the fallback part, so it has to win clearly."""
@@ -434,6 +517,7 @@ def refresh(region_name, region_code):
         meta = json.loads(mp.read_text())
         meta["recentSightings"] = seen.get(meta["code"], meta.get("recentSightings", 0))
         summarise(meta)
+        add_intonation(meta, mp.parent)
         if "motif" in meta:
             meta["motif"]["notes"] = sorted(meta["motif"]["notes"])
         if "photo" not in meta:
@@ -503,6 +587,7 @@ def build_species(t, seen):
     if photo:
         meta["photo"] = {"file": "photo.jpg", **photo}
     summarise(meta)
+    add_intonation(meta, d)
     (d / "meta.json").write_text(json.dumps(meta, indent=1, ensure_ascii=False))
     return index_row(meta)
 

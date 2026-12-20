@@ -4,6 +4,7 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 
 import 'catalog.dart';
+import 'instruments.dart';
 
 /// Reads the bundled packs (assets/packs/index.json and each meta.json).
 Future<Catalog> loadCatalog() async {
@@ -19,5 +20,17 @@ Future<Catalog> loadCatalog() async {
     return Catalog(index['region'] as String? ?? '', list);
   } on FlutterError {
     return Catalog('', []);
+  }
+}
+
+Future<InstrumentSet> loadInstruments() async {
+  const root = 'assets/instruments';
+  try {
+    final j = jsonDecode(await rootBundle.loadString('$root/index.json')) as Map<String, dynamic>;
+    return InstrumentSet([
+      for (final i in j['instruments'] as List) Instrument.fromJson(root, i as Map<String, dynamic>),
+    ]);
+  } on FlutterError {
+    return InstrumentSet.empty;
   }
 }

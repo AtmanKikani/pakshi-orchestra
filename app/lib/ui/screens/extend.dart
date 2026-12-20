@@ -49,7 +49,7 @@ class _ExtendSheetState extends State<_ExtendSheet> {
       return;
     }
     setState(() => busy = true);
-    final mix = await e.render(versions![i], AppState.i.catalog, loop: false);
+    final mix = await e.render(versions![i], AppState.i.catalog, AppState.i.instruments, loop: false);
     await e.playMix(mix, loop: false);
     setState(() {
       busy = false;

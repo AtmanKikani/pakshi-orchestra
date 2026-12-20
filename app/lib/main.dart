@@ -14,7 +14,7 @@ Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   final store = await Store.open();
   final catalog = await loadCatalog();
-  AppState.i = AppState(catalog, await store.favourites());
+  AppState.i = AppState(catalog, await store.favourites(), await loadInstruments());
   await AudioEngine.instance.init();
   runApp(const PakshiApp());
 }

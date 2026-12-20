@@ -7,6 +7,8 @@ import 'mini_test.dart';
 import '../../app/lib/audio/renderer.dart';
 import '../../app/lib/audio/wav.dart';
 import '../../app/lib/data/catalog.dart';
+import '../../app/lib/data/instruments.dart';
+import '../../app/lib/music/midi.dart';
 import '../../app/lib/music/generator.dart';
 import '../../app/lib/music/genres.dart';
 import '../../app/lib/music/model.dart';
@@ -22,16 +24,36 @@ Catalog loadPacks() {
   return Catalog('test', list);
 }
 
-RenderJob jobFor(Project p, Catalog c, {required bool loop}) {
+InstrumentSet loadInstruments() {
+  final f = File('assets/instruments/index.json');
+  if (!f.existsSync()) return InstrumentSet.empty;
+  final j = jsonDecode(f.readAsStringSync()) as Map<String, dynamic>;
+  return InstrumentSet([
+    for (final i in j['instruments'] as List) Instrument.fromJson('assets/instruments', i as Map<String, dynamic>),
+  ]);
+}
+
+final _wavs = <String, Float32List>{};
+Float32List wav(String path) => _wavs.putIfAbsent(path, () => decodeWav(File(path).readAsBytesSync()).samples);
+
+RenderJob jobFor(Project p, Catalog c, {required bool loop, InstrumentSet? inst}) {
   final samples = <String, Float32List>{};
   final roots = <String, double>{};
+  final insts = <String, LaneInstrument>{};
   for (var i = 0; i < p.lanes.length; i++) {
-    final sp = c.byCode[p.lanes[i].speciesCode]!;
-    final u = sp.units[p.lanes[i].unit];
-    samples['$i'] = decodeWav(File(u.asset).readAsBytesSync()).samples;
+    final lane = p.lanes[i];
+    final sp = c.byCode[lane.speciesCode]!;
+    final u = sp.units[lane.unit];
     roots['$i'] = u.rootMidi;
+    final ins = inst?.byId[lane.sound];
+    if (ins != null) {
+      insts['$i'] = LaneInstrument([for (final z in ins.zones) wav(z.asset)], [for (final z in ins.zones) z.root],
+          ins.lo, ins.hi, ins.sustained, u.cents, u.amp, u.hop);
+    } else {
+      samples['$i'] = wav(u.asset);
+    }
   }
-  return RenderJob(p.toJson(), samples, roots, loop: loop);
+  return RenderJob(p.toJson(), samples, roots, loop: loop, instruments: insts);
 }
 
 void main() {
@@ -95,6 +117,59 @@ void main() {
     print('Extended: ${ext.bars} bars, ${ext.seconds.toStringAsFixed(1)} s in ${sw.elapsedMilliseconds} ms');
     expect(full.every((v) => v.isFinite), isTrue);
     if (out != null) File('$out/extended-lofi.wav').writeAsBytesSync(encodeWav24Stereo(full, engineRate));
+  });
+
+  test('instruments play the birds\' intonation cleanly, and MIDI export is valid', () {
+    final inst = loadInstruments();
+    if (inst.list.isEmpty || cat.species.length < 2) {
+      markTestSkipped('instruments or packs not built yet');
+      return;
+    }
+    final birds = cat.species.take(min(6, cat.species.length)).toList();
+    final p = SketchGenerator(cat).newSketch(birds, genres.first, seed: 11);
+    final ids = inst.list.map((i) => i.id).toList();
+    for (var i = 0; i < p.lanes.length; i++) {
+      if (p.lanes[i].part.family != 'percussion') p.lanes[i].sound = ids[i % ids.length];
+    }
+    final sw = Stopwatch()..start();
+    final mix = renderProject(jobFor(p, cat, loop: true, inst: inst));
+    print('Instruments: ${p.lanes.map((l) => '${cat.byCode[l.speciesCode]!.common}=${l.sound}').join(', ')} '
+        'in ${sw.elapsedMilliseconds} ms');
+    expect(mix.every((v) => v.isFinite), isTrue);
+    if (out != null) File('$out/instruments-lofi.wav').writeAsBytesSync(encodeWav24Stereo(mix, engineRate));
+    // each instrument alone on the koel's (or first bird's) call
+    final koel = cat.species.firstWhere((s) => s.common == 'Asian Koel', orElse: () => cat.species.first);
+    final u = koel.units[koel.bestUnitFor('melody')];
+    for (final ins in inst.list) {
+      final li = LaneInstrument([for (final z in ins.zones) wav(z.asset)], [for (final z in ins.zones) z.root],
+          ins.lo, ins.hi, ins.sustained, u.cents, u.amp, u.hop);
+      var t = u.rootMidi;
+      while (t > ins.hi) {
+        t -= 12;
+      }
+      while (t < ins.lo) {
+        t += 12;
+      }
+      final g = renderGesture(li, t, 0);
+      expect(g.every((v) => v.isFinite), isTrue);
+      if (out != null) {
+        final st = Float32List(g.length * 2);
+        var pk = 1e-9;
+        for (final v in g) {
+          pk = max(pk, v.abs());
+        }
+        for (var i = 0; i < g.length; i++) {
+          st[2 * i] = st[2 * i + 1] = g[i] / pk * 0.8;
+        }
+        File('$out/koel-on-${ins.id}.wav').writeAsBytesSync(encodeWav24Stereo(st, engineRate));
+      }
+    }
+    final midi = projectToMidi(p, cat, inst);
+    expect(String.fromCharCodes(midi.sublist(0, 4)), 'MThd');
+    if (out != null) {
+      File('$out/sketch.mid').writeAsBytesSync(midi);
+      File('$out/koel-call.mid').writeAsBytesSync(callToMidi(koel, u));
+    }
   });
 
   test('project JSON round trip', () {

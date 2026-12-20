@@ -11,9 +11,29 @@ class RenderJob {
   final Map<String, dynamic> project;
   final Map<String, Float32List> samples; // per lane index as string
   final Map<String, double> roots; // per lane index: the call's own pitch (MIDI)
+  final Map<String, LaneInstrument> instruments; // lanes played by an instrument
   final bool loop;
   final bool effects;
-  RenderJob(this.project, this.samples, this.roots, {required this.loop, this.effects = true});
+  RenderJob(
+    this.project,
+    this.samples,
+    this.roots, {
+    required this.loop,
+    this.effects = true,
+    this.instruments = const {},
+  });
+}
+
+/// An instrument playing a call: its samples plus the call's intonation.
+class LaneInstrument {
+  final List<Float32List> zones;
+  final List<double> zoneRoots;
+  final int lo, hi;
+  final bool sustained;
+  final Float32List cents; // call pitch around its root, per hop
+  final Float32List amp; // call loudness 0..1, per hop
+  final double hop;
+  LaneInstrument(this.zones, this.zoneRoots, this.lo, this.hi, this.sustained, this.cents, this.amp, this.hop);
 }
 
 /// Offline mixer. Every note is rendered with band-limited windowed-sinc
@@ -32,7 +52,8 @@ Float32List renderProject(RenderJob job) {
   for (var li = 0; li < p.lanes.length; li++) {
     final lane = p.lanes[li];
     final src = job.samples['$li'];
-    if (lane.muted || src == null || src.isEmpty) continue;
+    final inst = job.instruments['$li'];
+    if (lane.muted || ((src == null || src.isEmpty) && inst == null)) continue;
     final root = job.roots['$li'] ?? 60;
     final angle = (lane.pan.clamp(-1.0, 1.0) + 1) * pi / 4;
     final panL = cos(angle), panR = sin(angle);
@@ -50,8 +71,24 @@ Float32List renderProject(RenderJob job) {
       if (n.step >= p.steps) continue;
       var start = n.step * stepLen;
       if (n.step.isOdd) start += g.swing * stepLen;
+      final gain = pow(n.vel, 1.5) * lane.volume * partGain;
+      if (inst != null) {
+        // An instrument performs the call: target note, then the call's glides and swells.
+        var target = (p.tuned && !lane.part.raw) ? n.midi.toDouble() : root;
+        while (target < inst.lo) {
+          target += 12;
+        }
+        while (target > inst.hi) {
+          target -= 12;
+        }
+        final noteSec = n.len * stepLen / engineRate;
+        final key = '$li:$target:${lane.part.oneShot ? 0 : n.len}';
+        final voice = cache.putIfAbsent(key, () => renderGesture(inst, target, lane.part.oneShot ? 0 : noteSec));
+        _addVoice(voice, start.round(), voice.length, voice.length, gain.toDouble() * 0.9, panL, panR, l, r);
+        continue;
+      }
       final rate = (p.tuned && !lane.part.raw) ? pow(2, (n.midi - root) / 12).toDouble() : 1.0;
-      final natural = src.length / rate;
+      final natural = src!.length / rate;
       double len;
       if (lane.part.oneShot) {
         len = natural;
@@ -59,7 +96,6 @@ Float32List renderProject(RenderJob job) {
         len = min(natural, n.len * stepLen + 0.04 * engineRate);
       }
       final gate = lane.part.oneShot ? natural : n.len * stepLen;
-      final gain = pow(n.vel, 1.5) * lane.volume * partGain;
       final voice = cache.putIfAbsent('$li:$rate', () => _pitched(src, rate));
       _addVoice(voice, start.round(), len.round(), gate.round(), gain.toDouble(), panL, panR, l, r);
     }
@@ -198,6 +234,61 @@ void _addVoice(
     l[o] += s * panL;
     r[o] += s * panR;
   }
+}
+
+/// One note of an instrument played in the call's intonation. The call's pitch
+/// contour bends the note and, for bowed and blown instruments, its loudness
+/// shapes the swell. A call longer than the note is played faster (down to a
+/// quarter of its length) so its shape survives; sustained instruments hold
+/// the last pitch to the end of a longer note. [noteSec] 0 plays the call as is.
+Float32List renderGesture(LaneInstrument inst, double target, double noteSec) {
+  final gSec = inst.cents.length * inst.hop;
+  final tScale = (noteSec == 0 || gSec <= noteSec) ? 1.0 : max(0.25, noteSec / gSec);
+  final gestureSec = gSec * tScale;
+  final bodySec = (inst.sustained && noteSec > gestureSec) ? noteSec : gestureSec;
+  final releaseSec = inst.sustained ? 0.09 : 0.45;
+  var z = 0;
+  for (var i = 1; i < inst.zones.length; i++) {
+    if ((inst.zoneRoots[i] - target).abs() < (inst.zoneRoots[z] - target).abs()) z = i;
+  }
+  final src = inst.zones[z];
+  final base = target - inst.zoneRoots[z];
+  final n = ((bodySec + releaseSec) * engineRate).round();
+  final out = Float32List(n);
+  final frameSec = inst.hop * tScale;
+  final last = inst.cents.length - 1;
+  final smooth = 1 - exp(-1 / (0.006 * engineRate)); // 6 ms glide so the contour never zippers
+  var semis = base + inst.cents[0] / 100;
+  var env = 0.0;
+  var pos = 0.0;
+  for (var j = 0; j < n; j++) {
+    final t = j / engineRate;
+    final f = t / frameSec;
+    final i0 = min(last, f.floor());
+    final i1 = min(last, i0 + 1);
+    final fr = min(1.0, f - i0);
+    final c = inst.cents[i0] + (inst.cents[i1] - inst.cents[i0]) * fr;
+    final a = inst.amp[i0] + (inst.amp[i1] - inst.amp[i0]) * fr;
+    semis += (base + c / 100 - semis) * smooth;
+    var want = inst.sustained ? pow(max(0.0, a), 0.6).toDouble() : 1.0;
+    if (inst.sustained && t > gestureSec) want = pow(max(0.0, inst.amp[last]), 0.6).toDouble();
+    if (t > bodySec) want = 0; // release
+    final k = want > env ? (inst.sustained ? smooth : 1.0) : 1 - exp(-1 / (releaseSec / 4 * engineRate));
+    env += (want - env) * k;
+    final rate = pow(2, semis / 12).toDouble();
+    final cutoff = rate > 1 ? 1 / rate : 1.0;
+    final reach = (_zeros / cutoff).ceil();
+    final cpos = pos.floor();
+    if (cpos >= src.length) break;
+    var acc = 0.0;
+    final lo = max(0, cpos - reach + 1), hi = min(src.length - 1, cpos + reach);
+    for (var s = lo; s <= hi; s++) {
+      acc += src[s] * _k((pos - s) * cutoff);
+    }
+    out[j] = acc * cutoff * env;
+    pos += rate;
+  }
+  return out;
 }
 
 // ---------------------------------------------------------------- effects

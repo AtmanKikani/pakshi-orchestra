@@ -55,3 +55,19 @@ for live search.
 Bird recordings: [xeno-canto.org](https://xeno-canto.org), each under its recordist's Creative Commons
 licence (listed per call in the app and in exports). Photos: iNaturalist contributors (credit shown in
 the app). Species lists: eBird. ND-licensed recordings are excluded because remixing is the point.
+
+## Instruments in the bird's intonation
+
+Every call is also stored as an intonation contour (pitch in cents around the call's root and loudness,
+every 5 ms, from pYIN). In Sketch, Studio or Bird detail, choose **Played by**: the bird as is, or violin,
+strings, cello, flute, clarinet, French horn, piano, harp or marimba. The instrument plays each note with the
+call's own glides and swells: the pitch contour bends the note (band-limited, time-varying sinc resampling of
+the instrument sample nearest the note), and for bowed and blown instruments the call's loudness shapes the
+swell. A call longer than its note is played faster (down to a quarter) so its shape survives.
+
+Instrument samples: [VSCO 2 Community Edition](https://github.com/sgossner/VSCO-2-CE) (CC0), built by
+`tools/packbuilder/build_instruments.py` (pitch of every sample measured, so tuning is exact).
+
+Every call is also a standalone MIDI file in `midi/<species>/` (one note, pitch bend range 24 semitones,
+CC11 expression). The app shares the same per call (Bird detail, piano icon) and exports whole pieces as MIDI
+with one track per bird.

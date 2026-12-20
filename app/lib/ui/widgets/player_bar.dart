@@ -33,7 +33,7 @@ class PlayerController extends ChangeNotifier {
     error = null;
     notifyListeners();
     try {
-      final mix = await AudioEngine.instance.render(p, AppState.i.catalog, loop: loop);
+      final mix = await AudioEngine.instance.render(p, AppState.i.catalog, AppState.i.instruments, loop: loop);
       _rendered = version;
       await AudioEngine.instance.playMix(mix, loop: loop);
     } catch (e) {

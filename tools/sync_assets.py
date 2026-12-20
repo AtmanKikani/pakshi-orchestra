@@ -3,7 +3,7 @@ from pathlib import Path
 import re
 
 app = Path(__file__).resolve().parents[1] / "app"
-dirs = sorted({p.parent.relative_to(app).as_posix() + "/" for p in (app / "assets" / "packs").rglob("*") if p.is_file()})
+dirs = sorted({p.parent.relative_to(app).as_posix() + "/" for p in (app / "assets").rglob("*") if p.is_file()})
 block = "  assets:\n" + "".join(f"    - {d}\n" for d in dirs)
 spec = (app / "pubspec.yaml").read_text()
 spec = re.sub(r"  assets:\n(?:    - .*\n)+", block, spec, count=1)

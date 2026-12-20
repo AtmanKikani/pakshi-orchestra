@@ -64,6 +64,16 @@ flutter:
   # the material Icons class.
   uses-material-design: true
   assets:
+    - assets/instruments/
+    - assets/instruments/cello/
+    - assets/instruments/clarinet/
+    - assets/instruments/flute/
+    - assets/instruments/harp/
+    - assets/instruments/horn/
+    - assets/instruments/marimba/
+    - assets/instruments/piano/
+    - assets/instruments/strings/
+    - assets/instruments/violin/
     - assets/packs/
     - assets/packs/ashpri1/
     - assets/packs/ashpri1/units/

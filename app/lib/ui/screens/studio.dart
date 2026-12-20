@@ -9,12 +9,15 @@ import '../../app_state.dart';
 import '../../audio/engine.dart';
 import '../../audio/renderer.dart';
 import '../../audio/wav.dart';
+import '../../data/instruments.dart';
 import '../../music/generator.dart';
 import '../../music/genres.dart';
+import '../../music/midi.dart';
 import '../../music/model.dart';
 import '../theme.dart';
 import '../widgets/bird_avatar.dart';
 import '../widgets/player_bar.dart';
+import '../widgets/sound_chooser.dart';
 import 'pickers.dart';
 import 'sketch.dart';
 
@@ -41,7 +44,7 @@ class _StudioScreenState extends State<StudioScreen> {
   Future<void> _export(Project p) async {
     setState(() => exporting = true);
     try {
-      final mix = await AudioEngine.instance.render(p, AppState.i.catalog, loop: false);
+      final mix = await AudioEngine.instance.render(p, AppState.i.catalog, AppState.i.instruments, loop: false);
       final dir = await getApplicationDocumentsDirectory();
       final safe = p.title.replaceAll(RegExp(r'[^A-Za-z0-9 _-]'), '').trim().replaceAll(' ', '_');
       final f = File('${dir.path}/$safe.wav');
@@ -55,6 +58,19 @@ class _StudioScreenState extends State<StudioScreen> {
     } finally {
       if (mounted) setState(() => exporting = false);
     }
+  }
+
+  Future<void> _exportMidi(Project p) async {
+    final dir = await getApplicationDocumentsDirectory();
+    final safe = p.title.replaceAll(RegExp(r'[^A-Za-z0-9 _-]'), '').trim().replaceAll(' ', '_');
+    final f = File('${dir.path}/$safe.mid');
+    await f.writeAsBytes(projectToMidi(p, AppState.i.catalog, AppState.i.instruments));
+    await SharePlus.instance.share(
+      ShareParams(
+        files: [XFile(f.path, mimeType: 'audio/midi')],
+        text: '${p.title}: one track per bird, pitch bend range 24 semitones.\n${_credits(p)}',
+      ),
+    );
   }
 
   String _credits(Project p) {
@@ -114,12 +130,17 @@ class _StudioScreenState extends State<StudioScreen> {
                         ],
                       ),
                     ),
-                    IconButton(
-                      tooltip: 'Export WAV',
-                      onPressed: exporting ? null : () => _export(p),
+                    PopupMenuButton<String>(
+                      tooltip: 'Export',
+                      enabled: !exporting,
                       icon: exporting
                           ? const SizedBox(width: 18, height: 18, child: CircularProgressIndicator(strokeWidth: 2))
                           : const Icon(Icons.ios_share),
+                      onSelected: (v) => v == 'midi' ? _exportMidi(p) : _export(p),
+                      itemBuilder: (_) => const [
+                        PopupMenuItem(value: 'wav', child: Text('Audio (24-bit WAV)')),
+                        PopupMenuItem(value: 'midi', child: Text('MIDI with bird intonation')),
+                      ],
                     ),
                     FilledButton(
                       style: FilledButton.styleFrom(
@@ -244,7 +265,7 @@ class _StudioScreenState extends State<StudioScreen> {
           ),
           const SizedBox(height: 8),
           SizedBox(
-            height: 176,
+            height: 200,
             child: switch (tabIdx) {
               0 => _notes(p, lane),
               1 => _sound(p, lane),
@@ -317,6 +338,17 @@ class _StudioScreenState extends State<StudioScreen> {
     return ListView(
       padding: EdgeInsets.zero,
       children: [
+        const Text('Played by', style: TextStyle(fontSize: 12, color: Pk.muted)),
+        const SizedBox(height: 6),
+        SoundChooser(
+          value: lane.sound,
+          onChanged: (v) {
+            lane.sound = v;
+            AudioEngine.instance.previewCall(sp.units[lane.unit], AppState.i.instruments.byId[v]);
+            _changed();
+          },
+        ),
+        const SizedBox(height: 4),
         Row(
           children: [
             const SizedBox(
@@ -360,12 +392,15 @@ class _StudioScreenState extends State<StudioScreen> {
               color: Pk.role(lane.part.family),
               dropdown: true,
               onTap: () async {
-                final part = await showRolePicker(context, lane);
-                if (part != null) {
-                  lane
-                    ..part = part
-                    ..unit = sp.bestUnitFor(part.family);
-                  AppState.i.sketcher.fill(p);
+                final pick = await showRolePicker(context, lane);
+                if (pick != null) {
+                  lane.sound = pick.$2;
+                  if (pick.$1 != lane.part) {
+                    lane
+                      ..part = pick.$1
+                      ..unit = sp.bestUnitFor(pick.$1.family);
+                    AppState.i.sketcher.fill(p);
+                  }
                   _changed();
                 }
               },
@@ -377,7 +412,7 @@ class _StudioScreenState extends State<StudioScreen> {
               icon: const Icon(Icons.swap_horiz),
               onPressed: () {
                 lane.unit = (lane.unit + 1) % sp.units.length;
-                AudioEngine.instance.previewUnit(sp.units[lane.unit]);
+                AudioEngine.instance.previewCall(sp.units[lane.unit], AppState.i.instruments.byId[lane.sound]);
                 _changed();
               },
             ),
@@ -395,7 +430,7 @@ class _StudioScreenState extends State<StudioScreen> {
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         GestureDetector(
-          onTap: () => AudioEngine.instance.previewUnit(u),
+          onTap: () => AudioEngine.instance.previewCall(u, AppState.i.instruments.byId[lane.sound]),
           child: BirdAvatar(species: sp, size: 56, ring: Pk.role(lane.part.family)),
         ),
         const SizedBox(width: 12),
@@ -477,7 +512,14 @@ class _LaneStrip extends StatelessWidget {
                           maxLines: 1,
                           overflow: TextOverflow.ellipsis,
                         ),
-                        Text(lane.muted ? 'Muted' : lane.part.label, style: TextStyle(fontSize: 10, color: color)),
+                        Text(
+                          lane.muted
+                              ? 'Muted'
+                              : (lane.isBird
+                                    ? lane.part.label
+                                    : '${lane.part.label} · ${soundLabel(lane.sound, AppState.i.instruments)}'),
+                          style: TextStyle(fontSize: 10, color: color),
+                        ),
                       ],
                     ),
                   ),

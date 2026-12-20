@@ -1,11 +1,13 @@
 import 'dart:async';
 import 'dart:isolate';
+import 'dart:math';
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_soloud/flutter_soloud.dart';
 
 import '../data/catalog.dart';
+import '../data/instruments.dart';
 import '../music/model.dart';
 import 'renderer.dart';
 import 'wav.dart';
@@ -50,6 +52,41 @@ class AudioEngine {
     _previewHandle = SoLoud.instance.play(_preview!);
   }
 
+  /// Plays one call performed by an instrument, at the call's own pitch.
+  Future<void> previewGesture(CallUnit u, Instrument ins) async {
+    await init();
+    await stopPreview();
+    final li = await laneInstrument(ins, u);
+    final voice = await Isolate.run(() {
+      var t = u.rootMidi;
+      while (t < li.lo) {
+        t += 12;
+      }
+      while (t > li.hi) {
+        t -= 12;
+      }
+      return renderGesture(li, t, 0);
+    });
+    var peak = 1e-9;
+    for (final v in voice) {
+      peak = max(peak, v.abs());
+    }
+    final k = 0.8 / peak;
+    final st = Float32List(voice.length * 2);
+    for (var i = 0; i < voice.length; i++) {
+      st[2 * i] = voice[i] * k;
+      st[2 * i + 1] = voice[i] * k;
+    }
+    _preview = await SoLoud.instance.loadMem(
+      'g-${DateTime.now().microsecondsSinceEpoch}.wav',
+      encodeWavFloatStereo(st, engineRate),
+    );
+    _previewHandle = SoLoud.instance.play(_preview!);
+  }
+
+  /// Plays the call as recorded, or performed by [ins] when given.
+  Future<void> previewCall(CallUnit u, Instrument? ins) => ins == null ? previewUnit(u) : previewGesture(u, ins);
+
   /// Plays a Xeno-canto file straight from the web (live search preview).
   Future<void> previewUrl(String url) async {
     await init();
@@ -65,17 +102,35 @@ class AudioEngine {
     _previewHandle = null;
   }
 
-  Future<Float32List> render(Project p, Catalog catalog, {required bool loop}) async {
+  Future<LaneInstrument> laneInstrument(Instrument ins, CallUnit u) async => LaneInstrument(
+    [for (final z in ins.zones) await sample(z.asset)],
+    [for (final z in ins.zones) z.root],
+    ins.lo,
+    ins.hi,
+    ins.sustained,
+    u.cents,
+    u.amp,
+    u.hop,
+  );
+
+  Future<Float32List> render(Project p, Catalog catalog, InstrumentSet instruments, {required bool loop}) async {
     final samples = <String, Float32List>{};
     final roots = <String, double>{};
+    final insts = <String, LaneInstrument>{};
     for (var i = 0; i < p.lanes.length; i++) {
-      final sp = catalog.byCode[p.lanes[i].speciesCode];
+      final lane = p.lanes[i];
+      final sp = catalog.byCode[lane.speciesCode];
       if (sp == null || sp.units.isEmpty) continue;
-      final u = sp.units[p.lanes[i].unit.clamp(0, sp.units.length - 1)];
-      samples['$i'] = await sample(u.asset);
+      final u = sp.units[lane.unit.clamp(0, sp.units.length - 1)];
       roots['$i'] = u.rootMidi;
+      final ins = instruments.byId[lane.sound];
+      if (ins != null) {
+        insts['$i'] = await laneInstrument(ins, u);
+      } else {
+        samples['$i'] = await sample(u.asset);
+      }
     }
-    final job = RenderJob(p.toJson(), samples, roots, loop: loop);
+    final job = RenderJob(p.toJson(), samples, roots, loop: loop, instruments: insts);
     final mix = await Isolate.run(() => renderProject(job));
     lastMix = mix;
     lastSeconds = mix.length / 2 / engineRate;
