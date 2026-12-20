@@ -29,11 +29,17 @@ android {
         versionName = flutter.versionName
     }
 
+    defaultConfig {
+        // phones (arm64) and the PC emulator (x86_64); keeps other ABIs of the native libraries out
+        ndk { abiFilters += listOf("arm64-v8a", "x86_64") }
+    }
+
     buildTypes {
         release {
             // TODO: Add your own signing config for the release build.
             // Signing with the debug keys for now, so `flutter run --release` works.
             signingConfig = signingConfigs.getByName("debug")
+            proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
         }
     }
 }

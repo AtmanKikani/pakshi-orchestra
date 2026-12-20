@@ -34,8 +34,17 @@ class LaneInstrument {
   final Float32List amp; // call loudness 0..1, per hop
   final double hop;
   final bool unpitched;
-  LaneInstrument(this.zones, this.zoneRoots, this.lo, this.hi, this.sustained, this.cents, this.amp, this.hop,
-      {this.unpitched = false});
+  LaneInstrument(
+    this.zones,
+    this.zoneRoots,
+    this.lo,
+    this.hi,
+    this.sustained,
+    this.cents,
+    this.amp,
+    this.hop, {
+    this.unpitched = false,
+  });
 }
 
 /// Offline mixer. Every note is rendered with band-limited windowed-sinc
