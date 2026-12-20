@@ -1,4 +1,3 @@
-
 const roleFamilies = ['percussion', 'bass', 'melody', 'texture'];
 
 class CallUnit {
@@ -13,16 +12,16 @@ class CallUnit {
   final double snr;
   final Map<String, double> roles;
   CallUnit.fromJson(String base, Map<String, dynamic> j)
-      : asset = '$base/${j['file']}',
-        xc = int.parse('${j['xc']}'),
-        durationMs = j['durationMs'] as int,
-        attackMs = (j['attackMs'] as num).toDouble(),
-        flatness = (j['flatness'] as num).toDouble(),
-        pitched = j['pitched'] as bool,
-        rootMidi = (j['rootMidi'] as num).toDouble(),
-        rootHz = (j['rootHz'] as num).toDouble(),
-        snr = (j['snr'] as num).toDouble(),
-        roles = (j['roles'] as Map).map((k, v) => MapEntry(k as String, (v as num).toDouble()));
+    : asset = '$base/${j['file']}',
+      xc = int.parse('${j['xc']}'),
+      durationMs = j['durationMs'] as int,
+      attackMs = (j['attackMs'] as num).toDouble(),
+      flatness = (j['flatness'] as num).toDouble(),
+      pitched = j['pitched'] as bool,
+      rootMidi = (j['rootMidi'] as num).toDouble(),
+      rootHz = (j['rootHz'] as num).toDouble(),
+      snr = (j['snr'] as num).toDouble(),
+      roles = (j['roles'] as Map).map((k, v) => MapEntry(k as String, (v as num).toDouble()));
 }
 
 class Recording {
@@ -30,16 +29,16 @@ class Recording {
   final String recordist, license, type, quality, place, country, format, url;
   final int originalRate;
   Recording.fromJson(Map<String, dynamic> j)
-      : xc = int.parse('${j['xc']}'),
-        recordist = j['recordist'] as String? ?? '',
-        license = j['license'] as String? ?? '',
-        type = j['type'] as String? ?? '',
-        quality = j['quality'] as String? ?? '',
-        place = j['place'] as String? ?? '',
-        country = j['country'] as String? ?? '',
-        format = j['originalFormat'] as String? ?? '',
-        url = j['url'] as String? ?? '',
-        originalRate = int.tryParse('${j['originalRate']}') ?? 0;
+    : xc = int.parse('${j['xc']}'),
+      recordist = j['recordist'] as String? ?? '',
+      license = j['license'] as String? ?? '',
+      type = j['type'] as String? ?? '',
+      quality = j['quality'] as String? ?? '',
+      place = j['place'] as String? ?? '',
+      country = j['country'] as String? ?? '',
+      format = j['originalFormat'] as String? ?? '',
+      url = j['url'] as String? ?? '',
+      originalRate = int.tryParse('${j['originalRate']}') ?? 0;
 
   /// "CC BY-NC-SA 4.0" from a creativecommons.org URL.
   String get licenseShort {
@@ -59,23 +58,23 @@ class Species {
   final Map<String, double> roleScores;
 
   Species.fromJson(String base, Map<String, dynamic> j)
-      : code = j['code'] as String,
-        common = j['common'] as String,
-        scientific = j['scientific'] as String,
-        family = j['family'] as String? ?? '',
-        suggestedRole = j['suggestedRole'] as String? ?? 'melody',
-        recentSightings = j['recentSightings'] as int? ?? 0,
-        photoAsset = j['photo'] == null ? null : '$base/${j['photo']['file']}',
-        photoCredit = j['photo']?['credit'] as String?,
-        photoLicense = j['photo']?['license'] as String?,
-        wikipedia = j['photo']?['wikipedia'] as String?,
-        status = j['photo']?['status'] as String?,
-        units = (j['units'] as List).map((u) => CallUnit.fromJson(base, u as Map<String, dynamic>)).toList(),
-        recordings = (j['recordings'] as List).map((r) => Recording.fromJson(r as Map<String, dynamic>)).toList(),
-        motif = ((j['motif']?['notes'] as List?) ?? [])
-            .map((n) => (n as List).map((v) => (v as num).toDouble()).toList())
-            .toList(),
-        roleScores = ((j['roleScores'] as Map?) ?? {}).map((k, v) => MapEntry(k as String, (v as num).toDouble()));
+    : code = j['code'] as String,
+      common = j['common'] as String,
+      scientific = j['scientific'] as String,
+      family = j['family'] as String? ?? '',
+      suggestedRole = j['suggestedRole'] as String? ?? 'melody',
+      recentSightings = j['recentSightings'] as int? ?? 0,
+      photoAsset = j['photo'] == null ? null : '$base/${j['photo']['file']}',
+      photoCredit = j['photo']?['credit'] as String?,
+      photoLicense = j['photo']?['license'] as String?,
+      wikipedia = j['photo']?['wikipedia'] as String?,
+      status = j['photo']?['status'] as String?,
+      units = (j['units'] as List).map((u) => CallUnit.fromJson(base, u as Map<String, dynamic>)).toList(),
+      recordings = (j['recordings'] as List).map((r) => Recording.fromJson(r as Map<String, dynamic>)).toList(),
+      motif = ((j['motif']?['notes'] as List?) ?? [])
+          .map((n) => (n as List).map((v) => (v as num).toDouble()).toList())
+          .toList(),
+      roleScores = ((j['roleScores'] as Map?) ?? {}).map((k, v) => MapEntry(k as String, (v as num).toDouble()));
 
   /// Best call unit for a role family: highest role score, then cleanest.
   int bestUnitFor(String family) {
@@ -110,10 +109,12 @@ class Catalog {
     final s = q.trim().toLowerCase();
     if (s.isEmpty) return species;
     return species
-        .where((b) =>
-            b.common.toLowerCase().contains(s) ||
-            b.scientific.toLowerCase().contains(s) ||
-            b.family.toLowerCase().contains(s))
+        .where(
+          (b) =>
+              b.common.toLowerCase().contains(s) ||
+              b.scientific.toLowerCase().contains(s) ||
+              b.family.toLowerCase().contains(s),
+        )
         .toList();
   }
 }

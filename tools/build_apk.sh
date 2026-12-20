@@ -3,6 +3,7 @@
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 source "$ROOT/tools/env.sh"
+python3 "$ROOT/tools/sync_assets.py"
 grep '^XC_API_KEY=' "$ROOT/.env" > "$ROOT/app/.dart_defines.env"
 cd "$ROOT/app"
 flutter build apk --release --dart-define-from-file=.dart_defines.env "$@"

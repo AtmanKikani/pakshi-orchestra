@@ -1,0 +1,337 @@
+{
+ "code": "norsho",
+ "common": "Northern Shoveler",
+ "scientific": "Spatula clypeata",
+ "family": "Ducks, Geese, and Waterfowl",
+ "familySci": "Anatidae",
+ "recentSightings": 1,
+ "recordings": [
+  {
+   "xc": "1189751",
+   "recordist": "João Ferreira Tomás",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "wings flapping",
+   "quality": "A",
+   "place": "Tierra de Alba, Salamanca (near  Alba de Tormes), Salamanca, Castilla y León",
+   "country": "Spain",
+   "date": "2026-10-17",
+   "originalFormat": "wav",
+   "originalRate": 44100,
+   "url": "https://xeno-canto.org/1189751"
+  },
+  {
+   "xc": "996370",
+   "recordist": "David Darrell-Lambert",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "nocturnal flight call",
+   "quality": "A",
+   "place": "Thames View Hill, Chafford Hundred",
+   "country": "United Kingdom",
+   "date": "2020-03-22",
+   "originalFormat": "wav",
+   "originalRate": 48000,
+   "url": "https://xeno-canto.org/996370"
+  },
+  {
+   "xc": "996367",
+   "recordist": "David Darrell-Lambert",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "nocturnal flight call",
+   "quality": "A",
+   "place": "Thames View Hill, Chafford Hundred",
+   "country": "United Kingdom",
+   "date": "2020-03-23",
+   "originalFormat": "wav",
+   "originalRate": 48000,
+   "url": "https://xeno-canto.org/996367"
+  }
+ ],
+ "units": [
+  {
+   "file": "units/XC1189751_00.wav",
+   "xc": "1189751",
+   "snr": 29.1,
+   "durationMs": 1330,
+   "attackMs": 174.6,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 461.65,
+   "rootMidi": 69.83,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.6,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1189751_01.wav",
+   "xc": "1189751",
+   "snr": 26.0,
+   "durationMs": 1430,
+   "attackMs": 5.7,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 455.24,
+   "rootMidi": 69.59,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.45,
+    "bass": 0.6,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1189751_02.wav",
+   "xc": "1189751",
+   "snr": 15.1,
+   "durationMs": 1040,
+   "attackMs": 642.1,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 385.58,
+   "rootMidi": 66.71,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.6,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1189751_03.wav",
+   "xc": "1189751",
+   "snr": 14.4,
+   "durationMs": 290,
+   "attackMs": 55.8,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 413.79,
+   "rootMidi": 67.94,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.392,
+    "bass": 0.6,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1189751_04.wav",
+   "xc": "1189751",
+   "snr": 13.2,
+   "durationMs": 350,
+   "attackMs": 134.8,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 457.14,
+   "rootMidi": 69.66,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.286,
+    "bass": 0.6,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1189751_05.wav",
+   "xc": "1189751",
+   "snr": 12.5,
+   "durationMs": 255,
+   "attackMs": 53.2,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 505.88,
+   "rootMidi": 71.42,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.454,
+    "bass": 0.6,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  }
+ ],
+ "motif": {
+  "xc": "1189751",
+  "method": "pyin",
+  "notes": [
+   [
+    2.39,
+    0.12,
+    69,
+    0.8
+   ],
+   [
+    2.54,
+    0.08,
+    69,
+    0.8
+   ],
+   [
+    2.63,
+    0.08,
+    69,
+    0.8
+   ],
+   [
+    2.75,
+    0.05,
+    69,
+    0.8
+   ],
+   [
+    2.81,
+    0.05,
+    69,
+    0.8
+   ],
+   [
+    2.89,
+    0.08,
+    69,
+    0.8
+   ],
+   [
+    3.11,
+    0.04,
+    69,
+    0.8
+   ],
+   [
+    3.15,
+    0.04,
+    68,
+    0.8
+   ],
+   [
+    3.19,
+    0.05,
+    69,
+    0.8
+   ],
+   [
+    3.27,
+    0.06,
+    69,
+    0.8
+   ],
+   [
+    3.55,
+    0.05,
+    70,
+    0.8
+   ],
+   [
+    3.73,
+    0.05,
+    70,
+    0.8
+   ],
+   [
+    3.8,
+    0.08,
+    70,
+    0.8
+   ],
+   [
+    3.92,
+    0.05,
+    70,
+    0.8
+   ],
+   [
+    4.03,
+    0.12,
+    69,
+    0.8
+   ],
+   [
+    4.19,
+    0.04,
+    70,
+    0.8
+   ],
+   [
+    4.34,
+    0.04,
+    68,
+    0.8
+   ],
+   [
+    4.48,
+    0.05,
+    69,
+    0.8
+   ],
+   [
+    4.58,
+    0.07,
+    68,
+    0.8
+   ],
+   [
+    4.65,
+    0.06,
+    69,
+    0.8
+   ],
+   [
+    4.76,
+    0.04,
+    68,
+    0.8
+   ],
+   [
+    4.87,
+    0.04,
+    69,
+    0.8
+   ],
+   [
+    4.96,
+    0.07,
+    69,
+    0.8
+   ],
+   [
+    5.06,
+    0.05,
+    68,
+    0.8
+   ],
+   [
+    5.24,
+    0.04,
+    68,
+    0.8
+   ],
+   [
+    5.31,
+    0.04,
+    68,
+    0.8
+   ]
+  ]
+ },
+ "photo": {
+  "file": "photo.jpg",
+  "credit": "(c) silvertop41, some rights reserved (CC BY-NC)",
+  "license": "cc-by-nc",
+  "source": "https://www.inaturalist.org/photos/336986640",
+  "wikipedia": "http://en.wikipedia.org/wiki/Northern_shoveler",
+  "inatTaxonId": 558438,
+  "status": null
+ },
+ "roleScores": {
+  "percussion": 0.432,
+  "bass": 0.6,
+  "melody": 0.0,
+  "texture": 1.0
+ },
+ "suggestedRole": "texture"
+}

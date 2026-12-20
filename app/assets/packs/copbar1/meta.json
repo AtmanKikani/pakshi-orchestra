@@ -1,0 +1,427 @@
+{
+ "code": "copbar1",
+ "common": "Coppersmith Barbet",
+ "scientific": "Psilopogon haemacephalus",
+ "family": "Asian Barbets",
+ "familySci": "Megalaimidae",
+ "recentSightings": 1,
+ "recordings": [
+  {
+   "xc": "1166816",
+   "recordist": "Dipendra Maharshi",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "call",
+   "quality": "A",
+   "place": "Sikar, Jaipur Division, Rajasthan",
+   "country": "India",
+   "date": "2025-02-18",
+   "originalFormat": "wav",
+   "originalRate": 48000,
+   "url": "https://xeno-canto.org/1166816"
+  },
+  {
+   "xc": "962818",
+   "recordist": "David Darrell-Lambert",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "song",
+   "quality": "A",
+   "place": "Phutthamonthon Park, Amphoe Phutthamonthon, Chang Wat Nakhon Pathom",
+   "country": "Thailand",
+   "date": "2025-01-14",
+   "originalFormat": "wav",
+   "originalRate": 48000,
+   "url": "https://xeno-canto.org/962818"
+  },
+  {
+   "xc": "954971",
+   "recordist": "Arjun Dutta",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "song",
+   "quality": "A",
+   "place": "Sekar Sari, Kota Denpasar, Bali",
+   "country": "Indonesia",
+   "date": "2023-08-11",
+   "originalFormat": "wav",
+   "originalRate": 44100,
+   "url": "https://xeno-canto.org/954971"
+  }
+ ],
+ "units": [
+  {
+   "file": "units/XC1166816_00.wav",
+   "xc": "1166816",
+   "snr": 27.1,
+   "durationMs": 70,
+   "attackMs": 5.0,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 728.57,
+   "rootMidi": 77.73,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 1.0,
+    "bass": 0.481,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1166816_01.wav",
+   "xc": "1166816",
+   "snr": 25.0,
+   "durationMs": 105,
+   "attackMs": 26.7,
+   "flatness": 0.0,
+   "pitched": true,
+   "rootHz": 764.74,
+   "rootMidi": 78.57,
+   "pitchSpreadCents": 4.8,
+   "roles": {
+    "percussion": 0.838,
+    "bass": 0.753,
+    "melody": 0.336,
+    "texture": 0.0
+   }
+  },
+  {
+   "file": "units/XC1166816_02.wav",
+   "xc": "1166816",
+   "snr": 24.9,
+   "durationMs": 110,
+   "attackMs": 31.0,
+   "flatness": 0.0,
+   "pitched": true,
+   "rootHz": 769.17,
+   "rootMidi": 78.67,
+   "pitchSpreadCents": 6.6,
+   "roles": {
+    "percussion": 0.801,
+    "bass": 0.747,
+    "melody": 0.343,
+    "texture": 0.0
+   }
+  },
+  {
+   "file": "units/XC1166816_03.wav",
+   "xc": "1166816",
+   "snr": 24.8,
+   "durationMs": 165,
+   "attackMs": 30.4,
+   "flatness": 0.377,
+   "pitched": true,
+   "rootHz": 764.74,
+   "rootMidi": 78.57,
+   "pitchSpreadCents": 237.7,
+   "roles": {
+    "percussion": 0.755,
+    "bass": 0.582,
+    "melody": 0.171,
+    "texture": 0.273
+   }
+  },
+  {
+   "file": "units/XC1166816_04.wav",
+   "xc": "1166816",
+   "snr": 24.8,
+   "durationMs": 100,
+   "attackMs": 39.9,
+   "flatness": 0.0,
+   "pitched": true,
+   "rootHz": 769.17,
+   "rootMidi": 78.67,
+   "pitchSpreadCents": 2.2,
+   "roles": {
+    "percussion": 0.724,
+    "bass": 0.747,
+    "melody": 0.333,
+    "texture": 0.0
+   }
+  },
+  {
+   "file": "units/XC1166816_05.wav",
+   "xc": "1166816",
+   "snr": 24.7,
+   "durationMs": 120,
+   "attackMs": 23.8,
+   "flatness": 0.0,
+   "pitched": true,
+   "rootHz": 760.33,
+   "rootMidi": 78.47,
+   "pitchSpreadCents": 6.7,
+   "roles": {
+    "percussion": 0.863,
+    "bass": 0.759,
+    "melody": 0.349,
+    "texture": 0.0
+   }
+  },
+  {
+   "file": "units/XC962818_00.wav",
+   "xc": "962818",
+   "snr": 20.7,
+   "durationMs": 95,
+   "attackMs": 39.5,
+   "flatness": 0.322,
+   "pitched": true,
+   "rootHz": 693.21,
+   "rootMidi": 76.87,
+   "pitchSpreadCents": 6.0,
+   "roles": {
+    "percussion": 0.727,
+    "bass": 0.743,
+    "melody": 0.204,
+    "texture": 0.193
+   }
+  },
+  {
+   "file": "units/XC962818_01.wav",
+   "xc": "962818",
+   "snr": 20.3,
+   "durationMs": 120,
+   "attackMs": 76.0,
+   "flatness": 0.528,
+   "pitched": true,
+   "rootHz": 697.23,
+   "rootMidi": 76.97,
+   "pitchSpreadCents": 11.3,
+   "roles": {
+    "percussion": 0.55,
+    "bass": 0.668,
+    "melody": 0.153,
+    "texture": 0.317
+   }
+  },
+  {
+   "file": "units/XC962818_02.wav",
+   "xc": "962818",
+   "snr": 20.3,
+   "durationMs": 75,
+   "attackMs": 21.8,
+   "flatness": 0.0,
+   "pitched": true,
+   "rootHz": 701.27,
+   "rootMidi": 77.07,
+   "pitchSpreadCents": 4.9,
+   "roles": {
+    "percussion": 0.881,
+    "bass": 0.841,
+    "melody": 0.29,
+    "texture": 0.0
+   }
+  },
+  {
+   "file": "units/XC962818_03.wav",
+   "xc": "962818",
+   "snr": 20.1,
+   "durationMs": 75,
+   "attackMs": 31.0,
+   "flatness": 0.0,
+   "pitched": true,
+   "rootHz": 693.21,
+   "rootMidi": 76.87,
+   "pitchSpreadCents": 10.5,
+   "roles": {
+    "percussion": 0.801,
+    "bass": 0.853,
+    "melody": 0.287,
+    "texture": 0.0
+   }
+  },
+  {
+   "file": "units/XC962818_04.wav",
+   "xc": "962818",
+   "snr": 19.9,
+   "durationMs": 125,
+   "attackMs": 67.0,
+   "flatness": 0.551,
+   "pitched": true,
+   "rootHz": 693.21,
+   "rootMidi": 76.87,
+   "pitchSpreadCents": 13.9,
+   "roles": {
+    "percussion": 0.544,
+    "bass": 0.665,
+    "melody": 0.147,
+    "texture": 0.331
+   }
+  },
+  {
+   "file": "units/XC962818_05.wav",
+   "xc": "962818",
+   "snr": 19.8,
+   "durationMs": 75,
+   "attackMs": 23.8,
+   "flatness": 0.0,
+   "pitched": true,
+   "rootHz": 705.33,
+   "rootMidi": 77.17,
+   "pitchSpreadCents": 6.1,
+   "roles": {
+    "percussion": 0.863,
+    "bass": 0.835,
+    "melody": 0.291,
+    "texture": 0.0
+   }
+  },
+  {
+   "file": "units/XC954971_00.wav",
+   "xc": "954971",
+   "snr": 25.1,
+   "durationMs": 285,
+   "attackMs": 224.0,
+   "flatness": 0.878,
+   "pitched": false,
+   "rootHz": 796.49,
+   "rootMidi": 79.27,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.361,
+    "bass": 0.427,
+    "melody": 0.0,
+    "texture": 0.927
+   }
+  },
+  {
+   "file": "units/XC954971_01.wav",
+   "xc": "954971",
+   "snr": 24.8,
+   "durationMs": 185,
+   "attackMs": 36.6,
+   "flatness": 0.584,
+   "pitched": true,
+   "rootHz": 805.54,
+   "rootMidi": 79.47,
+   "pitchSpreadCents": 7.3,
+   "roles": {
+    "percussion": 0.678,
+    "bass": 0.536,
+    "melody": 0.18,
+    "texture": 0.35
+   }
+  },
+  {
+   "file": "units/XC954971_02.wav",
+   "xc": "954971",
+   "snr": 24.6,
+   "durationMs": 155,
+   "attackMs": 40.3,
+   "flatness": 0.496,
+   "pitched": true,
+   "rootHz": 398.15,
+   "rootMidi": 67.27,
+   "pitchSpreadCents": 7.4,
+   "roles": {
+    "percussion": 0.68,
+    "bass": 0.802,
+    "melody": 0.156,
+    "texture": 0.298
+   }
+  },
+  {
+   "file": "units/XC954971_03.wav",
+   "xc": "954971",
+   "snr": 24.6,
+   "durationMs": 160,
+   "attackMs": 38.6,
+   "flatness": 0.503,
+   "pitched": true,
+   "rootHz": 800.9,
+   "rootMidi": 79.37,
+   "pitchSpreadCents": 22.2,
+   "roles": {
+    "percussion": 0.689,
+    "bass": 0.564,
+    "melody": 0.201,
+    "texture": 0.302
+   }
+  },
+  {
+   "file": "units/XC954971_04.wav",
+   "xc": "954971",
+   "snr": 24.4,
+   "durationMs": 240,
+   "attackMs": 91.8,
+   "flatness": 0.855,
+   "pitched": false,
+   "rootHz": 795.83,
+   "rootMidi": 79.26,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.413,
+    "bass": 0.427,
+    "melody": 0.0,
+    "texture": 0.913
+   }
+  },
+  {
+   "file": "units/XC954971_05.wav",
+   "xc": "954971",
+   "snr": 24.3,
+   "durationMs": 190,
+   "attackMs": 57.3,
+   "flatness": 0.712,
+   "pitched": true,
+   "rootHz": 796.29,
+   "rootMidi": 79.27,
+   "pitchSpreadCents": 27.2,
+   "roles": {
+    "percussion": 0.493,
+    "bass": 0.509,
+    "melody": 0.125,
+    "texture": 0.427
+   }
+  }
+ ],
+ "motif": {
+  "xc": "1166816",
+  "method": "basic-pitch",
+  "notes": [
+   [
+    1.846,
+    0.07,
+    78,
+    0.3
+   ],
+   [
+    2.892,
+    0.058,
+    78,
+    0.33
+   ],
+   [
+    3.949,
+    0.059,
+    78,
+    0.32
+   ],
+   [
+    4.461,
+    0.058,
+    78,
+    0.29
+   ],
+   [
+    7.098,
+    0.093,
+    78,
+    0.36
+   ]
+  ]
+ },
+ "photo": {
+  "file": "photo.jpg",
+  "credit": "(c) Sam Hambly, some rights reserved (CC BY-NC), uploaded by Sam Hambly",
+  "license": "cc-by-nc",
+  "source": "https://www.inaturalist.org/photos/184439367",
+  "wikipedia": "http://en.wikipedia.org/wiki/Coppersmith_barbet",
+  "inatTaxonId": 367521,
+  "status": null
+ },
+ "roleScores": {
+  "percussion": 0.837,
+  "bass": 0.787,
+  "melody": 0.293,
+  "texture": 0.541
+ },
+ "suggestedRole": "percussion"
+}

@@ -1,0 +1,355 @@
+{
+ "code": "norpin",
+ "common": "Northern Pintail",
+ "scientific": "Anas acuta",
+ "family": "Ducks, Geese, and Waterfowl",
+ "familySci": "Anatidae",
+ "recentSightings": 1,
+ "recordings": [
+  {
+   "xc": "1200038",
+   "recordist": "David Darrell-Lambert",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "call",
+   "quality": "A",
+   "place": "Rainham Marshes, London",
+   "country": "United Kingdom",
+   "date": "2026-11-19",
+   "originalFormat": "wav",
+   "originalRate": 48000,
+   "url": "https://xeno-canto.org/1200038"
+  },
+  {
+   "xc": "1167242",
+   "recordist": "Stanislas Wroza",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "call, flight call, song",
+   "quality": "A",
+   "place": "Kaamanen",
+   "country": "Finland",
+   "date": "2026-05-28",
+   "originalFormat": "wav",
+   "originalRate": 48000,
+   "url": "https://xeno-canto.org/1167242"
+  },
+  {
+   "xc": "1093934",
+   "recordist": "Valentin Toussaert",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "call, flight call, nocturnal flight call",
+   "quality": "A",
+   "place": "Arrondissement de Limoges (near  Eybouleuf), Haute-Vienne, Nouvelle-Aquitaine",
+   "country": "France",
+   "date": "2026-04-04",
+   "originalFormat": "wav",
+   "originalRate": 44100,
+   "url": "https://xeno-canto.org/1093934"
+  }
+ ],
+ "units": [
+  {
+   "file": "units/XC1167242_00.wav",
+   "xc": "1167242",
+   "snr": 30.9,
+   "durationMs": 1290,
+   "attackMs": 214.1,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2048.06,
+   "rootMidi": 95.62,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1167242_01.wav",
+   "xc": "1167242",
+   "snr": 26.8,
+   "durationMs": 535,
+   "attackMs": 184.8,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 1813.08,
+   "rootMidi": 93.51,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.074,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1167242_02.wav",
+   "xc": "1167242",
+   "snr": 26.6,
+   "durationMs": 1290,
+   "attackMs": 734.1,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 3101.55,
+   "rootMidi": 102.81,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1167242_03.wav",
+   "xc": "1167242",
+   "snr": 26.5,
+   "durationMs": 730,
+   "attackMs": 424.7,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 1783.56,
+   "rootMidi": 93.23,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1167242_04.wav",
+   "xc": "1167242",
+   "snr": 25.5,
+   "durationMs": 270,
+   "attackMs": 190.2,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 859.26,
+   "rootMidi": 80.59,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.378,
+    "bass": 0.38,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1167242_05.wav",
+   "xc": "1167242",
+   "snr": 25.1,
+   "durationMs": 735,
+   "attackMs": 152.5,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 3167.35,
+   "rootMidi": 103.17,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  }
+ ],
+ "motif": {
+  "xc": "1167242",
+  "method": "pyin",
+  "notes": [
+   [
+    2.29,
+    0.04,
+    105,
+    0.8
+   ],
+   [
+    2.439,
+    0.093,
+    107,
+    0.42
+   ],
+   [
+    2.45,
+    0.09,
+    107,
+    0.8
+   ],
+   [
+    2.62,
+    0.04,
+    104,
+    0.8
+   ],
+   [
+    2.67,
+    0.05,
+    104,
+    0.8
+   ],
+   [
+    2.77,
+    0.05,
+    98,
+    0.8
+   ],
+   [
+    2.85,
+    0.05,
+    98,
+    0.8
+   ],
+   [
+    3.0,
+    0.04,
+    100,
+    0.8
+   ],
+   [
+    3.16,
+    0.06,
+    92,
+    0.8
+   ],
+   [
+    3.35,
+    0.05,
+    89,
+    0.8
+   ],
+   [
+    3.42,
+    0.04,
+    94,
+    0.8
+   ],
+   [
+    3.56,
+    0.07,
+    102,
+    0.8
+   ],
+   [
+    3.63,
+    0.04,
+    101,
+    0.8
+   ],
+   [
+    3.68,
+    0.04,
+    103,
+    0.8
+   ],
+   [
+    4.26,
+    0.05,
+    92,
+    0.8
+   ],
+   [
+    4.62,
+    0.06,
+    92,
+    0.8
+   ],
+   [
+    4.71,
+    0.07,
+    92,
+    0.8
+   ],
+   [
+    4.95,
+    0.04,
+    93,
+    0.8
+   ],
+   [
+    5.05,
+    0.04,
+    94,
+    0.8
+   ],
+   [
+    5.11,
+    0.05,
+    94,
+    0.8
+   ],
+   [
+    5.16,
+    0.12,
+    93,
+    0.8
+   ],
+   [
+    5.3,
+    0.1,
+    93,
+    0.8
+   ],
+   [
+    5.4,
+    0.07,
+    92,
+    0.8
+   ],
+   [
+    5.53,
+    0.04,
+    91,
+    0.8
+   ],
+   [
+    5.69,
+    0.04,
+    102,
+    0.8
+   ],
+   [
+    7.55,
+    0.04,
+    108,
+    0.8
+   ],
+   [
+    7.59,
+    0.04,
+    109,
+    0.8
+   ],
+   [
+    7.79,
+    0.04,
+    93,
+    0.8
+   ],
+   [
+    7.83,
+    0.13,
+    94,
+    0.8
+   ]
+  ]
+ },
+ "photo": {
+  "file": "photo.jpg",
+  "credit": "(c) Matt Felperin, some rights reserved (CC BY), uploaded by Matt Felperin",
+  "license": "cc-by",
+  "source": "https://www.inaturalist.org/photos/353707196",
+  "wikipedia": "http://en.wikipedia.org/wiki/Northern_pintail",
+  "inatTaxonId": 6933,
+  "status": null
+ },
+ "roleScores": {
+  "percussion": 0.151,
+  "bass": 0.127,
+  "melody": 0.0,
+  "texture": 1.0
+ },
+ "suggestedRole": "texture"
+}

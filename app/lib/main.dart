@@ -22,12 +22,8 @@ Future<void> main() async {
 class PakshiApp extends StatelessWidget {
   const PakshiApp({super.key});
   @override
-  Widget build(BuildContext context) => MaterialApp(
-        title: 'Pakshi Orchestra',
-        debugShowCheckedModeBanner: false,
-        theme: Pk.theme(),
-        home: const Shell(),
-      );
+  Widget build(BuildContext context) =>
+      MaterialApp(title: 'Pakshi Orchestra', debugShowCheckedModeBanner: false, theme: Pk.theme(), home: const Shell());
 }
 
 class Shell extends StatelessWidget {
@@ -38,15 +34,16 @@ class Shell extends StatelessWidget {
     return ListenableBuilder(
       listenable: app,
       builder: (context, _) => Scaffold(
-        body: IndexedStack(index: app.tab, children: const [
-          WalkScreen(),
-          LibraryScreen(),
-          StudioScreen(),
-          TracksScreen(),
-        ]),
+        body: IndexedStack(
+          index: app.tab,
+          children: const [WalkScreen(), LibraryScreen(), StudioScreen(), TracksScreen()],
+        ),
         bottomNavigationBar: NavigationBar(
           backgroundColor: Pk.bg,
           indicatorColor: Pk.surfaceHi,
+          labelTextStyle: WidgetStateProperty.resolveWith(
+            (s) => TextStyle(fontSize: 11, color: s.contains(WidgetState.selected) ? Pk.accent : Pk.muted),
+          ),
           height: 64,
           selectedIndex: app.tab,
           onDestinationSelected: (i) {
@@ -54,10 +51,26 @@ class Shell extends StatelessWidget {
             app.goTab(i);
           },
           destinations: const [
-            NavigationDestination(icon: Icon(Icons.landscape_outlined), label: 'Walk'),
-            NavigationDestination(icon: Icon(Icons.library_music_outlined), label: 'Library'),
-            NavigationDestination(icon: Icon(Icons.tune), label: 'Studio'),
-            NavigationDestination(icon: Icon(Icons.queue_music), label: 'Tracks'),
+            NavigationDestination(
+              icon: Icon(Icons.landscape_outlined, color: Pk.muted),
+              selectedIcon: Icon(Icons.landscape, color: Pk.accent),
+              label: 'Walk',
+            ),
+            NavigationDestination(
+              icon: Icon(Icons.library_music_outlined, color: Pk.muted),
+              selectedIcon: Icon(Icons.library_music, color: Pk.accent),
+              label: 'Library',
+            ),
+            NavigationDestination(
+              icon: Icon(Icons.tune, color: Pk.muted),
+              selectedIcon: Icon(Icons.tune, color: Pk.accent),
+              label: 'Studio',
+            ),
+            NavigationDestination(
+              icon: Icon(Icons.queue_music, color: Pk.muted),
+              selectedIcon: Icon(Icons.queue_music, color: Pk.accent),
+              label: 'Tracks',
+            ),
           ],
         ),
       ),

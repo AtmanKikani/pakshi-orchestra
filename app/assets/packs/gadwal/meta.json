@@ -1,0 +1,445 @@
+{
+ "code": "gadwal",
+ "common": "Gadwall",
+ "scientific": "Mareca strepera",
+ "family": "Ducks, Geese, and Waterfowl",
+ "familySci": "Anatidae",
+ "recentSightings": 1,
+ "recordings": [
+  {
+   "xc": "1175954",
+   "recordist": "David Darrell-Lambert",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "call",
+   "quality": "A",
+   "place": "Rainham Marshes, London",
+   "country": "United Kingdom",
+   "date": "2026-08-27",
+   "originalFormat": "wav",
+   "originalRate": 48000,
+   "url": "https://xeno-canto.org/1175954"
+  },
+  {
+   "xc": "797912",
+   "recordist": "Hannu Varkki",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "call, flight call, song",
+   "quality": "A",
+   "place": "Kallvik, Helsinki, Uusimaa",
+   "country": "Finland",
+   "date": "2023-05-01",
+   "originalFormat": "wav",
+   "originalRate": 48000,
+   "url": "https://xeno-canto.org/797912"
+  },
+  {
+   "xc": "979801",
+   "recordist": "Mark Plummer",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "call, flight call",
+   "quality": "A",
+   "place": "Dickinson's Bay, Rutland Water, Rutland, England",
+   "country": "United Kingdom",
+   "date": "2024-03-02",
+   "originalFormat": "wav",
+   "originalRate": 48000,
+   "url": "https://xeno-canto.org/979801"
+  }
+ ],
+ "units": [
+  {
+   "file": "units/XC1175954_00.wav",
+   "xc": "1175954",
+   "snr": 24.0,
+   "durationMs": 1340,
+   "attackMs": 184.5,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2017.16,
+   "rootMidi": 95.36,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1175954_01.wav",
+   "xc": "1175954",
+   "snr": 22.7,
+   "durationMs": 275,
+   "attackMs": 135.0,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 436.36,
+   "rootMidi": 68.86,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.372,
+    "bass": 0.6,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1175954_02.wav",
+   "xc": "1175954",
+   "snr": 22.7,
+   "durationMs": 390,
+   "attackMs": 3.9,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 1905.13,
+   "rootMidi": 94.37,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.691,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1175954_03.wav",
+   "xc": "1175954",
+   "snr": 21.0,
+   "durationMs": 90,
+   "attackMs": 19.1,
+   "flatness": 0.799,
+   "pitched": true,
+   "rootHz": 1653.52,
+   "rootMidi": 91.92,
+   "pitchSpreadCents": 121.3,
+   "roles": {
+    "percussion": 0.904,
+    "bass": 0.0,
+    "melody": 0.095,
+    "texture": 0.479
+   }
+  },
+  {
+   "file": "units/XC1175954_04.wav",
+   "xc": "1175954",
+   "snr": 20.3,
+   "durationMs": 775,
+   "attackMs": 529.7,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 1740.65,
+   "rootMidi": 92.81,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1175954_05.wav",
+   "xc": "1175954",
+   "snr": 19.9,
+   "durationMs": 300,
+   "attackMs": 4.3,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2603.33,
+   "rootMidi": 99.78,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.794,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC797912_00.wav",
+   "xc": "797912",
+   "snr": 38.7,
+   "durationMs": 420,
+   "attackMs": 148.1,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2078.57,
+   "rootMidi": 95.88,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.206,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC797912_01.wav",
+   "xc": "797912",
+   "snr": 35.7,
+   "durationMs": 360,
+   "attackMs": 188.9,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2483.33,
+   "rootMidi": 98.96,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.275,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC797912_02.wav",
+   "xc": "797912",
+   "snr": 35.6,
+   "durationMs": 340,
+   "attackMs": 180.8,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2644.12,
+   "rootMidi": 100.05,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.298,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC797912_03.wav",
+   "xc": "797912",
+   "snr": 33.9,
+   "durationMs": 345,
+   "attackMs": 35.8,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2573.91,
+   "rootMidi": 99.58,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.502,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC797912_04.wav",
+   "xc": "797912",
+   "snr": 32.4,
+   "durationMs": 270,
+   "attackMs": 114.5,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 1837.04,
+   "rootMidi": 93.74,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.378,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC797912_05.wav",
+   "xc": "797912",
+   "snr": 31.9,
+   "durationMs": 325,
+   "attackMs": 165.3,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2630.77,
+   "rootMidi": 99.96,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.315,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC979801_00.wav",
+   "xc": "979801",
+   "snr": 44.2,
+   "durationMs": 965,
+   "attackMs": 381.9,
+   "flatness": 0.865,
+   "pitched": false,
+   "rootHz": 3466.32,
+   "rootMidi": 104.73,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 0.919
+   }
+  },
+  {
+   "file": "units/XC979801_01.wav",
+   "xc": "979801",
+   "snr": 43.5,
+   "durationMs": 1165,
+   "attackMs": 208.4,
+   "flatness": 0.639,
+   "pitched": true,
+   "rootHz": 3240.84,
+   "rootMidi": 103.57,
+   "pitchSpreadCents": 285.5,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.179,
+    "texture": 0.456
+   }
+  },
+  {
+   "file": "units/XC979801_02.wav",
+   "xc": "979801",
+   "snr": 43.5,
+   "durationMs": 1230,
+   "attackMs": 451.4,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 3250.41,
+   "rootMidi": 103.62,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC979801_03.wav",
+   "xc": "979801",
+   "snr": 40.9,
+   "durationMs": 1290,
+   "attackMs": 631.3,
+   "flatness": 0.784,
+   "pitched": true,
+   "rootHz": 2725.21,
+   "rootMidi": 100.57,
+   "pitchSpreadCents": 334.2,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.087,
+    "texture": 0.569
+   }
+  },
+  {
+   "file": "units/XC979801_04.wav",
+   "xc": "979801",
+   "snr": 38.9,
+   "durationMs": 925,
+   "attackMs": 412.4,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 3280.0,
+   "rootMidi": 103.78,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC979801_05.wav",
+   "xc": "979801",
+   "snr": 38.7,
+   "durationMs": 1095,
+   "attackMs": 551.5,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2106.85,
+   "rootMidi": 96.11,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  }
+ ],
+ "motif": {
+  "xc": "1175954",
+  "method": "pyin",
+  "notes": [
+   [
+    0.22,
+    0.07,
+    99,
+    0.8
+   ],
+   [
+    0.34,
+    0.06,
+    98,
+    0.8
+   ],
+   [
+    0.4,
+    0.06,
+    97,
+    0.8
+   ],
+   [
+    0.46,
+    0.06,
+    98,
+    0.8
+   ],
+   [
+    0.77,
+    0.04,
+    99,
+    0.8
+   ],
+   [
+    0.81,
+    0.09,
+    98,
+    0.8
+   ],
+   [
+    1.11,
+    0.06,
+    98,
+    0.8
+   ],
+   [
+    1.18,
+    0.08,
+    98,
+    0.8
+   ]
+  ]
+ },
+ "photo": {
+  "file": "photo.jpg",
+  "credit": "(c) Craig Chaddock, some rights reserved (CC BY-NC), uploaded by Craig Chaddock",
+  "license": "cc-by-nc",
+  "source": "https://www.inaturalist.org/photos/175540266",
+  "wikipedia": "https://en.wikipedia.org/wiki/Gadwall",
+  "inatTaxonId": 558439,
+  "status": null
+ },
+ "roleScores": {
+  "percussion": 0.503,
+  "bass": 0.067,
+  "melody": 0.04,
+  "texture": 1.0
+ },
+ "suggestedRole": "texture"
+}

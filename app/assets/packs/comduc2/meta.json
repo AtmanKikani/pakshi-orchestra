@@ -1,0 +1,221 @@
+{
+ "code": "comduc2",
+ "common": "Knob-billed Duck",
+ "scientific": "Sarkidiornis melanotos",
+ "family": "Ducks, Geese, and Waterfowl",
+ "familySci": "Anatidae",
+ "recentSightings": 1,
+ "recordings": [
+  {
+   "xc": "150138",
+   "recordist": "vir joshi",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+   "type": "call",
+   "quality": "A",
+   "place": "saldi pond  amreli ",
+   "country": "India",
+   "date": "2013-10-05",
+   "originalFormat": "mp3",
+   "originalRate": 44100,
+   "url": "https://xeno-canto.org/150138"
+  }
+ ],
+ "units": [
+  {
+   "file": "units/XC150138_00.wav",
+   "xc": "150138",
+   "snr": 32.6,
+   "durationMs": 270,
+   "attackMs": 71.1,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 1774.07,
+   "rootMidi": 93.14,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.378,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC150138_01.wav",
+   "xc": "150138",
+   "snr": 29.1,
+   "durationMs": 220,
+   "attackMs": 64.6,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 1781.82,
+   "rootMidi": 93.21,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.435,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC150138_02.wav",
+   "xc": "150138",
+   "snr": 28.4,
+   "durationMs": 230,
+   "attackMs": 119.3,
+   "flatness": 0.64,
+   "pitched": true,
+   "rootHz": 1818.86,
+   "rootMidi": 93.57,
+   "pitchSpreadCents": 58.7,
+   "roles": {
+    "percussion": 0.424,
+    "bass": 0.0,
+    "melody": 0.264,
+    "texture": 0.384
+   }
+  },
+  {
+   "file": "units/XC150138_03.wav",
+   "xc": "150138",
+   "snr": 26.2,
+   "durationMs": 190,
+   "attackMs": 49.4,
+   "flatness": 0.524,
+   "pitched": true,
+   "rootHz": 1888.46,
+   "rootMidi": 94.22,
+   "pitchSpreadCents": 28.5,
+   "roles": {
+    "percussion": 0.562,
+    "bass": 0.0,
+    "melody": 0.32,
+    "texture": 0.314
+   }
+  },
+  {
+   "file": "units/XC150138_04.wav",
+   "xc": "150138",
+   "snr": 25.6,
+   "durationMs": 215,
+   "attackMs": 70.1,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 1748.84,
+   "rootMidi": 92.89,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.441,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC150138_05.wav",
+   "xc": "150138",
+   "snr": 14.8,
+   "durationMs": 55,
+   "attackMs": 23.5,
+   "flatness": 0.415,
+   "pitched": true,
+   "rootHz": 3374.56,
+   "rootMidi": 104.27,
+   "pitchSpreadCents": 9.0,
+   "roles": {
+    "percussion": 0.866,
+    "bass": 0.0,
+    "melody": 0.292,
+    "texture": 0.249
+   }
+  }
+ ],
+ "motif": {
+  "xc": "150138",
+  "method": "pyin",
+  "notes": [
+   [
+    0.0,
+    0.09,
+    94,
+    0.8
+   ],
+   [
+    0.45,
+    0.08,
+    103,
+    0.8
+   ],
+   [
+    1.03,
+    0.08,
+    93,
+    0.8
+   ],
+   [
+    1.29,
+    0.05,
+    92,
+    0.8
+   ],
+   [
+    1.6,
+    0.09,
+    92,
+    0.8
+   ],
+   [
+    1.69,
+    0.1,
+    93,
+    0.8
+   ],
+   [
+    1.695,
+    0.081,
+    93,
+    0.31
+   ],
+   [
+    2.08,
+    0.06,
+    104,
+    0.8
+   ],
+   [
+    2.51,
+    0.07,
+    98,
+    0.8
+   ],
+   [
+    2.92,
+    0.14,
+    93,
+    0.8
+   ],
+   [
+    3.5,
+    0.13,
+    110,
+    0.8
+   ]
+  ]
+ },
+ "photo": {
+  "file": "photo.jpg",
+  "credit": "(c) copper, some rights reserved (CC BY-NC), uploaded by copper",
+  "license": "cc-by-nc",
+  "source": "https://www.inaturalist.org/photos/13813083",
+  "wikipedia": "http://en.wikipedia.org/wiki/Sarkidiornis",
+  "inatTaxonId": 7160,
+  "status": null
+ },
+ "roleScores": {
+  "percussion": 0.623,
+  "bass": 0.0,
+  "melody": 0.292,
+  "texture": 1.0
+ },
+ "suggestedRole": "texture"
+}

@@ -1,0 +1,185 @@
+{
+ "code": "smapra1",
+ "common": "Small Pratincole",
+ "scientific": "Glareola lactea",
+ "family": "Pratincoles and Coursers",
+ "familySci": "Glareolidae",
+ "recentSightings": 1,
+ "recordings": [
+  {
+   "xc": "1004715",
+   "recordist": "David Darrell-Lambert",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "call",
+   "quality": "A",
+   "place": "Bang Khaem (near  Nakhon Pathom), Amphoe Mueang Nakhon Pathom, Chang Wat Nakhon Pathom",
+   "country": "Thailand",
+   "date": "2025-06-07",
+   "originalFormat": "wav",
+   "originalRate": 44100,
+   "url": "https://xeno-canto.org/1004715"
+  }
+ ],
+ "units": [
+  {
+   "file": "units/XC1004715_00.wav",
+   "xc": "1004715",
+   "snr": 31.8,
+   "durationMs": 510,
+   "attackMs": 373.7,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 368.63,
+   "rootMidi": 65.94,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.103,
+    "bass": 0.6,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1004715_01.wav",
+   "xc": "1004715",
+   "snr": 25.9,
+   "durationMs": 60,
+   "attackMs": 2.2,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 600.0,
+   "rootMidi": 74.37,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 1.0,
+    "bass": 0.6,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1004715_02.wav",
+   "xc": "1004715",
+   "snr": 23.6,
+   "durationMs": 590,
+   "attackMs": 213.0,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 3662.71,
+   "rootMidi": 105.69,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.011,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1004715_03.wav",
+   "xc": "1004715",
+   "snr": 22.9,
+   "durationMs": 190,
+   "attackMs": 16.8,
+   "flatness": 0.522,
+   "pitched": true,
+   "rootHz": 1687.28,
+   "rootMidi": 92.27,
+   "pitchSpreadCents": 97.0,
+   "roles": {
+    "percussion": 0.844,
+    "bass": 0.0,
+    "melody": 0.311,
+    "texture": 0.313
+   }
+  },
+  {
+   "file": "units/XC1004715_04.wav",
+   "xc": "1004715",
+   "snr": 22.5,
+   "durationMs": 185,
+   "attackMs": 14.1,
+   "flatness": 0.748,
+   "pitched": true,
+   "rootHz": 1667.9,
+   "rootMidi": 92.07,
+   "pitchSpreadCents": 171.8,
+   "roles": {
+    "percussion": 0.873,
+    "bass": 0.0,
+    "melody": 0.138,
+    "texture": 0.46
+   }
+  },
+  {
+   "file": "units/XC1004715_05.wav",
+   "xc": "1004715",
+   "snr": 20.7,
+   "durationMs": 270,
+   "attackMs": 7.7,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 437.04,
+   "rootMidi": 68.88,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.828,
+    "bass": 0.6,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  }
+ ],
+ "motif": {
+  "xc": "1004715",
+  "method": "pyin",
+  "notes": [
+   [
+    3.07,
+    0.05,
+    105,
+    0.8
+   ],
+   [
+    3.15,
+    0.06,
+    102,
+    0.8
+   ],
+   [
+    4.1,
+    0.04,
+    90,
+    0.8
+   ],
+   [
+    7.87,
+    0.06,
+    93,
+    0.8
+   ],
+   [
+    7.93,
+    0.04,
+    92,
+    0.8
+   ]
+  ]
+ },
+ "roleScores": {
+  "percussion": 0.906,
+  "bass": 0.6,
+  "melody": 0.15,
+  "texture": 1.0
+ },
+ "suggestedRole": "percussion",
+ "photo": {
+  "file": "photo.jpg",
+  "credit": "(c) Rujuta Vinod, some rights reserved (CC BY-NC)",
+  "license": "cc-by-nc",
+  "source": "https://www.inaturalist.org/photos/85649534",
+  "wikipedia": "http://en.wikipedia.org/wiki/Small_pratincole",
+  "inatTaxonId": 4602,
+  "status": null
+ }
+}

@@ -57,23 +57,23 @@ class Lane {
   }) : notes = notes ?? [];
 
   Map<String, dynamic> toJson() => {
-        'sp': speciesCode,
-        'u': unit,
-        'p': part.name,
-        'vol': volume,
-        'pan': pan,
-        'mute': muted,
-        'n': notes.map((n) => n.toJson()).toList(),
-      };
+    'sp': speciesCode,
+    'u': unit,
+    'p': part.name,
+    'vol': volume,
+    'pan': pan,
+    'mute': muted,
+    'n': notes.map((n) => n.toJson()).toList(),
+  };
   factory Lane.fromJson(Map<String, dynamic> j) => Lane(
-        speciesCode: j['sp'] as String,
-        unit: j['u'] as int,
-        part: Part.values.byName(j['p'] as String),
-        volume: (j['vol'] as num).toDouble(),
-        pan: (j['pan'] as num).toDouble(),
-        muted: j['mute'] as bool? ?? false,
-        notes: (j['n'] as List).map((e) => Note.fromJson(e as Map<String, dynamic>)).toList(),
-      );
+    speciesCode: j['sp'] as String,
+    unit: j['u'] as int,
+    part: Part.values.byName(j['p'] as String),
+    volume: (j['vol'] as num).toDouble(),
+    pan: (j['pan'] as num).toDouble(),
+    muted: j['mute'] as bool? ?? false,
+    notes: (j['n'] as List).map((e) => Note.fromJson(e as Map<String, dynamic>)).toList(),
+  );
 }
 
 class Project {
@@ -104,28 +104,28 @@ class Project {
   double get seconds => bars * 4 * 60 / bpm;
 
   Map<String, dynamic> toJson() => {
-        'title': title,
-        'genre': genre,
-        'root': root,
-        'bpm': bpm,
-        'bars': bars,
-        'tuned': tuned,
-        'seed': seed,
-        'status': status,
-        'lanes': lanes.map((l) => l.toJson()).toList(),
-      };
+    'title': title,
+    'genre': genre,
+    'root': root,
+    'bpm': bpm,
+    'bars': bars,
+    'tuned': tuned,
+    'seed': seed,
+    'status': status,
+    'lanes': lanes.map((l) => l.toJson()).toList(),
+  };
   factory Project.fromJson(Map<String, dynamic> j, {int? id}) => Project(
-        id: id,
-        title: j['title'] as String,
-        genre: j['genre'] as String,
-        root: j['root'] as int,
-        bpm: j['bpm'] as int,
-        bars: j['bars'] as int,
-        tuned: j['tuned'] as bool? ?? true,
-        seed: j['seed'] as int? ?? 1,
-        status: j['status'] as String? ?? 'sketch',
-        lanes: (j['lanes'] as List).map((e) => Lane.fromJson(e as Map<String, dynamic>)).toList(),
-      );
+    id: id,
+    title: j['title'] as String,
+    genre: j['genre'] as String,
+    root: j['root'] as int,
+    bpm: j['bpm'] as int,
+    bars: j['bars'] as int,
+    tuned: j['tuned'] as bool? ?? true,
+    seed: j['seed'] as int? ?? 1,
+    status: j['status'] as String? ?? 'sketch',
+    lanes: (j['lanes'] as List).map((e) => Lane.fromJson(e as Map<String, dynamic>)).toList(),
+  );
   String encode() => jsonEncode(toJson());
   Project copy() => Project.fromJson(toJson(), id: id);
 }

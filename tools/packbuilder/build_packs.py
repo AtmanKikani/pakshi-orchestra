@@ -43,6 +43,10 @@ PRIORITY = [
     "Psilopogon haemacephalus", "Centropus sinensis", "Eudynamys scolopaceus",
     "Pycnonotus cafer", "Acridotheres tristis", "Cinnyris asiaticus",
     "Halcyon smyrnensis", "Pavo cristatus",
+    # resident garden singers around Vadodara, good instruments
+    "Copsychus saularis", "Orthotomus sutorius", "Vanellus indicus", "Dicrurus macrocercus",
+    "Psittacula krameri", "Argya striata", "Passer domesticus", "Saxicoloides fulicatus",
+    "Prinia socialis", "Ocyceros birostris", "Athene brama", "Spilopelia senegalensis",
 ]
 QUALITY_RANK = {"A": 0, "B": 1, "C": 2, "D": 3, "E": 4}
 
@@ -107,7 +111,7 @@ def region_species(region: str, limit: int):
     recent = ebird(f"data/obs/{region}/recent", f"recent-{region}.json", back=30, maxResults=10000)
     seen = {}
     for o in recent:
-        seen[o["speciesCode"]] = seen.get(o["speciesCode"], 0) + (o.get("howMany") or 1)
+        seen[o["speciesCode"]] = seen.get(o["speciesCode"], 0) + 1
     ranked = sorted(tax.values(), key=lambda t: (
         t["sciName"] not in PRIORITY, -seen.get(t["speciesCode"], 0), t["taxonOrder"]))
     return ranked[:limit], seen
@@ -352,6 +356,7 @@ def motif_from_audio(y: np.ndarray, path_tmp: Path):
         path_tmp.unlink(missing_ok=True)
     if len(notes) >= 3:
         return sorted(notes)[:32], "basic-pitch"
+    notes = []
     import librosa
     f0, vflag, _ = librosa.pyin(y.astype(np.float32), fmin=150, fmax=9000, sr=SR, frame_length=2048, hop_length=480)
     t = librosa.times_like(f0, sr=SR, hop_length=480)
@@ -365,7 +370,7 @@ def motif_from_audio(y: np.ndarray, path_tmp: Path):
             cur = None
         if q is not None and cur is None:
             cur = [ti, 0, q]
-    return notes[:32], "pyin"
+    return sorted(notes)[:32], "pyin"
 
 
 # ---------------------------------------------------------------- photos
@@ -380,9 +385,16 @@ def inat_photo(sci: str, dest: Path):
     if not any(p and p.get("license_code") for p in photos):
         full = get_json(f"https://api.inaturalist.org/v1/taxa/{t['id']}", cache_name=f"inat-id-{t['id']}.json")
         photos += [p.get("photo") for p in full["results"][0].get("taxon_photos", [])]
+    if not any(p and p.get("license_code") and "nd" not in p["license_code"] for p in photos):
+        obs = get_json("https://api.inaturalist.org/v1/observations",
+                       {"taxon_id": t["id"], "photo_license": "cc0,cc-by,cc-by-nc,cc-by-sa,cc-by-nc-sa",
+                        "quality_grade": "research", "order_by": "votes", "per_page": 5},
+                       cache_name=f"inat-obs-{t['id']}.json")
+        for o in obs.get("results", []):
+            photos += [ph for ph in o.get("photos", []) if ph.get("license_code")]
     for p in photos:
         if p and p.get("license_code") and "nd" not in p["license_code"]:
-            url = p["medium_url"]
+            url = p.get("medium_url") or p["url"].replace("square", "medium")
             dest.write_bytes(get_bytes(url, f"inat-{p['id']}.jpg"))
             return {"credit": p["attribution"], "license": p["license_code"],
                     "source": f"https://www.inaturalist.org/photos/{p['id']}",
@@ -392,6 +404,55 @@ def inat_photo(sci: str, dest: Path):
 
 
 # ---------------------------------------------------------------- main
+
+def summarise(meta):
+    """Species role scores: mean of the better half of its calls, so one odd call
+    doesn't decide. Texture is the fallback part, so it has to win clearly."""
+    roles = {}
+    for k in ("percussion", "bass", "melody", "texture"):
+        v = sorted((u["roles"][k] for u in meta["units"]), reverse=True)
+        roles[k] = round(float(np.mean(v[:max(1, len(v) // 2)])), 3)
+    meta["roleScores"] = roles
+    weighted = {**roles, "texture": roles["texture"] * 0.75}
+    meta["suggestedRole"] = max(weighted, key=weighted.get)
+
+
+def index_row(meta):
+    return {"code": meta["code"], "common": meta["common"], "scientific": meta["scientific"],
+            "family": meta.get("family"), "suggestedRole": meta["suggestedRole"], "units": len(meta["units"]),
+            "photo": "photo" in meta, "recentSightings": meta.get("recentSightings", 0)}
+
+
+def refresh(region_name, region_code):
+    """Recompute summaries and retry missing photos for packs already built (no audio work)."""
+    recent = CACHE / "json" / f"recent-{region_code}.json"
+    seen = {}
+    for o in json.loads(recent.read_text()) if recent.exists() else []:
+        seen[o["speciesCode"]] = seen.get(o["speciesCode"], 0) + 1
+    index = []
+    for mp in sorted(OUT.glob("*/meta.json")):
+        meta = json.loads(mp.read_text())
+        meta["recentSightings"] = seen.get(meta["code"], meta.get("recentSightings", 0))
+        summarise(meta)
+        if "motif" in meta:
+            meta["motif"]["notes"] = sorted(meta["motif"]["notes"])
+        if "photo" not in meta:
+            photo = inat_photo(meta["scientific"], mp.parent / "photo.jpg")
+            if photo:
+                meta["photo"] = {"file": "photo.jpg", **photo}
+        mp.write_text(json.dumps(meta, indent=1, ensure_ascii=False))
+        index.append(index_row(meta))
+        log(f"{meta['common']:28} {meta['suggestedRole']:10} photo={'photo' in meta} seen={meta['recentSightings']}")
+    rank = {n: i for i, n in enumerate(PRIORITY)}
+    index.sort(key=lambda r: (rank.get(r["scientific"], 999), r["common"]))
+    write_index(index, region_name, region_code)
+
+
+def write_index(index, region_name, region_code):
+    (OUT / "index.json").write_text(json.dumps(
+        {"region": region_name, "regionCode": region_code, "builtAt": time.strftime("%Y-%m-%d"),
+         "sampleRate": SR, "format": "WAV 24-bit mono", "species": index}, indent=1, ensure_ascii=False))
+
 
 def build_species(t, seen):
     code, sci = t["speciesCode"], t["sciName"]
@@ -441,14 +502,9 @@ def build_species(t, seen):
     photo = inat_photo(sci, d / "photo.jpg")
     if photo:
         meta["photo"] = {"file": "photo.jpg", **photo}
-    roles = {k: round(float(np.mean(sorted((u["roles"][k] for u in meta["units"]), reverse=True)[:3])), 3)
-             for k in ("percussion", "bass", "melody", "texture")}
-    meta["roleScores"] = roles
-    meta["suggestedRole"] = max(roles, key=roles.get)
+    summarise(meta)
     (d / "meta.json").write_text(json.dumps(meta, indent=1, ensure_ascii=False))
-    return {"code": code, "common": t["comName"], "scientific": sci, "family": t.get("familyComName"),
-            "suggestedRole": meta["suggestedRole"], "units": len(meta["units"]),
-            "photo": bool(photo), "recentSightings": seen.get(code, 0)}
+    return index_row(meta)
 
 
 def main():
@@ -456,8 +512,11 @@ def main():
     ap.add_argument("--region", default="Vadodara")
     ap.add_argument("--state", default="IN-GJ")
     ap.add_argument("--limit", type=int, default=24)
+    ap.add_argument("--refresh", action="store_true", help="re-summarise built packs and retry photos only")
     a = ap.parse_args()
     region = find_region(a.region, a.state)
+    if a.refresh:
+        return refresh(a.region, region)
     log("region", a.region, region)
     species, seen = region_species(region, a.limit)
     OUT.mkdir(parents=True, exist_ok=True)
@@ -470,9 +529,7 @@ def main():
             row = None
         if row:
             index.append(row)
-    (OUT / "index.json").write_text(json.dumps(
-        {"region": a.region, "regionCode": region, "builtAt": time.strftime("%Y-%m-%d"),
-         "sampleRate": SR, "format": "WAV 24-bit mono", "species": index}, indent=1, ensure_ascii=False))
+    write_index(index, a.region, region)
     log(f"\nBuilt {len(index)} species into {OUT}")
 
 

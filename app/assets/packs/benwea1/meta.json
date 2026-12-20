@@ -1,0 +1,191 @@
+{
+ "code": "benwea1",
+ "common": "Black-breasted Weaver",
+ "scientific": "Ploceus benghalensis",
+ "family": "Weavers and Allies",
+ "familySci": "Ploceidae",
+ "recentSightings": 1,
+ "recordings": [
+  {
+   "xc": "985930",
+   "recordist": "Swami Bogim",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "",
+   "quality": "B",
+   "place": "Krishna (near  Nunna), Andhra Pradesh",
+   "country": "India",
+   "date": "2025-04-06",
+   "originalFormat": "wav",
+   "originalRate": 48000,
+   "url": "https://xeno-canto.org/985930"
+  }
+ ],
+ "units": [
+  {
+   "file": "units/XC985930_00.wav",
+   "xc": "985930",
+   "snr": 20.0,
+   "durationMs": 130,
+   "attackMs": 74.6,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 3538.46,
+   "rootMidi": 105.09,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.539,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC985930_01.wav",
+   "xc": "985930",
+   "snr": 20.0,
+   "durationMs": 340,
+   "attackMs": 252.9,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 508.82,
+   "rootMidi": 71.52,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.298,
+    "bass": 0.6,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC985930_02.wav",
+   "xc": "985930",
+   "snr": 19.9,
+   "durationMs": 170,
+   "attackMs": 40.8,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 4676.47,
+   "rootMidi": 109.92,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.659,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC985930_03.wav",
+   "xc": "985930",
+   "snr": 19.2,
+   "durationMs": 170,
+   "attackMs": 35.1,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 429.41,
+   "rootMidi": 68.58,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.708,
+    "bass": 0.6,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC985930_04.wav",
+   "xc": "985930",
+   "snr": 18.9,
+   "durationMs": 165,
+   "attackMs": 33.0,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 3787.88,
+   "rootMidi": 106.27,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.732,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC985930_05.wav",
+   "xc": "985930",
+   "snr": 18.6,
+   "durationMs": 105,
+   "attackMs": 49.5,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 3428.57,
+   "rootMidi": 104.54,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.641,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  }
+ ],
+ "motif": {
+  "xc": "985930",
+  "method": "basic-pitch",
+  "notes": [
+   [
+    2.021,
+    0.093,
+    72,
+    0.25
+   ],
+   [
+    2.114,
+    0.139,
+    72,
+    0.34
+   ],
+   [
+    2.73,
+    0.081,
+    77,
+    0.31
+   ],
+   [
+    4.089,
+    0.07,
+    68,
+    0.31
+   ],
+   [
+    6.053,
+    0.151,
+    67,
+    0.3
+   ],
+   [
+    6.262,
+    0.058,
+    74,
+    0.33
+   ]
+  ]
+ },
+ "photo": {
+  "file": "photo.jpg",
+  "credit": "(c) Sharma BC, some rights reserved (CC BY-NC), uploaded by Sharma BC",
+  "license": "cc-by-nc",
+  "source": "https://www.inaturalist.org/photos/23064133",
+  "wikipedia": "http://en.wikipedia.org/wiki/Black-breasted_weaver",
+  "inatTaxonId": 13795,
+  "status": null
+ },
+ "roleScores": {
+  "percussion": 0.7,
+  "bass": 0.4,
+  "melody": 0.0,
+  "texture": 1.0
+ },
+ "suggestedRole": "texture"
+}

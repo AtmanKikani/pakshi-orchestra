@@ -1,0 +1,439 @@
+{
+ "code": "revbul",
+ "common": "Red-vented Bulbul",
+ "scientific": "Pycnonotus cafer",
+ "family": "Bulbuls",
+ "familySci": "Pycnonotidae",
+ "recentSightings": 1,
+ "recordings": [
+  {
+   "xc": "1187207",
+   "recordist": "David Darrell-Lambert",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "call",
+   "quality": "A",
+   "place": "Al Mamzar Park, Dubai",
+   "country": "United Arab Emirates",
+   "date": "2026-10-13",
+   "originalFormat": "wav",
+   "originalRate": 48000,
+   "url": "https://xeno-canto.org/1187207"
+  },
+  {
+   "xc": "1181879",
+   "recordist": "David Darrell-Lambert",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "song",
+   "quality": "A",
+   "place": "Jumeirah Village Triangle, Dubai",
+   "country": "United Arab Emirates",
+   "date": "2026-09-23",
+   "originalFormat": "wav",
+   "originalRate": 48000,
+   "url": "https://xeno-canto.org/1181879"
+  },
+  {
+   "xc": "1181878",
+   "recordist": "David Darrell-Lambert",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "song",
+   "quality": "A",
+   "place": "Jumeirah Village Triangle, Dubai",
+   "country": "United Arab Emirates",
+   "date": "2026-09-23",
+   "originalFormat": "wav",
+   "originalRate": 48000,
+   "url": "https://xeno-canto.org/1181878"
+  }
+ ],
+ "units": [
+  {
+   "file": "units/XC1187207_00.wav",
+   "xc": "1187207",
+   "snr": 32.2,
+   "durationMs": 170,
+   "attackMs": 75.6,
+   "flatness": 0.91,
+   "pitched": false,
+   "rootHz": 2464.71,
+   "rootMidi": 98.83,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.493,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 0.946
+   }
+  },
+  {
+   "file": "units/XC1187207_01.wav",
+   "xc": "1187207",
+   "snr": 31.8,
+   "durationMs": 105,
+   "attackMs": 34.8,
+   "flatness": 0.766,
+   "pitched": true,
+   "rootHz": 2845.88,
+   "rootMidi": 101.32,
+   "pitchSpreadCents": 98.0,
+   "roles": {
+    "percussion": 0.768,
+    "bass": 0.0,
+    "melody": 0.122,
+    "texture": 0.46
+   }
+  },
+  {
+   "file": "units/XC1187207_02.wav",
+   "xc": "1187207",
+   "snr": 30.2,
+   "durationMs": 110,
+   "attackMs": 35.3,
+   "flatness": 0.527,
+   "pitched": true,
+   "rootHz": 2709.51,
+   "rootMidi": 100.47,
+   "pitchSpreadCents": 92.8,
+   "roles": {
+    "percussion": 0.764,
+    "bass": 0.0,
+    "melody": 0.252,
+    "texture": 0.316
+   }
+  },
+  {
+   "file": "units/XC1187207_03.wav",
+   "xc": "1187207",
+   "snr": 29.7,
+   "durationMs": 85,
+   "attackMs": 35.3,
+   "flatness": 0.886,
+   "pitched": false,
+   "rootHz": 3094.12,
+   "rootMidi": 102.77,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.764,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 0.932
+   }
+  },
+  {
+   "file": "units/XC1187207_04.wav",
+   "xc": "1187207",
+   "snr": 29.1,
+   "durationMs": 250,
+   "attackMs": 148.6,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2908.0,
+   "rootMidi": 101.69,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.401,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1187207_05.wav",
+   "xc": "1187207",
+   "snr": 28.0,
+   "durationMs": 80,
+   "attackMs": 38.2,
+   "flatness": 0.796,
+   "pitched": true,
+   "rootHz": 2862.36,
+   "rootMidi": 101.42,
+   "pitchSpreadCents": 99.2,
+   "roles": {
+    "percussion": 0.739,
+    "bass": 0.0,
+    "melody": 0.098,
+    "texture": 0.478
+   }
+  },
+  {
+   "file": "units/XC1181879_00.wav",
+   "xc": "1181879",
+   "snr": 23.0,
+   "durationMs": 95,
+   "attackMs": 24.9,
+   "flatness": 0.395,
+   "pitched": true,
+   "rootHz": 2989.08,
+   "rootMidi": 102.17,
+   "pitchSpreadCents": 37.1,
+   "roles": {
+    "percussion": 0.854,
+    "bass": 0.0,
+    "melody": 0.317,
+    "texture": 0.237
+   }
+  },
+  {
+   "file": "units/XC1181879_01.wav",
+   "xc": "1181879",
+   "snr": 21.1,
+   "durationMs": 225,
+   "attackMs": 88.9,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2124.44,
+   "rootMidi": 96.26,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.43,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1181879_02.wav",
+   "xc": "1181879",
+   "snr": 20.6,
+   "durationMs": 125,
+   "attackMs": 52.0,
+   "flatness": 0.384,
+   "pitched": true,
+   "rootHz": 2358.77,
+   "rootMidi": 98.07,
+   "pitchSpreadCents": 33.1,
+   "roles": {
+    "percussion": 0.614,
+    "bass": 0.0,
+    "melody": 0.351,
+    "texture": 0.23
+   }
+  },
+  {
+   "file": "units/XC1181879_03.wav",
+   "xc": "1181879",
+   "snr": 19.4,
+   "durationMs": 200,
+   "attackMs": 39.9,
+   "flatness": 0.108,
+   "pitched": true,
+   "rootHz": 2442.11,
+   "rootMidi": 98.67,
+   "pitchSpreadCents": 96.9,
+   "roles": {
+    "percussion": 0.632,
+    "bass": 0.0,
+    "melody": 0.593,
+    "texture": 0.065
+   }
+  },
+  {
+   "file": "units/XC1181879_04.wav",
+   "xc": "1181879",
+   "snr": 19.3,
+   "durationMs": 275,
+   "attackMs": 44.5,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2323.64,
+   "rootMidi": 97.81,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.507,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1181879_05.wav",
+   "xc": "1181879",
+   "snr": 17.2,
+   "durationMs": 310,
+   "attackMs": 126.6,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2161.29,
+   "rootMidi": 96.56,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.332,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1181878_00.wav",
+   "xc": "1181878",
+   "snr": 25.3,
+   "durationMs": 105,
+   "attackMs": 30.1,
+   "flatness": 0.0,
+   "pitched": true,
+   "rootHz": 2805.07,
+   "rootMidi": 101.07,
+   "pitchSpreadCents": 22.2,
+   "roles": {
+    "percussion": 0.809,
+    "bass": 0.0,
+    "melody": 0.539,
+    "texture": 0.0
+   }
+  },
+  {
+   "file": "units/XC1181878_01.wav",
+   "xc": "1181878",
+   "snr": 21.6,
+   "durationMs": 115,
+   "attackMs": 29.8,
+   "flatness": 0.387,
+   "pitched": true,
+   "rootHz": 2821.31,
+   "rootMidi": 101.17,
+   "pitchSpreadCents": 48.5,
+   "roles": {
+    "percussion": 0.811,
+    "bass": 0.0,
+    "melody": 0.34,
+    "texture": 0.232
+   }
+  },
+  {
+   "file": "units/XC1181878_02.wav",
+   "xc": "1181878",
+   "snr": 20.7,
+   "durationMs": 145,
+   "attackMs": 61.2,
+   "flatness": 0.713,
+   "pitched": true,
+   "rootHz": 2805.07,
+   "rootMidi": 101.07,
+   "pitchSpreadCents": 47.8,
+   "roles": {
+    "percussion": 0.521,
+    "bass": 0.0,
+    "melody": 0.173,
+    "texture": 0.428
+   }
+  },
+  {
+   "file": "units/XC1181878_03.wav",
+   "xc": "1181878",
+   "snr": 20.0,
+   "durationMs": 110,
+   "attackMs": 26.2,
+   "flatness": 0.475,
+   "pitched": true,
+   "rootHz": 2805.07,
+   "rootMidi": 101.07,
+   "pitchSpreadCents": 45.6,
+   "roles": {
+    "percussion": 0.843,
+    "bass": 0.0,
+    "melody": 0.287,
+    "texture": 0.285
+   }
+  },
+  {
+   "file": "units/XC1181878_04.wav",
+   "xc": "1181878",
+   "snr": 19.0,
+   "durationMs": 310,
+   "attackMs": 34.2,
+   "flatness": 0.923,
+   "pitched": false,
+   "rootHz": 2358.06,
+   "rootMidi": 98.06,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.556,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 0.954
+   }
+  },
+  {
+   "file": "units/XC1181878_05.wav",
+   "xc": "1181878",
+   "snr": 18.5,
+   "durationMs": 155,
+   "attackMs": 13.0,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 503.23,
+   "rootMidi": 71.32,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.917,
+    "bass": 0.6,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  }
+ ],
+ "motif": {
+  "xc": "1187207",
+  "method": "pyin",
+  "notes": [
+   [
+    0.88,
+    0.06,
+    103,
+    0.8
+   ],
+   [
+    1.13,
+    0.06,
+    102,
+    0.8
+   ],
+   [
+    1.42,
+    0.04,
+    94,
+    0.8
+   ],
+   [
+    1.55,
+    0.04,
+    97,
+    0.8
+   ],
+   [
+    1.78,
+    0.08,
+    64,
+    0.8
+   ],
+   [
+    2.0,
+    0.12,
+    65,
+    0.8
+   ],
+   [
+    2.2,
+    0.05,
+    64,
+    0.8
+   ]
+  ]
+ },
+ "photo": {
+  "file": "photo.jpg",
+  "credit": "(c) Mark Rosenstein, some rights reserved (CC BY-NC), uploaded by Mark Rosenstein",
+  "license": "cc-by-nc",
+  "source": "https://www.inaturalist.org/photos/29321136",
+  "wikipedia": "http://en.wikipedia.org/wiki/Red-vented_bulbul",
+  "inatTaxonId": 14593,
+  "status": null
+ },
+ "roleScores": {
+  "percussion": 0.808,
+  "bass": 0.067,
+  "melody": 0.33,
+  "texture": 0.923
+ },
+ "suggestedRole": "percussion"
+}

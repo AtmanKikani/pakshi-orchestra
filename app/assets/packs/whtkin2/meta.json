@@ -1,0 +1,397 @@
+{
+ "code": "whtkin2",
+ "common": "White-throated Kingfisher",
+ "scientific": "Halcyon smyrnensis",
+ "family": "Kingfishers",
+ "familySci": "Alcedinidae",
+ "recentSightings": 1,
+ "recordings": [
+  {
+   "xc": "987419",
+   "recordist": "Swami Bogim",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "",
+   "quality": "A",
+   "place": "Krishna (near  Tadepalle), Andhra Pradesh",
+   "country": "India",
+   "date": "2025-04-12",
+   "originalFormat": "wav",
+   "originalRate": 48000,
+   "url": "https://xeno-canto.org/987419"
+  },
+  {
+   "xc": "980502",
+   "recordist": "David Darrell-Lambert",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "flight call",
+   "quality": "A",
+   "place": "Bharatpur Bird Sanctuary (near  Bharatpur), Bharatpur, Rajasthan",
+   "country": "India",
+   "date": "2024-12-29",
+   "originalFormat": "wav",
+   "originalRate": 44100,
+   "url": "https://xeno-canto.org/980502"
+  },
+  {
+   "xc": "877083",
+   "recordist": "Andrew Mascarenhas",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "flight call",
+   "quality": "A",
+   "place": "Odxel, Goa",
+   "country": "India",
+   "date": "2024-02-19",
+   "originalFormat": "wav",
+   "originalRate": 96000,
+   "url": "https://xeno-canto.org/877083"
+  }
+ ],
+ "units": [
+  {
+   "file": "units/XC987419_00.wav",
+   "xc": "987419",
+   "snr": 31.4,
+   "durationMs": 1305,
+   "attackMs": 199.8,
+   "flatness": 0.315,
+   "pitched": true,
+   "rootHz": 2805.07,
+   "rootMidi": 101.07,
+   "pitchSpreadCents": 176.6,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.438,
+    "texture": 0.203
+   }
+  },
+  {
+   "file": "units/XC987419_01.wav",
+   "xc": "987419",
+   "snr": 30.7,
+   "durationMs": 335,
+   "attackMs": 59.6,
+   "flatness": 0.0,
+   "pitched": true,
+   "rootHz": 7888.23,
+   "rootMidi": 118.97,
+   "pitchSpreadCents": 7.4,
+   "roles": {
+    "percussion": 0.307,
+    "bass": 0.0,
+    "melody": 0.898,
+    "texture": 0.0
+   }
+  },
+  {
+   "file": "units/XC987419_02.wav",
+   "xc": "987419",
+   "snr": 30.2,
+   "durationMs": 1175,
+   "attackMs": 196.8,
+   "flatness": 0.147,
+   "pitched": true,
+   "rootHz": 2788.91,
+   "rootMidi": 100.97,
+   "pitchSpreadCents": 100.9,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.668,
+    "texture": 0.088
+   }
+  },
+  {
+   "file": "units/XC987419_03.wav",
+   "xc": "987419",
+   "snr": 30.1,
+   "durationMs": 1400,
+   "attackMs": 188.4,
+   "flatness": 0.783,
+   "pitched": true,
+   "rootHz": 2709.51,
+   "rootMidi": 100.47,
+   "pitchSpreadCents": 148.3,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.144,
+    "texture": 0.47
+   }
+  },
+  {
+   "file": "units/XC987419_04.wav",
+   "xc": "987419",
+   "snr": 29.0,
+   "durationMs": 945,
+   "attackMs": 62.5,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 19728.04,
+   "rootMidi": 134.84,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC987419_05.wav",
+   "xc": "987419",
+   "snr": 28.7,
+   "durationMs": 1175,
+   "attackMs": 130.7,
+   "flatness": 0.654,
+   "pitched": true,
+   "rootHz": 2686.15,
+   "rootMidi": 100.32,
+   "pitchSpreadCents": 138.5,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.25,
+    "texture": 0.392
+   }
+  },
+  {
+   "file": "units/XC980502_00.wav",
+   "xc": "980502",
+   "snr": 38.0,
+   "durationMs": 180,
+   "attackMs": 25.4,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2722.22,
+   "rootMidi": 100.55,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.781,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC980502_01.wav",
+   "xc": "980502",
+   "snr": 37.1,
+   "durationMs": 185,
+   "attackMs": 19.8,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2821.62,
+   "rootMidi": 101.17,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.823,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC980502_02.wav",
+   "xc": "980502",
+   "snr": 35.1,
+   "durationMs": 335,
+   "attackMs": 202.1,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2791.04,
+   "rootMidi": 100.98,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.304,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC980502_03.wav",
+   "xc": "980502",
+   "snr": 33.5,
+   "durationMs": 815,
+   "attackMs": 19.6,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 287.12,
+   "rootMidi": 61.61,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.35,
+    "bass": 0.6,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC980502_04.wav",
+   "xc": "980502",
+   "snr": 32.8,
+   "durationMs": 645,
+   "attackMs": 504.4,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 283.72,
+   "rootMidi": 61.4,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.6,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC980502_05.wav",
+   "xc": "980502",
+   "snr": 32.1,
+   "durationMs": 325,
+   "attackMs": 28.8,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2587.69,
+   "rootMidi": 99.67,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.585,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC877083_00.wav",
+   "xc": "877083",
+   "snr": 28.4,
+   "durationMs": 1320,
+   "attackMs": 99.6,
+   "flatness": 0.87,
+   "pitched": false,
+   "rootHz": 2752.27,
+   "rootMidi": 100.74,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 0.922
+   }
+  },
+  {
+   "file": "units/XC877083_01.wav",
+   "xc": "877083",
+   "snr": 15.2,
+   "durationMs": 200,
+   "attackMs": 69.1,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2725.0,
+   "rootMidi": 100.57,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.458,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC877083_02.wav",
+   "xc": "877083",
+   "snr": 12.5,
+   "durationMs": 175,
+   "attackMs": 40.7,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2805.71,
+   "rootMidi": 101.07,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.654,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC877083_03.wav",
+   "xc": "877083",
+   "snr": 12.1,
+   "durationMs": 150,
+   "attackMs": 65.1,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2686.67,
+   "rootMidi": 100.32,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.516,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC877083_04.wav",
+   "xc": "877083",
+   "snr": 10.5,
+   "durationMs": 145,
+   "attackMs": 14.3,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2710.34,
+   "rootMidi": 100.47,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.917,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  }
+ ],
+ "motif": {
+  "xc": "987419",
+  "method": "basic-pitch",
+  "notes": [
+   [
+    1.44,
+    0.081,
+    101,
+    0.26
+   ],
+   [
+    1.521,
+    0.093,
+    101,
+    0.32
+   ],
+   [
+    1.614,
+    0.081,
+    101,
+    0.31
+   ]
+  ]
+ },
+ "photo": {
+  "file": "photo.jpg",
+  "credit": "(c) Anil Kumar Verma, some rights reserved (CC BY-NC), uploaded by Anil Kumar Verma",
+  "license": "cc-by-nc",
+  "source": "https://www.inaturalist.org/photos/768147461",
+  "wikipedia": "https://en.wikipedia.org/wiki/White-throated_kingfisher",
+  "inatTaxonId": 204519,
+  "status": null
+ },
+ "roleScores": {
+  "percussion": 0.635,
+  "bass": 0.15,
+  "melody": 0.3,
+  "texture": 1.0
+ },
+ "suggestedRole": "texture"
+}

@@ -46,9 +46,12 @@ class _StudioScreenState extends State<StudioScreen> {
       final safe = p.title.replaceAll(RegExp(r'[^A-Za-z0-9 _-]'), '').trim().replaceAll(' ', '_');
       final f = File('${dir.path}/$safe.wav');
       await f.writeAsBytes(encodeWav24Stereo(mix, engineRate));
-      await SharePlus.instance.share(ShareParams(
+      await SharePlus.instance.share(
+        ShareParams(
           files: [XFile(f.path, mimeType: 'audio/wav')],
-          text: '${p.title}, made with Pakshi Orchestra.\n${_credits(p)}'));
+          text: '${p.title}, made with Pakshi Orchestra.\n${_credits(p)}',
+        ),
+      );
     } finally {
       if (mounted) setState(() => exporting = false);
     }
@@ -78,8 +81,11 @@ class _StudioScreenState extends State<StudioScreen> {
             child: Center(
               child: Padding(
                 padding: EdgeInsets.all(32),
-                child: Text('Nothing open yet. Pick birds on the Walk tab, or open a saved track.',
-                    textAlign: TextAlign.center, style: TextStyle(color: Pk.muted)),
+                child: Text(
+                  'Nothing open yet. Pick birds on the Walk tab, or open a saved track.',
+                  textAlign: TextAlign.center,
+                  style: TextStyle(color: Pk.muted),
+                ),
               ),
             ),
           );
@@ -89,88 +95,110 @@ class _StudioScreenState extends State<StudioScreen> {
         final g = genreById(p.genre);
         final mins = (p.seconds / 60).floor(), secs = (p.seconds % 60).round();
         return SafeArea(
-          child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-            Padding(
-              padding: const EdgeInsets.fromLTRB(16, 12, 16, 10),
-              child: Row(children: [
-                Expanded(
-                  child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                    Text(p.title, style: Pk.display(20), maxLines: 1, overflow: TextOverflow.ellipsis),
-                    Text('${noteNames[p.root]} ${g.scaleName} · ${p.bpm} BPM · $mins:${secs.toString().padLeft(2, '0')}',
-                        style: const TextStyle(fontSize: 12, color: Pk.muted)),
-                  ]),
-                ),
-                IconButton(
-                  tooltip: 'Export WAV',
-                  onPressed: exporting ? null : () => _export(p),
-                  icon: exporting
-                      ? const SizedBox(width: 18, height: 18, child: CircularProgressIndicator(strokeWidth: 2))
-                      : const Icon(Icons.ios_share),
-                ),
-                FilledButton(
-                  style: FilledButton.styleFrom(
-                      backgroundColor: Pk.accent,
-                      foregroundColor: Pk.bg,
-                      minimumSize: const Size(64, 44),
-                      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12))),
-                  onPressed: () async {
-                    await app.save();
-                    if (context.mounted) {
-                      ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content: Text('Saved to Tracks')));
-                    }
-                  },
-                  child: const Text('Save', style: TextStyle(fontWeight: FontWeight.w700)),
-                ),
-              ]),
-            ),
-            Container(
-              margin: const EdgeInsets.symmetric(horizontal: 16),
-              padding: const EdgeInsets.fromLTRB(10, 8, 14, 8),
-              decoration: BoxDecoration(color: Pk.surface, borderRadius: BorderRadius.circular(12)),
-              child: Row(children: [
-                PlayButton(player, version, size: 44),
-                const SizedBox(width: 8),
-                IconButton(
-                  tooltip: 'Loop',
-                  onPressed: () => setState(() => player.loop = !player.loop),
-                  icon: Icon(Icons.repeat, color: player.loop ? Pk.teal : Pk.faint),
-                ),
-                const SizedBox(width: 8),
-                Expanded(child: PlayProgress(seconds: p.seconds)),
-              ]),
-            ),
-            Padding(
-              padding: const EdgeInsets.fromLTRB(16, 12, 16, 4),
-              child: Row(children: [
-                const SizedBox(width: 110, child: Text('Birds', style: TextStyle(fontSize: 10, color: Pk.muted))),
-                Expanded(
-                  child: Row(children: [
-                    for (var b = 0; b < p.bars; b += max(1, p.bars ~/ 8))
-                      Expanded(child: Text('${b + 1}', style: const TextStyle(fontSize: 10, color: Pk.muted))),
-                  ]),
-                ),
-              ]),
-            ),
-            Expanded(
-              flex: 5,
-              child: ListView.separated(
-                padding: const EdgeInsets.symmetric(horizontal: 16),
-                itemCount: p.lanes.length,
-                separatorBuilder: (_, _) => const SizedBox(height: 6),
-                itemBuilder: (_, i) => _LaneStrip(
-                  project: p,
-                  lane: p.lanes[i],
-                  selected: i == sel,
-                  onTap: () => setState(() => sel = i),
-                  onMute: () {
-                    p.lanes[i].muted = !p.lanes[i].muted;
-                    _changed();
-                  },
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              Padding(
+                padding: const EdgeInsets.fromLTRB(16, 12, 16, 10),
+                child: Row(
+                  children: [
+                    Expanded(
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          Text(p.title, style: Pk.display(20), maxLines: 1, overflow: TextOverflow.ellipsis),
+                          Text(
+                            '${noteNames[p.root]} ${g.scaleName} · ${p.bpm} BPM · $mins:${secs.toString().padLeft(2, '0')}',
+                            style: const TextStyle(fontSize: 12, color: Pk.muted),
+                          ),
+                        ],
+                      ),
+                    ),
+                    IconButton(
+                      tooltip: 'Export WAV',
+                      onPressed: exporting ? null : () => _export(p),
+                      icon: exporting
+                          ? const SizedBox(width: 18, height: 18, child: CircularProgressIndicator(strokeWidth: 2))
+                          : const Icon(Icons.ios_share),
+                    ),
+                    FilledButton(
+                      style: FilledButton.styleFrom(
+                        backgroundColor: Pk.accent,
+                        foregroundColor: Pk.bg,
+                        minimumSize: const Size(64, 44),
+                        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
+                      ),
+                      onPressed: () async {
+                        await app.save();
+                        if (context.mounted) {
+                          ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content: Text('Saved to Tracks')));
+                        }
+                      },
+                      child: const Text('Save', style: TextStyle(fontWeight: FontWeight.w700)),
+                    ),
+                  ],
                 ),
               ),
-            ),
-            if (p.lanes.isNotEmpty) _panel(p, p.lanes[sel]),
-          ]),
+              Container(
+                margin: const EdgeInsets.symmetric(horizontal: 16),
+                padding: const EdgeInsets.fromLTRB(10, 8, 14, 8),
+                decoration: BoxDecoration(color: Pk.surface, borderRadius: BorderRadius.circular(12)),
+                child: Row(
+                  children: [
+                    PlayButton(player, version, size: 44),
+                    const SizedBox(width: 8),
+                    IconButton(
+                      tooltip: 'Loop',
+                      onPressed: () => setState(() => player.loop = !player.loop),
+                      icon: Icon(Icons.repeat, color: player.loop ? Pk.teal : Pk.faint),
+                    ),
+                    const SizedBox(width: 8),
+                    Expanded(child: PlayProgress(seconds: p.seconds)),
+                  ],
+                ),
+              ),
+              Padding(
+                padding: const EdgeInsets.fromLTRB(16, 12, 16, 4),
+                child: Row(
+                  children: [
+                    const SizedBox(
+                      width: 110,
+                      child: Text('Birds', style: TextStyle(fontSize: 10, color: Pk.muted)),
+                    ),
+                    Expanded(
+                      child: Row(
+                        children: [
+                          for (var b = 0; b < p.bars; b += max(1, p.bars ~/ 8))
+                            Expanded(
+                              child: Text('${b + 1}', style: const TextStyle(fontSize: 10, color: Pk.muted)),
+                            ),
+                        ],
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+              Expanded(
+                flex: 5,
+                child: ListView.separated(
+                  padding: const EdgeInsets.symmetric(horizontal: 16),
+                  itemCount: p.lanes.length,
+                  separatorBuilder: (_, _) => const SizedBox(height: 6),
+                  itemBuilder: (_, i) => _LaneStrip(
+                    project: p,
+                    lane: p.lanes[i],
+                    selected: i == sel,
+                    onTap: () => setState(() => sel = i),
+                    onMute: () {
+                      p.lanes[i].muted = !p.lanes[i].muted;
+                      _changed();
+                    },
+                  ),
+                ),
+              ),
+              if (p.lanes.isNotEmpty) _panel(p, p.lanes[sel]),
+            ],
+          ),
         );
       },
     );
@@ -179,38 +207,52 @@ class _StudioScreenState extends State<StudioScreen> {
   Widget _panel(Project p, Lane lane) {
     final sp = AppState.i.catalog.byCode[lane.speciesCode]!;
     return Container(
-      decoration: const BoxDecoration(color: Pk.surface, borderRadius: BorderRadius.vertical(top: Radius.circular(20))),
+      decoration: const BoxDecoration(
+        color: Pk.surface,
+        borderRadius: BorderRadius.vertical(top: Radius.circular(20)),
+      ),
       padding: const EdgeInsets.fromLTRB(16, 12, 16, 12),
-      child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-        Row(children: [
-          Expanded(
-            child: Text('${sp.common} · ${lane.part.label}',
-                style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w600), overflow: TextOverflow.ellipsis),
-          ),
-          for (final (i, t) in const ['Notes', 'Sound', 'Source call'].indexed)
-            Padding(
-              padding: const EdgeInsets.only(left: 4),
-              child: InkWell(
-                onTap: () => setState(() => tabIdx = i),
-                borderRadius: BorderRadius.circular(8),
-                child: Container(
-                  padding: const EdgeInsets.symmetric(horizontal: 9, vertical: 7),
-                  decoration: BoxDecoration(color: tabIdx == i ? Pk.avatar : null, borderRadius: BorderRadius.circular(8)),
-                  child: Text(t, style: TextStyle(fontSize: 12, color: tabIdx == i ? Pk.text : Pk.muted)),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Row(
+            children: [
+              Expanded(
+                child: Text(
+                  '${sp.common} · ${lane.part.label}',
+                  style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w600),
+                  overflow: TextOverflow.ellipsis,
                 ),
               ),
-            ),
-        ]),
-        const SizedBox(height: 8),
-        SizedBox(
-          height: 176,
-          child: switch (tabIdx) {
-            0 => _notes(p, lane),
-            1 => _sound(p, lane),
-            _ => _source(lane),
-          },
-        ),
-      ]),
+              for (final (i, t) in const ['Notes', 'Sound', 'Source call'].indexed)
+                Padding(
+                  padding: const EdgeInsets.only(left: 4),
+                  child: InkWell(
+                    onTap: () => setState(() => tabIdx = i),
+                    borderRadius: BorderRadius.circular(8),
+                    child: Container(
+                      padding: const EdgeInsets.symmetric(horizontal: 9, vertical: 7),
+                      decoration: BoxDecoration(
+                        color: tabIdx == i ? Pk.avatar : null,
+                        borderRadius: BorderRadius.circular(8),
+                      ),
+                      child: Text(t, style: TextStyle(fontSize: 12, color: tabIdx == i ? Pk.text : Pk.muted)),
+                    ),
+                  ),
+                ),
+            ],
+          ),
+          const SizedBox(height: 8),
+          SizedBox(
+            height: 176,
+            child: switch (tabIdx) {
+              0 => _notes(p, lane),
+              1 => _sound(p, lane),
+              _ => _source(lane),
+            },
+          ),
+        ],
+      ),
     );
   }
 
@@ -221,120 +263,164 @@ class _StudioScreenState extends State<StudioScreen> {
     final mid = all.isEmpty ? 60 : all[all.length ~/ 2];
     final base = th.tonicNear(mid - 4);
     final rows = [for (var d = 7; d >= 0; d--) th.degree(d, base)];
-    return Column(children: [
-      Row(children: [
-        IconButton(onPressed: bar > 0 ? () => setState(() => bar--) : null, icon: const Icon(Icons.chevron_left)),
-        Text('Bar ${bar + 1} of ${p.bars}', style: const TextStyle(fontSize: 12)),
-        IconButton(
-            onPressed: bar < p.bars - 1 ? () => setState(() => bar++) : null, icon: const Icon(Icons.chevron_right)),
-        const Spacer(),
-        Text(lane.part.raw || !p.tuned ? 'Raw: pitch ignored' : 'Tap to add or remove',
-            style: const TextStyle(fontSize: 11, color: Pk.muted)),
-      ]),
-      Expanded(
-        child: LayoutBuilder(builder: (context, c) {
-          final cw = c.maxWidth / 16, rh = c.maxHeight / rows.length;
-          return GestureDetector(
-            onTapUp: (d) {
-              final s = (d.localPosition.dx / cw).floor().clamp(0, 15);
-              final r = (d.localPosition.dy / rh).floor().clamp(0, rows.length - 1);
-              final step = bar * 16 + s;
-              final hit = lane.notes.where((n) => n.step <= step && step < n.step + n.len && (rows.contains(n.midi) ? n.midi == rows[r] : true));
-              if (hit.isNotEmpty) {
-                lane.notes.remove(hit.first);
-              } else {
-                lane.notes.add(Note(step, lane.part.family == 'percussion' ? 1 : 2, rows[r], 0.8));
-              }
-              _changed();
-            },
-            child: CustomPaint(
-              size: Size(c.maxWidth, c.maxHeight),
-              painter: _RollPainter(inBar, rows, bar, Pk.role(lane.part.family)),
+    return Column(
+      children: [
+        Row(
+          children: [
+            IconButton(onPressed: bar > 0 ? () => setState(() => bar--) : null, icon: const Icon(Icons.chevron_left)),
+            Text('Bar ${bar + 1} of ${p.bars}', style: const TextStyle(fontSize: 12)),
+            IconButton(
+              onPressed: bar < p.bars - 1 ? () => setState(() => bar++) : null,
+              icon: const Icon(Icons.chevron_right),
             ),
-          );
-        }),
-      ),
-    ]);
+            const Spacer(),
+            Text(
+              lane.part.raw || !p.tuned ? 'Raw: pitch ignored' : 'Tap to add or remove',
+              style: const TextStyle(fontSize: 11, color: Pk.muted),
+            ),
+          ],
+        ),
+        Expanded(
+          child: LayoutBuilder(
+            builder: (context, c) {
+              final cw = c.maxWidth / 16, rh = c.maxHeight / rows.length;
+              return GestureDetector(
+                onTapUp: (d) {
+                  final s = (d.localPosition.dx / cw).floor().clamp(0, 15);
+                  final r = (d.localPosition.dy / rh).floor().clamp(0, rows.length - 1);
+                  final step = bar * 16 + s;
+                  final hit = lane.notes.where(
+                    (n) =>
+                        n.step <= step && step < n.step + n.len && (rows.contains(n.midi) ? n.midi == rows[r] : true),
+                  );
+                  if (hit.isNotEmpty) {
+                    lane.notes.remove(hit.first);
+                  } else {
+                    lane.notes.add(Note(step, lane.part.family == 'percussion' ? 1 : 2, rows[r], 0.8));
+                  }
+                  _changed();
+                },
+                child: CustomPaint(
+                  size: Size(c.maxWidth, c.maxHeight),
+                  painter: _RollPainter(inBar, rows, bar, Pk.role(lane.part.family)),
+                ),
+              );
+            },
+          ),
+        ),
+      ],
+    );
   }
 
   Widget _sound(Project p, Lane lane) {
     final sp = AppState.i.catalog.byCode[lane.speciesCode]!;
-    return ListView(padding: EdgeInsets.zero, children: [
-      Row(children: [
-        const SizedBox(width: 70, child: Text('Volume', style: TextStyle(fontSize: 12, color: Pk.muted))),
-        Expanded(
-            child: Slider(
+    return ListView(
+      padding: EdgeInsets.zero,
+      children: [
+        Row(
+          children: [
+            const SizedBox(
+              width: 70,
+              child: Text('Volume', style: TextStyle(fontSize: 12, color: Pk.muted)),
+            ),
+            Expanded(
+              child: Slider(
                 value: lane.volume,
                 onChanged: (v) => setState(() => lane.volume = v),
-                onChangeEnd: (_) => _changed())),
-      ]),
-      Row(children: [
-        const SizedBox(width: 70, child: Text('Pan', style: TextStyle(fontSize: 12, color: Pk.muted))),
-        Expanded(
-            child: Slider(
+                onChangeEnd: (_) => _changed(),
+              ),
+            ),
+          ],
+        ),
+        Row(
+          children: [
+            const SizedBox(
+              width: 70,
+              child: Text('Pan', style: TextStyle(fontSize: 12, color: Pk.muted)),
+            ),
+            Expanded(
+              child: Slider(
                 value: lane.pan,
                 min: -1,
                 max: 1,
                 onChanged: (v) => setState(() => lane.pan = v),
-                onChangeEnd: (_) => _changed())),
-      ]),
-      Row(children: [
-        const SizedBox(width: 70, child: Text('Part', style: TextStyle(fontSize: 12, color: Pk.muted))),
-        RoleChip(
-          label: lane.part.label,
-          color: Pk.role(lane.part.family),
-          dropdown: true,
-          onTap: () async {
-            final part = await showRolePicker(context, lane);
-            if (part != null) {
-              lane
-                ..part = part
-                ..unit = sp.bestUnitFor(part.family);
-              AppState.i.sketcher.fill(p);
-              _changed();
-            }
-          },
+                onChangeEnd: (_) => _changed(),
+              ),
+            ),
+          ],
         ),
-        const Spacer(),
-        Text('Call ${lane.unit + 1} of ${sp.units.length}', style: const TextStyle(fontSize: 12, color: Pk.muted)),
-        IconButton(
-          tooltip: 'Next call',
-          icon: const Icon(Icons.swap_horiz),
-          onPressed: () {
-            lane.unit = (lane.unit + 1) % sp.units.length;
-            AudioEngine.instance.previewUnit(sp.units[lane.unit]);
-            _changed();
-          },
+        Row(
+          children: [
+            const SizedBox(
+              width: 70,
+              child: Text('Part', style: TextStyle(fontSize: 12, color: Pk.muted)),
+            ),
+            RoleChip(
+              label: lane.part.label,
+              color: Pk.role(lane.part.family),
+              dropdown: true,
+              onTap: () async {
+                final part = await showRolePicker(context, lane);
+                if (part != null) {
+                  lane
+                    ..part = part
+                    ..unit = sp.bestUnitFor(part.family);
+                  AppState.i.sketcher.fill(p);
+                  _changed();
+                }
+              },
+            ),
+            const Spacer(),
+            Text('Call ${lane.unit + 1} of ${sp.units.length}', style: const TextStyle(fontSize: 12, color: Pk.muted)),
+            IconButton(
+              tooltip: 'Next call',
+              icon: const Icon(Icons.swap_horiz),
+              onPressed: () {
+                lane.unit = (lane.unit + 1) % sp.units.length;
+                AudioEngine.instance.previewUnit(sp.units[lane.unit]);
+                _changed();
+              },
+            ),
+          ],
         ),
-      ]),
-    ]);
+      ],
+    );
   }
 
   Widget _source(Lane lane) {
     final sp = AppState.i.catalog.byCode[lane.speciesCode]!;
     final u = sp.units[lane.unit];
     final rec = sp.recordingFor(u);
-    return Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
-      GestureDetector(
-        onTap: () => AudioEngine.instance.previewUnit(u),
-        child: BirdAvatar(species: sp, size: 56, ring: Pk.role(lane.part.family)),
-      ),
-      const SizedBox(width: 12),
-      Expanded(
-        child: DefaultTextStyle(
-          style: const TextStyle(fontSize: 12, color: Pk.muted, height: 1.5),
-          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            Text(describeCall(u), style: const TextStyle(fontSize: 14, color: Pk.text, fontWeight: FontWeight.w600)),
-            Text('${u.durationMs} ms · root ${u.rootHz.round()} Hz · tap the photo to hear it'),
-            if (rec != null) ...[
-              Text('XC${rec.xc} · ${rec.type} · quality ${rec.quality}'),
-              Text('${rec.recordist} · ${rec.place}', maxLines: 2, overflow: TextOverflow.ellipsis),
-              Text('${rec.licenseShort} · original ${rec.format.toUpperCase()} ${rec.originalRate} Hz'),
-            ],
-          ]),
+    return Row(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        GestureDetector(
+          onTap: () => AudioEngine.instance.previewUnit(u),
+          child: BirdAvatar(species: sp, size: 56, ring: Pk.role(lane.part.family)),
         ),
-      ),
-    ]);
+        const SizedBox(width: 12),
+        Expanded(
+          child: DefaultTextStyle(
+            style: const TextStyle(fontSize: 12, color: Pk.muted, height: 1.5),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  describeCall(u),
+                  style: const TextStyle(fontSize: 14, color: Pk.text, fontWeight: FontWeight.w600),
+                ),
+                Text('${u.durationMs} ms · root ${u.rootHz.round()} Hz · tap the photo to hear it'),
+                if (rec != null) ...[
+                  Text('XC${rec.xc} · ${rec.type} · quality ${rec.quality}'),
+                  Text('${rec.recordist} · ${rec.place}', maxLines: 2, overflow: TextOverflow.ellipsis),
+                  Text('${rec.licenseShort} · original ${rec.format.toUpperCase()} ${rec.originalRate} Hz'),
+                ],
+              ],
+            ),
+          ),
+        ),
+      ],
+    );
   }
 }
 
@@ -343,8 +429,13 @@ class _LaneStrip extends StatelessWidget {
   final Lane lane;
   final bool selected;
   final VoidCallback onTap, onMute;
-  const _LaneStrip(
-      {required this.project, required this.lane, required this.selected, required this.onTap, required this.onMute});
+  const _LaneStrip({
+    required this.project,
+    required this.lane,
+    required this.selected,
+    required this.onTap,
+    required this.onMute,
+  });
 
   @override
   Widget build(BuildContext context) {
@@ -356,37 +447,51 @@ class _LaneStrip extends StatelessWidget {
       child: Container(
         height: 44,
         decoration: BoxDecoration(
-            color: selected ? Pk.surfaceHi : Pk.surfaceLo,
-            borderRadius: BorderRadius.circular(8),
-            border: selected ? Border.all(color: Pk.accent.withValues(alpha: 0.6)) : null),
-        child: Row(children: [
-          SizedBox(
-            width: 110,
-            child: Row(children: [
-              const SizedBox(width: 6),
-              GestureDetector(
-                onTap: onMute,
-                child: Opacity(opacity: lane.muted ? 0.35 : 1, child: BirdAvatar(species: sp, size: 26, ring: color)),
+          color: selected ? Pk.surfaceHi : Pk.surfaceLo,
+          borderRadius: BorderRadius.circular(8),
+          border: selected ? Border.all(color: Pk.accent.withValues(alpha: 0.6)) : null,
+        ),
+        child: Row(
+          children: [
+            SizedBox(
+              width: 110,
+              child: Row(
+                children: [
+                  const SizedBox(width: 6),
+                  GestureDetector(
+                    onTap: onMute,
+                    child: Opacity(
+                      opacity: lane.muted ? 0.35 : 1,
+                      child: BirdAvatar(species: sp, size: 26, ring: color),
+                    ),
+                  ),
+                  const SizedBox(width: 6),
+                  Expanded(
+                    child: Column(
+                      mainAxisAlignment: MainAxisAlignment.center,
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(
+                          sp.common,
+                          style: const TextStyle(fontSize: 11, fontWeight: FontWeight.w600),
+                          maxLines: 1,
+                          overflow: TextOverflow.ellipsis,
+                        ),
+                        Text(lane.muted ? 'Muted' : lane.part.label, style: TextStyle(fontSize: 10, color: color)),
+                      ],
+                    ),
+                  ),
+                ],
               ),
-              const SizedBox(width: 6),
-              Expanded(
-                child: Column(mainAxisAlignment: MainAxisAlignment.center, crossAxisAlignment: CrossAxisAlignment.start, children: [
-                  Text(sp.common,
-                      style: const TextStyle(fontSize: 11, fontWeight: FontWeight.w600),
-                      maxLines: 1,
-                      overflow: TextOverflow.ellipsis),
-                  Text(lane.muted ? 'Muted' : lane.part.label, style: TextStyle(fontSize: 10, color: color)),
-                ]),
-              ),
-            ]),
-          ),
-          Expanded(
-            child: Padding(
-              padding: const EdgeInsets.fromLTRB(0, 6, 6, 6),
-              child: CustomPaint(painter: _ClipPainter(lane, project.steps, color, selected)),
             ),
-          ),
-        ]),
+            Expanded(
+              child: Padding(
+                padding: const EdgeInsets.fromLTRB(0, 6, 6, 6),
+                child: SizedBox.expand(child: CustomPaint(painter: _ClipPainter(lane, project.steps, color, selected))),
+              ),
+            ),
+          ],
+        ),
       ),
     );
   }
@@ -422,7 +527,10 @@ class _ClipPainter extends CustomPainter {
       while (e < bars && used[e]) {
         e++;
       }
-      final r = RRect.fromRectAndRadius(Rect.fromLTWH(b * bw, 0, (e - b) * bw - 1, size.height), const Radius.circular(5));
+      final r = RRect.fromRectAndRadius(
+        Rect.fromLTWH(b * bw, 0, (e - b) * bw - 1, size.height),
+        const Radius.circular(5),
+      );
       canvas.drawRRect(r, fill);
       canvas.drawRRect(r, edge);
       b = e;
@@ -449,8 +557,10 @@ class _RollPainter extends CustomPainter {
   void paint(Canvas canvas, Size size) {
     final rh = size.height / rows.length, cw = size.width / 16;
     for (var r = 0; r < rows.length; r++) {
-      canvas.drawRect(Rect.fromLTWH(0, r * rh, size.width, rh),
-          Paint()..color = r.isEven ? const Color(0xFF14211C) : const Color(0xFF1A2A24));
+      canvas.drawRect(
+        Rect.fromLTWH(0, r * rh, size.width, rh),
+        Paint()..color = r.isEven ? const Color(0xFF14211C) : const Color(0xFF1A2A24),
+      );
     }
     final beat = Paint()..color = const Color(0xFF2A4038);
     for (var s = 0; s <= 16; s += 4) {
@@ -469,8 +579,12 @@ class _RollPainter extends CustomPainter {
       }
       final x = (n.step - bar * 16) * cw;
       canvas.drawRRect(
-          RRect.fromRectAndRadius(Rect.fromLTWH(x + 1, r * rh + 2, max(4, n.len * cw - 2), rh - 4), const Radius.circular(3)),
-          p..color = color.withValues(alpha: rows.contains(n.midi) ? 0.5 + n.vel * 0.5 : 0.4));
+        RRect.fromRectAndRadius(
+          Rect.fromLTWH(x + 1, r * rh + 2, max(4, n.len * cw - 2), rh - 4),
+          const Radius.circular(3),
+        ),
+        p..color = color.withValues(alpha: rows.contains(n.midi) ? 0.5 + n.vel * 0.5 : 0.4),
+      );
     }
   }
 

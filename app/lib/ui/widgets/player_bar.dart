@@ -55,19 +55,19 @@ class PlayButton extends StatelessWidget {
   const PlayButton(this.c, this.version, {super.key, this.size = 48});
   @override
   Widget build(BuildContext context) => ListenableBuilder(
-        listenable: Listenable.merge([c, AudioEngine.instance.playing]),
-        builder: (_, _) => SizedBox(
-          width: size,
-          height: size,
-          child: IconButton.filled(
-            style: IconButton.styleFrom(backgroundColor: Pk.accent, foregroundColor: Pk.bg),
-            onPressed: c.rendering ? null : () => c.toggle(version),
-            icon: c.rendering
-                ? const SizedBox(width: 18, height: 18, child: CircularProgressIndicator(strokeWidth: 2, color: Pk.bg))
-                : Icon(c.playing ? Icons.stop_rounded : Icons.play_arrow_rounded),
-          ),
-        ),
-      );
+    listenable: Listenable.merge([c, AudioEngine.instance.playing]),
+    builder: (_, _) => SizedBox(
+      width: size,
+      height: size,
+      child: IconButton.filled(
+        style: IconButton.styleFrom(backgroundColor: Pk.accent, foregroundColor: Pk.bg),
+        onPressed: c.rendering ? null : () => c.toggle(version),
+        icon: c.rendering
+            ? const SizedBox(width: 18, height: 18, child: CircularProgressIndicator(strokeWidth: 2, color: Pk.bg))
+            : Icon(c.playing ? Icons.stop_rounded : Icons.play_arrow_rounded),
+      ),
+    ),
+  );
 }
 
 /// Thin progress line driven by the engine's play position.
@@ -100,7 +100,7 @@ class _PlayProgressState extends State<PlayProgress> {
 
   @override
   Widget build(BuildContext context) => ClipRRect(
-        borderRadius: BorderRadius.circular(2),
-        child: LinearProgressIndicator(value: v, minHeight: 4, backgroundColor: Pk.avatar, color: Pk.accent),
-      );
+    borderRadius: BorderRadius.circular(2),
+    child: LinearProgressIndicator(value: v, minHeight: 4, backgroundColor: Pk.avatar, color: Pk.accent),
+  );
 }

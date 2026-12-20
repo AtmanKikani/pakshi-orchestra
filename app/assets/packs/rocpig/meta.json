@@ -1,0 +1,517 @@
+{
+ "code": "rocpig",
+ "common": "Rock Pigeon",
+ "scientific": "Columba livia",
+ "family": "Pigeons and Doves",
+ "familySci": "Columbidae",
+ "recentSightings": 1,
+ "recordings": [
+  {
+   "xc": "1200859",
+   "recordist": "Andrew Harrop",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "call",
+   "quality": "A",
+   "place": "Edinburgh, Edinburgh, Scotland",
+   "country": "United Kingdom",
+   "date": "2026-12-11",
+   "originalFormat": "wav",
+   "originalRate": 44100,
+   "url": "https://xeno-canto.org/1200859"
+  },
+  {
+   "xc": "485507",
+   "recordist": "Paul Marvin",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "song",
+   "quality": "A",
+   "place": "J Street Marina, Chula Vista, San Diego Co, California",
+   "country": "United States",
+   "date": "2019-07-05",
+   "originalFormat": "mp3",
+   "originalRate": 48000,
+   "url": "https://xeno-canto.org/485507"
+  },
+  {
+   "xc": "462611",
+   "recordist": "Stanislas Wroza",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "call, flight call, song",
+   "quality": "A",
+   "place": "Gmina Hańsk (near  Wojciechów), włodawski, lubelskie",
+   "country": "Poland",
+   "date": "2019-03-20",
+   "originalFormat": "mp3",
+   "originalRate": 44100,
+   "url": "https://xeno-canto.org/462611"
+  }
+ ],
+ "units": [
+  {
+   "file": "units/XC1200859_00.wav",
+   "xc": "1200859",
+   "snr": 34.1,
+   "durationMs": 295,
+   "attackMs": 204.8,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 369.49,
+   "rootMidi": 65.98,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.349,
+    "bass": 0.6,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1200859_01.wav",
+   "xc": "1200859",
+   "snr": 32.1,
+   "durationMs": 195,
+   "attackMs": 143.6,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 492.31,
+   "rootMidi": 70.94,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.464,
+    "bass": 0.6,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1200859_02.wav",
+   "xc": "1200859",
+   "snr": 31.9,
+   "durationMs": 280,
+   "attackMs": 140.3,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 403.57,
+   "rootMidi": 67.5,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.367,
+    "bass": 0.6,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1200859_03.wav",
+   "xc": "1200859",
+   "snr": 30.6,
+   "durationMs": 255,
+   "attackMs": 125.9,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 396.08,
+   "rootMidi": 67.18,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.395,
+    "bass": 0.6,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1200859_04.wav",
+   "xc": "1200859",
+   "snr": 28.8,
+   "durationMs": 175,
+   "attackMs": 138.4,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 411.43,
+   "rootMidi": 67.84,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.487,
+    "bass": 0.6,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1200859_05.wav",
+   "xc": "1200859",
+   "snr": 28.7,
+   "durationMs": 260,
+   "attackMs": 129.8,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 534.62,
+   "rootMidi": 72.37,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.39,
+    "bass": 0.6,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC485507_00.wav",
+   "xc": "485507",
+   "snr": 39.1,
+   "durationMs": 275,
+   "attackMs": 213.7,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 421.82,
+   "rootMidi": 68.27,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.372,
+    "bass": 0.6,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC485507_01.wav",
+   "xc": "485507",
+   "snr": 38.4,
+   "durationMs": 390,
+   "attackMs": 338.8,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 361.54,
+   "rootMidi": 65.6,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.241,
+    "bass": 0.6,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC485507_02.wav",
+   "xc": "485507",
+   "snr": 36.9,
+   "durationMs": 605,
+   "attackMs": 341.4,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 494.21,
+   "rootMidi": 71.01,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.6,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC485507_03.wav",
+   "xc": "485507",
+   "snr": 35.4,
+   "durationMs": 1095,
+   "attackMs": 593.3,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 392.69,
+   "rootMidi": 67.03,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.6,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC485507_04.wav",
+   "xc": "485507",
+   "snr": 33.8,
+   "durationMs": 375,
+   "attackMs": 15.3,
+   "flatness": 0.665,
+   "pitched": true,
+   "rootHz": 346.61,
+   "rootMidi": 64.87,
+   "pitchSpreadCents": 139.4,
+   "roles": {
+    "percussion": 0.645,
+    "bass": 0.719,
+    "melody": 0.143,
+    "texture": 0.399
+   }
+  },
+  {
+   "file": "units/XC485507_05.wav",
+   "xc": "485507",
+   "snr": 31.0,
+   "durationMs": 130,
+   "attackMs": 3.1,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 400.0,
+   "rootMidi": 67.35,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.989,
+    "bass": 0.6,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC462611_00.wav",
+   "xc": "462611",
+   "snr": 28.5,
+   "durationMs": 615,
+   "attackMs": 455.4,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 422.76,
+   "rootMidi": 68.31,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.6,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC462611_01.wav",
+   "xc": "462611",
+   "snr": 27.0,
+   "durationMs": 120,
+   "attackMs": 27.6,
+   "flatness": 0.682,
+   "pitched": true,
+   "rootHz": 429.2,
+   "rootMidi": 68.57,
+   "pitchSpreadCents": 154.9,
+   "roles": {
+    "percussion": 0.83,
+    "bass": 0.709,
+    "melody": 0.077,
+    "texture": 0.412
+   }
+  },
+  {
+   "file": "units/XC462611_02.wav",
+   "xc": "462611",
+   "snr": 26.9,
+   "durationMs": 1125,
+   "attackMs": 291.1,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 471.11,
+   "rootMidi": 70.18,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.6,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC462611_03.wav",
+   "xc": "462611",
+   "snr": 26.3,
+   "durationMs": 575,
+   "attackMs": 48.8,
+   "flatness": 0.538,
+   "pitched": true,
+   "rootHz": 371.48,
+   "rootMidi": 66.07,
+   "pitchSpreadCents": 194.3,
+   "roles": {
+    "percussion": 0.126,
+    "bass": 0.744,
+    "melody": 0.173,
+    "texture": 0.346
+   }
+  },
+  {
+   "file": "units/XC462611_04.wav",
+   "xc": "462611",
+   "snr": 24.7,
+   "durationMs": 670,
+   "attackMs": 463.9,
+   "flatness": 0.892,
+   "pitched": false,
+   "rootHz": 383.58,
+   "rootMidi": 66.62,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.6,
+    "melody": 0.0,
+    "texture": 0.935
+   }
+  },
+  {
+   "file": "units/XC462611_05.wav",
+   "xc": "462611",
+   "snr": 24.2,
+   "durationMs": 485,
+   "attackMs": 69.4,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 352.58,
+   "rootMidi": 65.17,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.132,
+    "bass": 0.6,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  }
+ ],
+ "motif": {
+  "xc": "1200859",
+  "method": "pyin",
+  "notes": [
+   [
+    1.04,
+    0.04,
+    68,
+    0.8
+   ],
+   [
+    1.08,
+    0.06,
+    70,
+    0.8
+   ],
+   [
+    1.25,
+    0.04,
+    67,
+    0.8
+   ],
+   [
+    1.48,
+    0.07,
+    70,
+    0.8
+   ],
+   [
+    1.6,
+    0.1,
+    69,
+    0.8
+   ],
+   [
+    1.71,
+    0.08,
+    69,
+    0.8
+   ],
+   [
+    1.79,
+    0.07,
+    70,
+    0.8
+   ],
+   [
+    1.86,
+    0.06,
+    69,
+    0.8
+   ],
+   [
+    2.03,
+    0.06,
+    69,
+    0.8
+   ],
+   [
+    2.22,
+    0.05,
+    70,
+    0.8
+   ],
+   [
+    2.33,
+    0.04,
+    66,
+    0.8
+   ],
+   [
+    2.52,
+    0.04,
+    67,
+    0.8
+   ],
+   [
+    2.92,
+    0.15,
+    58,
+    0.8
+   ],
+   [
+    3.09,
+    0.06,
+    60,
+    0.8
+   ],
+   [
+    4.13,
+    0.05,
+    51,
+    0.8
+   ],
+   [
+    4.95,
+    0.05,
+    58,
+    0.8
+   ],
+   [
+    5.03,
+    0.05,
+    58,
+    0.8
+   ],
+   [
+    5.08,
+    0.04,
+    59,
+    0.8
+   ],
+   [
+    5.12,
+    0.08,
+    60,
+    0.8
+   ],
+   [
+    5.2,
+    0.07,
+    61,
+    0.8
+   ]
+  ]
+ },
+ "photo": {
+  "file": "photo.jpg",
+  "credit": "(c) Birds of Gilgit-Baltistan, some rights reserved (CC BY-SA)",
+  "license": "cc-by-sa",
+  "source": "https://www.inaturalist.org/photos/466776975",
+  "wikipedia": "http://en.wikipedia.org/wiki/Rock_dove",
+  "inatTaxonId": 3017,
+  "status": null
+ },
+ "roleScores": {
+  "percussion": 0.549,
+  "bass": 0.641,
+  "melody": 0.044,
+  "texture": 1.0
+ },
+ "suggestedRole": "texture"
+}

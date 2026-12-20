@@ -1,0 +1,468 @@
+{
+ "code": "witswa1",
+ "common": "Wire-tailed Swallow",
+ "scientific": "Hirundo smithii",
+ "family": "Swallows",
+ "familySci": "Hirundinidae",
+ "recentSightings": 1,
+ "recordings": [
+  {
+   "xc": "808566",
+   "recordist": "Barry Edmonston",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "call",
+   "quality": "A",
+   "place": "Kachchh (near  Pay), Gujarat",
+   "country": "India",
+   "date": "2023-02-05",
+   "originalFormat": "mp3",
+   "originalRate": 48000,
+   "url": "https://xeno-canto.org/808566"
+  },
+  {
+   "xc": "337855",
+   "recordist": "Bram Piot",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "call, song",
+   "quality": "B",
+   "place": "Ziguinchor, Casamance",
+   "country": "Senegal",
+   "date": "2016-10-12",
+   "originalFormat": "mp3",
+   "originalRate": 44100,
+   "url": "https://xeno-canto.org/337855"
+  }
+ ],
+ "units": [
+  {
+   "file": "units/XC808566_00.wav",
+   "xc": "808566",
+   "snr": 37.4,
+   "durationMs": 645,
+   "attackMs": 375.1,
+   "flatness": 0.0,
+   "pitched": true,
+   "rootHz": 4313.54,
+   "rootMidi": 108.52,
+   "pitchSpreadCents": 219.1,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.69,
+    "texture": 0.037
+   }
+  },
+  {
+   "file": "units/XC808566_01.wav",
+   "xc": "808566",
+   "snr": 36.9,
+   "durationMs": 680,
+   "attackMs": 440.7,
+   "flatness": 0.05,
+   "pitched": true,
+   "rootHz": 4326.0,
+   "rootMidi": 108.57,
+   "pitchSpreadCents": 220.1,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.648,
+    "texture": 0.067
+   }
+  },
+  {
+   "file": "units/XC808566_02.wav",
+   "xc": "808566",
+   "snr": 36.5,
+   "durationMs": 805,
+   "attackMs": 379.2,
+   "flatness": 0.187,
+   "pitched": true,
+   "rootHz": 4376.27,
+   "rootMidi": 108.77,
+   "pitchSpreadCents": 237.7,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.512,
+    "texture": 0.159
+   }
+  },
+  {
+   "file": "units/XC808566_03.wav",
+   "xc": "808566",
+   "snr": 36.2,
+   "durationMs": 675,
+   "attackMs": 381.1,
+   "flatness": 0.0,
+   "pitched": true,
+   "rootHz": 4401.62,
+   "rootMidi": 108.87,
+   "pitchSpreadCents": 231.6,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.662,
+    "texture": 0.044
+   }
+  },
+  {
+   "file": "units/XC808566_04.wav",
+   "xc": "808566",
+   "snr": 36.2,
+   "durationMs": 615,
+   "attackMs": 361.7,
+   "flatness": 0.07,
+   "pitched": true,
+   "rootHz": 4202.85,
+   "rootMidi": 108.07,
+   "pitchSpreadCents": 255.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.585,
+    "texture": 0.098
+   }
+  },
+  {
+   "file": "units/XC808566_05.wav",
+   "xc": "808566",
+   "snr": 36.2,
+   "durationMs": 710,
+   "attackMs": 374.0,
+   "flatness": 0.0,
+   "pitched": true,
+   "rootHz": 4326.0,
+   "rootMidi": 108.57,
+   "pitchSpreadCents": 241.5,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.639,
+    "texture": 0.049
+   }
+  },
+  {
+   "file": "units/XC337855_00.wav",
+   "xc": "337855",
+   "snr": 33.8,
+   "durationMs": 575,
+   "attackMs": 205.8,
+   "flatness": 0.206,
+   "pitched": true,
+   "rootHz": 4912.19,
+   "rootMidi": 110.77,
+   "pitchSpreadCents": 251.6,
+   "roles": {
+    "percussion": 0.029,
+    "bass": 0.0,
+    "melody": 0.51,
+    "texture": 0.178
+   }
+  },
+  {
+   "file": "units/XC337855_01.wav",
+   "xc": "337855",
+   "snr": 31.6,
+   "durationMs": 775,
+   "attackMs": 144.4,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 4883.87,
+   "rootMidi": 110.67,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC337855_02.wav",
+   "xc": "337855",
+   "snr": 29.5,
+   "durationMs": 335,
+   "attackMs": 105.7,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 5686.57,
+   "rootMidi": 113.3,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.304,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC337855_03.wav",
+   "xc": "337855",
+   "snr": 28.6,
+   "durationMs": 110,
+   "attackMs": 20.0,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 5490.91,
+   "rootMidi": 112.7,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.896,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC337855_04.wav",
+   "xc": "337855",
+   "snr": 28.4,
+   "durationMs": 145,
+   "attackMs": 22.4,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 5200.0,
+   "rootMidi": 111.76,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.847,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC337855_05.wav",
+   "xc": "337855",
+   "snr": 27.7,
+   "durationMs": 110,
+   "attackMs": 22.5,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 5418.18,
+   "rootMidi": 112.47,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.875,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  }
+ ],
+ "motif": {
+  "xc": "808566",
+  "method": "pyin",
+  "notes": [
+   [
+    0.33,
+    0.11,
+    112,
+    0.8
+   ],
+   [
+    0.44,
+    0.08,
+    113,
+    0.8
+   ],
+   [
+    0.54,
+    0.07,
+    110,
+    0.8
+   ],
+   [
+    0.61,
+    0.06,
+    109,
+    0.8
+   ],
+   [
+    0.7,
+    0.04,
+    112,
+    0.8
+   ],
+   [
+    0.74,
+    0.24,
+    113,
+    0.8
+   ],
+   [
+    1.0,
+    0.06,
+    108,
+    0.8
+   ],
+   [
+    1.08,
+    0.04,
+    106,
+    0.8
+   ],
+   [
+    1.28,
+    0.04,
+    108,
+    0.8
+   ],
+   [
+    1.32,
+    0.04,
+    109,
+    0.8
+   ],
+   [
+    1.39,
+    0.27,
+    111,
+    0.8
+   ],
+   [
+    2.08,
+    0.05,
+    112,
+    0.8
+   ],
+   [
+    2.14,
+    0.13,
+    112,
+    0.8
+   ],
+   [
+    2.31,
+    0.04,
+    111,
+    0.8
+   ],
+   [
+    2.43,
+    0.08,
+    112,
+    0.8
+   ],
+   [
+    2.52,
+    0.06,
+    112,
+    0.8
+   ],
+   [
+    2.58,
+    0.2,
+    113,
+    0.8
+   ],
+   [
+    3.0,
+    0.05,
+    113,
+    0.8
+   ],
+   [
+    3.09,
+    0.04,
+    111,
+    0.8
+   ],
+   [
+    3.14,
+    0.11,
+    111,
+    0.8
+   ],
+   [
+    3.27,
+    0.07,
+    111,
+    0.8
+   ],
+   [
+    3.36,
+    0.05,
+    111,
+    0.8
+   ],
+   [
+    3.41,
+    0.05,
+    112,
+    0.8
+   ],
+   [
+    3.46,
+    0.11,
+    113,
+    0.8
+   ],
+   [
+    3.57,
+    0.07,
+    112,
+    0.8
+   ],
+   [
+    3.98,
+    0.11,
+    108,
+    0.8
+   ],
+   [
+    4.18,
+    0.05,
+    108,
+    0.8
+   ],
+   [
+    4.27,
+    0.07,
+    111,
+    0.8
+   ],
+   [
+    4.34,
+    0.09,
+    112,
+    0.8
+   ],
+   [
+    4.43,
+    0.04,
+    111,
+    0.8
+   ],
+   [
+    4.47,
+    0.04,
+    110,
+    0.8
+   ],
+   [
+    4.54,
+    0.04,
+    112,
+    0.8
+   ]
+  ]
+ },
+ "photo": {
+  "file": "photo.jpg",
+  "credit": "(c) mikeloomis, some rights reserved (CC BY-NC), uploaded by mikeloomis",
+  "license": "cc-by-nc",
+  "source": "https://www.inaturalist.org/photos/29764128",
+  "wikipedia": "http://en.wikipedia.org/wiki/Wire-tailed_swallow",
+  "inatTaxonId": 11896,
+  "status": null
+ },
+ "roleScores": {
+  "percussion": 0.492,
+  "bass": 0.0,
+  "melody": 0.623,
+  "texture": 0.863
+ },
+ "suggestedRole": "texture"
+}

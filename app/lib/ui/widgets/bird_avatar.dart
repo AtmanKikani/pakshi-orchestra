@@ -23,12 +23,18 @@ class BirdAvatar extends StatelessWidget {
     return Container(
       width: size,
       height: size,
-      decoration: BoxDecoration(shape: BoxShape.circle, color: Pk.avatar, border: Border.all(color: ring, width: border)),
+      decoration: BoxDecoration(
+        shape: BoxShape.circle,
+        color: Pk.avatar,
+        border: Border.all(color: ring, width: border),
+      ),
       child: ClipOval(child: img ?? _fallback()),
     );
   }
 
-  Widget _fallback() => Center(child: Icon(Icons.flutter_dash, size: size * 0.55, color: Pk.muted));
+  Widget _fallback() => Center(
+    child: Icon(Icons.flutter_dash, size: size * 0.55, color: Pk.muted),
+  );
 }
 
 class RoleChip extends StatelessWidget {
@@ -43,10 +49,16 @@ class RoleChip extends StatelessWidget {
     final chip = Container(
       padding: const EdgeInsets.symmetric(horizontal: 9, vertical: 3),
       decoration: BoxDecoration(color: color, borderRadius: BorderRadius.circular(99)),
-      child: Row(mainAxisSize: MainAxisSize.min, children: [
-        Text(label, style: const TextStyle(fontSize: 11, fontWeight: FontWeight.w600, color: Pk.bg)),
-        if (dropdown) const Icon(Icons.expand_more, size: 13, color: Pk.bg),
-      ]),
+      child: Row(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          Text(
+            label,
+            style: const TextStyle(fontSize: 11, fontWeight: FontWeight.w600, color: Pk.bg),
+          ),
+          if (dropdown) const Icon(Icons.expand_more, size: 13, color: Pk.bg),
+        ],
+      ),
     );
     return onTap == null ? chip : InkWell(onTap: onTap, borderRadius: BorderRadius.circular(99), child: chip);
   }
@@ -59,6 +71,10 @@ class PhotoCredit extends StatelessWidget {
   @override
   Widget build(BuildContext context) => s.photoCredit == null
       ? const SizedBox.shrink()
-      : Text('Photo ${s.photoCredit} · iNaturalist',
-          style: const TextStyle(fontSize: 10, color: Pk.faint), maxLines: 2, overflow: TextOverflow.ellipsis);
+      : Text(
+          'Photo ${s.photoCredit} · iNaturalist',
+          style: const TextStyle(fontSize: 10, color: Pk.faint),
+          maxLines: 2,
+          overflow: TextOverflow.ellipsis,
+        );
 }

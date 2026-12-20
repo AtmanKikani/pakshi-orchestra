@@ -10,9 +10,7 @@ import 'music/model.dart';
 /// App-wide state: the catalogue, the birds picked on a walk, favourites
 /// and the project open in Sketch or Studio.
 class AppState extends ChangeNotifier {
-  AppState(this.catalog, this.favourites)
-      : sketcher = SketchGenerator(catalog),
-        extender = RuleExtender(catalog);
+  AppState(this.catalog, this.favourites) : sketcher = SketchGenerator(catalog), extender = RuleExtender(catalog);
 
   final Catalog catalog;
   final Set<String> favourites;

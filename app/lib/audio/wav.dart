@@ -12,8 +12,7 @@ class PcmBuffer {
 /// Multi-channel files take the louder channel, matching the pack builder.
 PcmBuffer decodeWav(Uint8List bytes) {
   final b = ByteData.sublistView(bytes);
-  if (String.fromCharCodes(bytes.sublist(0, 4)) != 'RIFF' ||
-      String.fromCharCodes(bytes.sublist(8, 12)) != 'WAVE') {
+  if (String.fromCharCodes(bytes.sublist(0, 4)) != 'RIFF' || String.fromCharCodes(bytes.sublist(8, 12)) != 'WAVE') {
     throw const FormatException('Not a WAV file');
   }
   int pos = 12, fmt = 1, channels = 1, rate = 48000, bits = 16;

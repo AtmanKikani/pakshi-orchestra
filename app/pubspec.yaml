@@ -65,6 +65,52 @@ flutter:
   uses-material-design: true
   assets:
     - assets/packs/
+    - assets/packs/asikoe2/
+    - assets/packs/asikoe2/units/
+    - assets/packs/barswa/
+    - assets/packs/barswa/units/
+    - assets/packs/benwea1/
+    - assets/packs/benwea1/units/
+    - assets/packs/comduc2/
+    - assets/packs/comduc2/units/
+    - assets/packs/commyn/
+    - assets/packs/commyn/units/
+    - assets/packs/compea/
+    - assets/packs/compea/units/
+    - assets/packs/copbar1/
+    - assets/packs/copbar1/units/
+    - assets/packs/eurcoo/
+    - assets/packs/eurcoo/units/
+    - assets/packs/eurspo1/
+    - assets/packs/eurspo1/units/
+    - assets/packs/gadwal/
+    - assets/packs/gadwal/units/
+    - assets/packs/gnwtea/
+    - assets/packs/gnwtea/units/
+    - assets/packs/grecou1/
+    - assets/packs/grecou1/units/
+    - assets/packs/norpin/
+    - assets/packs/norpin/units/
+    - assets/packs/norsho/
+    - assets/packs/norsho/units/
+    - assets/packs/pursun4/
+    - assets/packs/pursun4/units/
+    - assets/packs/recpoc/
+    - assets/packs/recpoc/units/
+    - assets/packs/revbul/
+    - assets/packs/revbul/units/
+    - assets/packs/rocpig/
+    - assets/packs/rocpig/units/
+    - assets/packs/rossta2/
+    - assets/packs/rossta2/units/
+    - assets/packs/smapra1/
+    - assets/packs/smapra1/units/
+    - assets/packs/whtkin2/
+    - assets/packs/whtkin2/units/
+    - assets/packs/witswa1/
+    - assets/packs/witswa1/units/
+    - assets/packs/y00621/
+    - assets/packs/y00621/units/
 
 
   # To add assets to your application, add an assets section, like this:

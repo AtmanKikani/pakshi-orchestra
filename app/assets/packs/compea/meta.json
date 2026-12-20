@@ -1,0 +1,439 @@
+{
+ "code": "compea",
+ "common": "Indian Peafowl",
+ "scientific": "Pavo cristatus",
+ "family": "Pheasants, Grouse, and Allies",
+ "familySci": "Phasianidae",
+ "recentSightings": 1,
+ "recordings": [
+  {
+   "xc": "979542",
+   "recordist": "David Darrell-Lambert",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "call",
+   "quality": "A",
+   "place": "Jaipur, Jaipur Division, Rajasthan",
+   "country": "India",
+   "date": "2025-01-03",
+   "originalFormat": "wav",
+   "originalRate": 44100,
+   "url": "https://xeno-canto.org/979542"
+  },
+  {
+   "xc": "1015857",
+   "recordist": "David Darrell-Lambert",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "song",
+   "quality": "A",
+   "place": "Holland Park, Greater London, England",
+   "country": "United Kingdom",
+   "date": "2016-04-30",
+   "originalFormat": "wav",
+   "originalRate": 48000,
+   "url": "https://xeno-canto.org/1015857"
+  },
+  {
+   "xc": "1077506",
+   "recordist": "Christian Kerihuel",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "song",
+   "quality": "A",
+   "place": "Dholpur (near  Talram Sagar), Bharatpur Division, Rajasthan",
+   "country": "India",
+   "date": "2026-01-26",
+   "originalFormat": "wav",
+   "originalRate": 32000,
+   "url": "https://xeno-canto.org/1077506"
+  }
+ ],
+ "units": [
+  {
+   "file": "units/XC979542_00.wav",
+   "xc": "979542",
+   "snr": 32.3,
+   "durationMs": 545,
+   "attackMs": 78.3,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2990.83,
+   "rootMidi": 102.18,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.063,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC979542_01.wav",
+   "xc": "979542",
+   "snr": 27.4,
+   "durationMs": 425,
+   "attackMs": 84.3,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2402.35,
+   "rootMidi": 98.39,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.201,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC979542_02.wav",
+   "xc": "979542",
+   "snr": 22.1,
+   "durationMs": 415,
+   "attackMs": 141.1,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2561.45,
+   "rootMidi": 99.5,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.212,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC979542_03.wav",
+   "xc": "979542",
+   "snr": 20.3,
+   "durationMs": 490,
+   "attackMs": 127.9,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 318.37,
+   "rootMidi": 63.4,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.126,
+    "bass": 0.6,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC979542_04.wav",
+   "xc": "979542",
+   "snr": 18.4,
+   "durationMs": 410,
+   "attackMs": 152.5,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 1324.39,
+   "rootMidi": 88.08,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.218,
+    "bass": 0.116,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC979542_05.wav",
+   "xc": "979542",
+   "snr": 18.1,
+   "durationMs": 295,
+   "attackMs": 104.6,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2416.95,
+   "rootMidi": 98.49,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.349,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1015857_00.wav",
+   "xc": "1015857",
+   "snr": 39.2,
+   "durationMs": 1205,
+   "attackMs": 359.0,
+   "flatness": 0.424,
+   "pitched": true,
+   "rootHz": 726.0,
+   "rootMidi": 77.67,
+   "pitchSpreadCents": 930.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.483,
+    "melody": 0.0,
+    "texture": 0.654
+   }
+  },
+  {
+   "file": "units/XC1015857_01.wav",
+   "xc": "1015857",
+   "snr": 25.7,
+   "durationMs": 800,
+   "attackMs": 393.7,
+   "flatness": 0.802,
+   "pitched": false,
+   "rootHz": 2252.5,
+   "rootMidi": 97.27,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 0.881
+   }
+  },
+  {
+   "file": "units/XC1015857_02.wav",
+   "xc": "1015857",
+   "snr": 23.8,
+   "durationMs": 355,
+   "attackMs": 89.0,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2118.31,
+   "rootMidi": 96.21,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.281,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1015857_03.wav",
+   "xc": "1015857",
+   "snr": 22.1,
+   "durationMs": 780,
+   "attackMs": 205.9,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2355.13,
+   "rootMidi": 98.04,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1015857_04.wav",
+   "xc": "1015857",
+   "snr": 20.5,
+   "durationMs": 390,
+   "attackMs": 49.9,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2353.85,
+   "rootMidi": 98.03,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.328,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1015857_05.wav",
+   "xc": "1015857",
+   "snr": 19.9,
+   "durationMs": 610,
+   "attackMs": 367.4,
+   "flatness": 0.684,
+   "pitched": true,
+   "rootHz": 751.6,
+   "rootMidi": 78.27,
+   "pitchSpreadCents": 25.1,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.56,
+    "melody": 0.185,
+    "texture": 0.41
+   }
+  },
+  {
+   "file": "units/XC1077506_00.wav",
+   "xc": "1077506",
+   "snr": 51.9,
+   "durationMs": 1000,
+   "attackMs": 394.2,
+   "flatness": 0.928,
+   "pitched": false,
+   "rootHz": 1383.0,
+   "rootMidi": 88.83,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.089,
+    "melody": 0.0,
+    "texture": 0.957
+   }
+  },
+  {
+   "file": "units/XC1077506_01.wav",
+   "xc": "1077506",
+   "snr": 51.8,
+   "durationMs": 1420,
+   "attackMs": 741.0,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 1460.56,
+   "rootMidi": 89.77,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.056,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1077506_02.wav",
+   "xc": "1077506",
+   "snr": 51.8,
+   "durationMs": 1425,
+   "attackMs": 378.2,
+   "flatness": 0.789,
+   "pitched": true,
+   "rootHz": 755.95,
+   "rootMidi": 78.37,
+   "pitchSpreadCents": 538.7,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.466,
+    "melody": 0.012,
+    "texture": 0.681
+   }
+  },
+  {
+   "file": "units/XC1077506_03.wav",
+   "xc": "1077506",
+   "snr": 44.6,
+   "durationMs": 1020,
+   "attackMs": 305.4,
+   "flatness": 0.685,
+   "pitched": true,
+   "rootHz": 1477.37,
+   "rootMidi": 89.97,
+   "pitchSpreadCents": 531.7,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.05,
+    "melody": 0.034,
+    "texture": 0.615
+   }
+  },
+  {
+   "file": "units/XC1077506_04.wav",
+   "xc": "1077506",
+   "snr": 28.6,
+   "durationMs": 530,
+   "attackMs": 132.5,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 1326.42,
+   "rootMidi": 88.1,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.08,
+    "bass": 0.115,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1077506_05.wav",
+   "xc": "1077506",
+   "snr": 24.2,
+   "durationMs": 130,
+   "attackMs": 25.9,
+   "flatness": 0.698,
+   "pitched": true,
+   "rootHz": 6082.65,
+   "rootMidi": 114.47,
+   "pitchSpreadCents": 34.2,
+   "roles": {
+    "percussion": 0.834,
+    "bass": 0.0,
+    "melody": 0.175,
+    "texture": 0.419
+   }
+  }
+ ],
+ "motif": {
+  "xc": "979542",
+  "method": "basic-pitch",
+  "notes": [
+   [
+    1.022,
+    0.174,
+    74,
+    0.59
+   ],
+   [
+    2.602,
+    0.116,
+    76,
+    0.52
+   ],
+   [
+    2.904,
+    0.093,
+    59,
+    0.47
+   ],
+   [
+    3.403,
+    0.046,
+    74,
+    0.47
+   ],
+   [
+    3.449,
+    0.139,
+    74,
+    0.57
+   ],
+   [
+    5.995,
+    0.279,
+    74,
+    0.43
+   ],
+   [
+    7.516,
+    0.081,
+    58,
+    0.27
+   ]
+  ]
+ },
+ "roleScores": {
+  "percussion": 0.292,
+  "bass": 0.282,
+  "melody": 0.045,
+  "texture": 1.0
+ },
+ "suggestedRole": "texture",
+ "photo": {
+  "file": "photo.jpg",
+  "credit": "(c) NHMLA Community Science Program, some rights reserved (CC BY-NC)",
+  "license": "cc-by-nc",
+  "source": "https://www.inaturalist.org/photos/17606614",
+  "wikipedia": "http://en.wikipedia.org/wiki/Indian_peafowl",
+  "inatTaxonId": 1204,
+  "status": null
+ }
+}

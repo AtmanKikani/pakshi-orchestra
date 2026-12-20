@@ -1,0 +1,421 @@
+{
+ "code": "recpoc",
+ "common": "Red-crested Pochard",
+ "scientific": "Netta rufina",
+ "family": "Ducks, Geese, and Waterfowl",
+ "familySci": "Anatidae",
+ "recentSightings": 1,
+ "recordings": [
+  {
+   "xc": "1134262",
+   "recordist": "Philippe_Grange",
+   "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "type": "flight call",
+   "quality": "A",
+   "place": "Arrondissement de Béziers (near  Vendres), Hérault, Occitanie",
+   "country": "France",
+   "date": "2026-05-07",
+   "originalFormat": "wav",
+   "originalRate": 44100,
+   "url": "https://xeno-canto.org/1134262"
+  },
+  {
+   "xc": "404318",
+   "recordist": "Pascal Christe",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "song",
+   "quality": "A",
+   "place": "Biel/Bienne, Biel, Bern",
+   "country": "Switzerland",
+   "date": "2018-02-23",
+   "originalFormat": "MP3",
+   "originalRate": 44100,
+   "url": "https://xeno-canto.org/404318"
+  },
+  {
+   "xc": "616169",
+   "recordist": "Jerome Fischer",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "call",
+   "quality": "A",
+   "place": "Lüscherz, Erlach, Bern",
+   "country": "Switzerland",
+   "date": "2021-01-20",
+   "originalFormat": "mp3",
+   "originalRate": 32000,
+   "url": "https://xeno-canto.org/616169"
+  }
+ ],
+ "units": [
+  {
+   "file": "units/XC1134262_00.wav",
+   "xc": "1134262",
+   "snr": 22.3,
+   "durationMs": 280,
+   "attackMs": 37.2,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2385.71,
+   "rootMidi": 98.27,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.564,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1134262_01.wav",
+   "xc": "1134262",
+   "snr": 21.3,
+   "durationMs": 95,
+   "attackMs": 16.4,
+   "flatness": 0.804,
+   "pitched": false,
+   "rootHz": 2600.0,
+   "rootMidi": 99.76,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.927,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 0.882
+   }
+  },
+  {
+   "file": "units/XC1134262_02.wav",
+   "xc": "1134262",
+   "snr": 21.2,
+   "durationMs": 270,
+   "attackMs": 24.6,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2455.56,
+   "rootMidi": 98.77,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.684,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1134262_03.wav",
+   "xc": "1134262",
+   "snr": 16.0,
+   "durationMs": 105,
+   "attackMs": 15.0,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 3161.9,
+   "rootMidi": 103.14,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.939,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1134262_04.wav",
+   "xc": "1134262",
+   "snr": 15.3,
+   "durationMs": 80,
+   "attackMs": 6.9,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 3362.5,
+   "rootMidi": 104.21,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 1.0,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1134262_05.wav",
+   "xc": "1134262",
+   "snr": 14.8,
+   "durationMs": 180,
+   "attackMs": 125.6,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 394.44,
+   "rootMidi": 67.11,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.481,
+    "bass": 0.6,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC404318_00.wav",
+   "xc": "404318",
+   "snr": 27.0,
+   "durationMs": 265,
+   "attackMs": 72.1,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 1218.87,
+   "rootMidi": 86.64,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.384,
+    "bass": 0.166,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC404318_01.wav",
+   "xc": "404318",
+   "snr": 21.5,
+   "durationMs": 190,
+   "attackMs": 31.8,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 7926.32,
+   "rootMidi": 119.05,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.714,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC404318_02.wav",
+   "xc": "404318",
+   "snr": 17.3,
+   "durationMs": 190,
+   "attackMs": 35.6,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2536.84,
+   "rootMidi": 99.33,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.681,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC404318_03.wav",
+   "xc": "404318",
+   "snr": 13.5,
+   "durationMs": 125,
+   "attackMs": 47.3,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 272.0,
+   "rootMidi": 60.67,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.654,
+    "bass": 0.6,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC404318_04.wav",
+   "xc": "404318",
+   "snr": 13.4,
+   "durationMs": 185,
+   "attackMs": 120.4,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2475.68,
+   "rootMidi": 98.91,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.476,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC404318_05.wav",
+   "xc": "404318",
+   "snr": 13.1,
+   "durationMs": 180,
+   "attackMs": 124.1,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2605.56,
+   "rootMidi": 99.79,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.481,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC616169_00.wav",
+   "xc": "616169",
+   "snr": 22.4,
+   "durationMs": 130,
+   "attackMs": 28.9,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 923.08,
+   "rootMidi": 81.83,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.808,
+    "bass": 0.336,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC616169_01.wav",
+   "xc": "616169",
+   "snr": 21.7,
+   "durationMs": 720,
+   "attackMs": 104.5,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2408.33,
+   "rootMidi": 98.43,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC616169_02.wav",
+   "xc": "616169",
+   "snr": 21.5,
+   "durationMs": 475,
+   "attackMs": 191.6,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 6225.26,
+   "rootMidi": 114.87,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.143,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC616169_03.wav",
+   "xc": "616169",
+   "snr": 18.3,
+   "durationMs": 270,
+   "attackMs": 27.7,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 244.44,
+   "rootMidi": 58.82,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.658,
+    "bass": 0.6,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC616169_04.wav",
+   "xc": "616169",
+   "snr": 12.5,
+   "durationMs": 75,
+   "attackMs": 23.2,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 1826.67,
+   "rootMidi": 93.64,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.868,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC616169_05.wav",
+   "xc": "616169",
+   "snr": 12.2,
+   "durationMs": 80,
+   "attackMs": 14.0,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 887.5,
+   "rootMidi": 81.15,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.948,
+    "bass": 0.361,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  }
+ ],
+ "motif": {
+  "xc": "1134262",
+  "method": "pyin",
+  "notes": [
+   [
+    0.2,
+    0.06,
+    108,
+    0.8
+   ],
+   [
+    0.54,
+    0.07,
+    110,
+    0.8
+   ],
+   [
+    0.9,
+    0.06,
+    109,
+    0.8
+   ],
+   [
+    1.22,
+    0.09,
+    109,
+    0.8
+   ]
+  ]
+ },
+ "photo": {
+  "file": "photo.jpg",
+  "credit": "(c) Diego González Dopico, some rights reserved (CC BY), uploaded by Diego González Dopico",
+  "license": "cc-by",
+  "source": "https://www.inaturalist.org/photos/458515851",
+  "wikipedia": "http://en.wikipedia.org/wiki/Red-crested_pochard",
+  "inatTaxonId": 7122,
+  "status": null
+ },
+ "roleScores": {
+  "percussion": 0.841,
+  "bass": 0.296,
+  "melody": 0.0,
+  "texture": 1.0
+ },
+ "suggestedRole": "percussion"
+}

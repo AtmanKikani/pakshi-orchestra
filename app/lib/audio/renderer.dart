@@ -28,6 +28,7 @@ Float32List renderProject(RenderJob job) {
   final l = Float32List(total + tail);
   final r = Float32List(total + tail);
 
+  final cache = <String, Float32List>{};
   for (var li = 0; li < p.lanes.length; li++) {
     final lane = p.lanes[li];
     final src = job.samples['$li'];
@@ -59,7 +60,8 @@ Float32List renderProject(RenderJob job) {
       }
       final gate = lane.part.oneShot ? natural : n.len * stepLen;
       final gain = pow(n.vel, 1.5) * lane.volume * partGain;
-      _addVoice(src, rate, start.round(), len.round(), gate.round(), gain.toDouble(), panL, panR, l, r);
+      final voice = cache.putIfAbsent('$li:$rate', () => _pitched(src, rate));
+      _addVoice(voice, start.round(), len.round(), gate.round(), gain.toDouble(), panL, panR, l, r);
     }
   }
 
@@ -82,8 +84,12 @@ Float32List renderProject(RenderJob job) {
   if (job.effects && g.reverb > 0) {
     if (job.loop) {
       // Run the reverb over two passes and keep the second, so its tail wraps.
-      final l2 = Float32List(n * 2)..setAll(0, ll)..setAll(n, ll);
-      final r2 = Float32List(n * 2)..setAll(0, rr)..setAll(n, rr);
+      final l2 = Float32List(n * 2)
+        ..setAll(0, ll)
+        ..setAll(n, ll);
+      final r2 = Float32List(n * 2)
+        ..setAll(0, rr)
+        ..setAll(n, rr);
       Freeverb(g.room, g.reverb).process(l2, r2);
       ll = Float32List.sublistView(l2, n);
       rr = Float32List.sublistView(r2, n);
@@ -141,31 +147,44 @@ double _k(double x) {
   return _kernel[i] + (_kernel[i + 1] - _kernel[i]) * fr;
 }
 
-void _addVoice(Float32List src, double rate, int start, int len, int gate, double gain, double panL, double panR,
-    Float32List l, Float32List r) {
-  final fadeIn = (0.002 * engineRate).round();
-  final release = (0.04 * engineRate).round();
+/// The call resampled to [rate], whole. Cached per lane and pitch: a piece
+/// repeats the same few notes many times, so each is resampled only once.
+Float32List _pitched(Float32List src, double rate) {
+  if (rate == 1.0) return src;
   final cutoff = rate > 1 ? 1 / rate : 1.0; // lower the cutoff when shifting up, to stop aliasing
   final reach = (_zeros / cutoff).ceil();
-  final exact = rate == 1.0;
+  final n = (src.length / rate).floor();
+  final out = Float32List(n);
+  for (var j = 0; j < n; j++) {
+    final pos = j * rate;
+    final c = pos.floor();
+    var acc = 0.0;
+    final lo = max(0, c - reach + 1), hi = min(src.length - 1, c + reach);
+    for (var t = lo; t <= hi; t++) {
+      acc += src[t] * _k((pos - t) * cutoff);
+    }
+    out[j] = acc * cutoff;
+  }
+  return out;
+}
+
+void _addVoice(
+  Float32List v,
+  int start,
+  int len,
+  int gate,
+  double gain,
+  double panL,
+  double panR,
+  Float32List l,
+  Float32List r,
+) {
+  final fadeIn = (0.002 * engineRate).round();
+  final release = (0.04 * engineRate).round();
+  len = min(len, v.length);
   for (var j = 0; j < len; j++) {
     final o = start + j;
     if (o >= l.length) break;
-    double v;
-    if (exact) {
-      if (j >= src.length) break;
-      v = src[j];
-    } else {
-      final pos = j * rate;
-      final c = pos.floor();
-      if (c - reach >= src.length) break;
-      var acc = 0.0;
-      for (var t = c - reach + 1; t <= c + reach; t++) {
-        if (t < 0 || t >= src.length) continue;
-        acc += src[t] * _k((pos - t) * cutoff);
-      }
-      v = acc * cutoff;
-    }
     var env = 1.0;
     if (j < fadeIn) env = j / fadeIn;
     final left = len - j; // never let a voice stop dead, even if the call is cut short
@@ -175,7 +194,7 @@ void _addVoice(Float32List src, double rate, int start, int len, int gate, doubl
       if (k >= 1) break;
       env *= 0.5 * (1 + cos(pi * k));
     }
-    final s = v * env * gain;
+    final s = v[j] * env * gain;
     l[o] += s * panL;
     r[o] += s * panR;
   }

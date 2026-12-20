@@ -45,7 +45,10 @@ class Pk {
         shape: RoundedRectangleBorder(borderRadius: BorderRadius.vertical(top: Radius.circular(24))),
       ),
       sliderTheme: const SliderThemeData(activeTrackColor: accent, thumbColor: accent, inactiveTrackColor: avatar),
-      snackBarTheme: const SnackBarThemeData(backgroundColor: surfaceHi, contentTextStyle: TextStyle(color: text)),
+      snackBarTheme: const SnackBarThemeData(
+        backgroundColor: surfaceHi,
+        contentTextStyle: TextStyle(color: text),
+      ),
     );
   }
 }

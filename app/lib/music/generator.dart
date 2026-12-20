@@ -87,7 +87,7 @@ Map<String, String> balanceRoles(List<Species> birds) {
   }
   final pairs = [
     for (final b in birds)
-      for (final f in roleFamilies) (b, f, score(b, f))
+      for (final f in roleFamilies) (b, f, score(b, f)),
   ]..sort((x, y) => y.$3.compareTo(x.$3));
   for (final (b, f, sc) in pairs) {
     if (out.containsKey(b.code) || cap[f]! <= 0 || sc < 0.12) continue;
@@ -104,7 +104,9 @@ List<Lane> assignParts(List<Species> birds) {
   final lanes = <Lane>[];
   final roles = balanceRoles(birds);
   final perc = birds.where((b) => roles[b.code] == 'percussion').toList()
-    ..sort((a, b) => a.units[a.bestUnitFor('percussion')].rootHz.compareTo(b.units[b.bestUnitFor('percussion')].rootHz));
+    ..sort(
+      (a, b) => a.units[a.bestUnitFor('percussion')].rootHz.compareTo(b.units[b.bestUnitFor('percussion')].rootHz),
+    );
   final drumParts = switch (perc.length) {
     0 => <Part>[],
     1 => [Part.kick],
@@ -249,7 +251,7 @@ class SketchGenerator {
   List<Note> _leadFromMotif(Species sp, Theory th, int center, int bars, Random rng) {
     final g = th.g;
     var phrase = <Note>[];
-    final m = sp.motif.where((n) => n.length >= 3).toList();
+    final m = sp.motif.where((n) => n.length >= 3).toList()..sort((a, b) => a[0].compareTo(b[0]));
     if (m.length >= 3) {
       final t0 = m.first[0];
       final pitches = m.map((n) => n[2]).toList()..sort();
@@ -258,10 +260,11 @@ class SketchGenerator {
       final stepSec = 60 / g.bpm / 4;
       for (final n in m) {
         final s = ((n[0] - t0) / stepSec).round();
+        if (s < 0) continue;
         if (s >= 16) break;
         final len = max(1, min(4, (n[1] / stepSec).round()));
         final midi = th.snap((n[2] + shift).round());
-        if (phrase.isNotEmpty && phrase.last.step == s) continue;
+        if (phrase.isNotEmpty && s - phrase.last.step < 2) continue; // keep the phrase singable, not a trill
         phrase.add(Note(s, len, midi, (0.6 + 0.4 * (n.length > 3 ? n[3] : 0.8)).clamp(0.3, 1.0)));
       }
     }
@@ -363,8 +366,17 @@ class RuleExtender implements NoteExtender {
     return p;
   }
 
-  void _copyBar(Lane src, Project sketch, int bar, List<Note> out, Random rng, double wild, Theory th,
-      {double gain = 1, int transpose = 0}) {
+  void _copyBar(
+    Lane src,
+    Project sketch,
+    int bar,
+    List<Note> out,
+    Random rng,
+    double wild,
+    Theory th, {
+    double gain = 1,
+    int transpose = 0,
+  }) {
     final srcBar = bar % sketch.bars;
     final tonal = !src.part.raw && src.part.family != 'percussion';
     for (final n in src.notes) {

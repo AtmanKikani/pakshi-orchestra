@@ -1,0 +1,239 @@
+{
+ "region": "Vadodara",
+ "regionCode": "IN-GJ-VD",
+ "builtAt": "2026-12-20",
+ "sampleRate": 48000,
+ "format": "WAV 24-bit mono",
+ "species": [
+  {
+   "code": "copbar1",
+   "common": "Coppersmith Barbet",
+   "scientific": "Psilopogon haemacephalus",
+   "family": "Asian Barbets",
+   "suggestedRole": "percussion",
+   "units": 18,
+   "photo": true,
+   "recentSightings": 1
+  },
+  {
+   "code": "grecou1",
+   "common": "Greater Coucal",
+   "scientific": "Centropus sinensis",
+   "family": "Cuckoos",
+   "suggestedRole": "bass",
+   "units": 12,
+   "photo": true,
+   "recentSightings": 1
+  },
+  {
+   "code": "asikoe2",
+   "common": "Asian Koel",
+   "scientific": "Eudynamys scolopaceus",
+   "family": "Cuckoos",
+   "suggestedRole": "melody",
+   "units": 18,
+   "photo": true,
+   "recentSightings": 1
+  },
+  {
+   "code": "revbul",
+   "common": "Red-vented Bulbul",
+   "scientific": "Pycnonotus cafer",
+   "family": "Bulbuls",
+   "suggestedRole": "percussion",
+   "units": 18,
+   "photo": true,
+   "recentSightings": 1
+  },
+  {
+   "code": "commyn",
+   "common": "Common Myna",
+   "scientific": "Acridotheres tristis",
+   "family": "Starlings",
+   "suggestedRole": "texture",
+   "units": 18,
+   "photo": true,
+   "recentSightings": 1
+  },
+  {
+   "code": "pursun4",
+   "common": "Purple Sunbird",
+   "scientific": "Cinnyris asiaticus",
+   "family": "Sunbirds and Spiderhunters",
+   "suggestedRole": "texture",
+   "units": 18,
+   "photo": true,
+   "recentSightings": 1
+  },
+  {
+   "code": "whtkin2",
+   "common": "White-throated Kingfisher",
+   "scientific": "Halcyon smyrnensis",
+   "family": "Kingfishers",
+   "suggestedRole": "texture",
+   "units": 17,
+   "photo": true,
+   "recentSightings": 1
+  },
+  {
+   "code": "compea",
+   "common": "Indian Peafowl",
+   "scientific": "Pavo cristatus",
+   "family": "Pheasants, Grouse, and Allies",
+   "suggestedRole": "texture",
+   "units": 18,
+   "photo": true,
+   "recentSightings": 1
+  },
+  {
+   "code": "barswa",
+   "common": "Barn Swallow",
+   "scientific": "Hirundo rustica",
+   "family": "Swallows",
+   "suggestedRole": "texture",
+   "units": 18,
+   "photo": true,
+   "recentSightings": 1
+  },
+  {
+   "code": "benwea1",
+   "common": "Black-breasted Weaver",
+   "scientific": "Ploceus benghalensis",
+   "family": "Weavers and Allies",
+   "suggestedRole": "texture",
+   "units": 6,
+   "photo": true,
+   "recentSightings": 1
+  },
+  {
+   "code": "y00621",
+   "common": "Eastern Red-rumped Swallow",
+   "scientific": "Cecropis daurica",
+   "family": "Swallows",
+   "suggestedRole": "texture",
+   "units": 16,
+   "photo": true,
+   "recentSightings": 1
+  },
+  {
+   "code": "eurcoo",
+   "common": "Eurasian Coot",
+   "scientific": "Fulica atra",
+   "family": "Rails, Gallinules, and Coots",
+   "suggestedRole": "percussion",
+   "units": 18,
+   "photo": true,
+   "recentSightings": 1
+  },
+  {
+   "code": "eurspo1",
+   "common": "Eurasian Spoonbill",
+   "scientific": "Platalea leucorodia",
+   "family": "Ibises and Spoonbills",
+   "suggestedRole": "texture",
+   "units": 18,
+   "photo": true,
+   "recentSightings": 1
+  },
+  {
+   "code": "gadwal",
+   "common": "Gadwall",
+   "scientific": "Mareca strepera",
+   "family": "Ducks, Geese, and Waterfowl",
+   "suggestedRole": "texture",
+   "units": 18,
+   "photo": true,
+   "recentSightings": 1
+  },
+  {
+   "code": "gnwtea",
+   "common": "Green-winged Teal",
+   "scientific": "Anas crecca",
+   "family": "Ducks, Geese, and Waterfowl",
+   "suggestedRole": "melody",
+   "units": 17,
+   "photo": true,
+   "recentSightings": 1
+  },
+  {
+   "code": "comduc2",
+   "common": "Knob-billed Duck",
+   "scientific": "Sarkidiornis melanotos",
+   "family": "Ducks, Geese, and Waterfowl",
+   "suggestedRole": "texture",
+   "units": 6,
+   "photo": true,
+   "recentSightings": 1
+  },
+  {
+   "code": "norpin",
+   "common": "Northern Pintail",
+   "scientific": "Anas acuta",
+   "family": "Ducks, Geese, and Waterfowl",
+   "suggestedRole": "texture",
+   "units": 6,
+   "photo": true,
+   "recentSightings": 1
+  },
+  {
+   "code": "norsho",
+   "common": "Northern Shoveler",
+   "scientific": "Spatula clypeata",
+   "family": "Ducks, Geese, and Waterfowl",
+   "suggestedRole": "texture",
+   "units": 6,
+   "photo": true,
+   "recentSightings": 1
+  },
+  {
+   "code": "recpoc",
+   "common": "Red-crested Pochard",
+   "scientific": "Netta rufina",
+   "family": "Ducks, Geese, and Waterfowl",
+   "suggestedRole": "percussion",
+   "units": 18,
+   "photo": true,
+   "recentSightings": 1
+  },
+  {
+   "code": "rocpig",
+   "common": "Rock Pigeon",
+   "scientific": "Columba livia",
+   "family": "Pigeons and Doves",
+   "suggestedRole": "texture",
+   "units": 18,
+   "photo": true,
+   "recentSightings": 1
+  },
+  {
+   "code": "rossta2",
+   "common": "Rosy Starling",
+   "scientific": "Pastor roseus",
+   "family": "Starlings",
+   "suggestedRole": "percussion",
+   "units": 12,
+   "photo": true,
+   "recentSightings": 1
+  },
+  {
+   "code": "smapra1",
+   "common": "Small Pratincole",
+   "scientific": "Glareola lactea",
+   "family": "Pratincoles and Coursers",
+   "suggestedRole": "percussion",
+   "units": 6,
+   "photo": true,
+   "recentSightings": 1
+  },
+  {
+   "code": "witswa1",
+   "common": "Wire-tailed Swallow",
+   "scientific": "Hirundo smithii",
+   "family": "Swallows",
+   "suggestedRole": "texture",
+   "units": 12,
+   "photo": true,
+   "recentSightings": 1
+  }
+ ]
+}

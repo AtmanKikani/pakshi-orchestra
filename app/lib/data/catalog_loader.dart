@@ -16,7 +16,6 @@ Future<Catalog> loadCatalog() async {
       final meta = jsonDecode(await rootBundle.loadString('$root/$code/meta.json')) as Map<String, dynamic>;
       list.add(Species.fromJson('$root/$code', meta));
     }
-    list.sort((a, b) => b.recentSightings.compareTo(a.recentSightings));
     return Catalog(index['region'] as String? ?? '', list);
   } on FlutterError {
     return Catalog('', []);

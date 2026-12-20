@@ -1,0 +1,415 @@
+{
+ "code": "eurcoo",
+ "common": "Eurasian Coot",
+ "scientific": "Fulica atra",
+ "family": "Rails, Gallinules, and Coots",
+ "familySci": "Rallidae",
+ "recentSightings": 1,
+ "recordings": [
+  {
+   "xc": "1202349",
+   "recordist": "Morgan Pickering",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "",
+   "quality": "A",
+   "place": "Lake Goollelal, City of Joondalup, Western Australia",
+   "country": "Australia",
+   "date": "2026-12-19",
+   "originalFormat": "wav",
+   "originalRate": 48000,
+   "url": "https://xeno-canto.org/1202349"
+  },
+  {
+   "xc": "1188001",
+   "recordist": "David Darrell-Lambert",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "call",
+   "quality": "A",
+   "place": "Buckingham Palace, Greater London, England",
+   "country": "United Kingdom",
+   "date": "2026-07-29",
+   "originalFormat": "wav",
+   "originalRate": 48000,
+   "url": "https://xeno-canto.org/1188001"
+  },
+  {
+   "xc": "1180502",
+   "recordist": "Morgan Pickering",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "",
+   "quality": "A",
+   "place": "Bibra Lake Reserve (near  Bibra Lake), City of Cockburn, Western Australia",
+   "country": "Australia",
+   "date": "2026-03-14",
+   "originalFormat": "wav",
+   "originalRate": 48000,
+   "url": "https://xeno-canto.org/1180502"
+  }
+ ],
+ "units": [
+  {
+   "file": "units/XC1202349_00.wav",
+   "xc": "1202349",
+   "snr": 36.9,
+   "durationMs": 65,
+   "attackMs": 6.9,
+   "flatness": 0.0,
+   "pitched": true,
+   "rootHz": 1677.56,
+   "rootMidi": 92.17,
+   "pitchSpreadCents": 0.0,
+   "roles": {
+    "percussion": 1.0,
+    "bass": 0.0,
+    "melody": 0.5,
+    "texture": 0.0
+   }
+  },
+  {
+   "file": "units/XC1202349_01.wav",
+   "xc": "1202349",
+   "snr": 36.5,
+   "durationMs": 70,
+   "attackMs": 9.7,
+   "flatness": 0.0,
+   "pitched": true,
+   "rootHz": 1639.25,
+   "rootMidi": 91.77,
+   "pitchSpreadCents": 4.0,
+   "roles": {
+    "percussion": 0.985,
+    "bass": 0.0,
+    "melody": 0.5,
+    "texture": 0.0
+   }
+  },
+  {
+   "file": "units/XC1202349_02.wav",
+   "xc": "1202349",
+   "snr": 35.3,
+   "durationMs": 65,
+   "attackMs": 11.2,
+   "flatness": 0.0,
+   "pitched": true,
+   "rootHz": 1601.81,
+   "rootMidi": 91.37,
+   "pitchSpreadCents": 4.6,
+   "roles": {
+    "percussion": 0.972,
+    "bass": 0.0,
+    "melody": 0.5,
+    "texture": 0.0
+   }
+  },
+  {
+   "file": "units/XC1202349_03.wav",
+   "xc": "1202349",
+   "snr": 35.2,
+   "durationMs": 60,
+   "attackMs": 5.2,
+   "flatness": 0.0,
+   "pitched": true,
+   "rootHz": 1583.41,
+   "rootMidi": 91.17,
+   "pitchSpreadCents": 8.3,
+   "roles": {
+    "percussion": 1.0,
+    "bass": 0.011,
+    "melody": 0.497,
+    "texture": 0.0
+   }
+  },
+  {
+   "file": "units/XC1202349_04.wav",
+   "xc": "1202349",
+   "snr": 33.5,
+   "durationMs": 50,
+   "attackMs": 3.9,
+   "flatness": 0.0,
+   "pitched": true,
+   "rootHz": 1611.09,
+   "rootMidi": 91.47,
+   "pitchSpreadCents": 9.4,
+   "roles": {
+    "percussion": 1.0,
+    "bass": 0.0,
+    "melody": 0.5,
+    "texture": 0.0
+   }
+  },
+  {
+   "file": "units/XC1202349_05.wav",
+   "xc": "1202349",
+   "snr": 28.1,
+   "durationMs": 60,
+   "attackMs": 11.7,
+   "flatness": 0.148,
+   "pitched": true,
+   "rootHz": 1611.09,
+   "rootMidi": 91.47,
+   "pitchSpreadCents": 26.3,
+   "roles": {
+    "percussion": 0.968,
+    "bass": 0.0,
+    "melody": 0.426,
+    "texture": 0.089
+   }
+  },
+  {
+   "file": "units/XC1188001_00.wav",
+   "xc": "1188001",
+   "snr": 42.0,
+   "durationMs": 325,
+   "attackMs": 5.9,
+   "flatness": 0.0,
+   "pitched": true,
+   "rootHz": 5513.75,
+   "rootMidi": 112.77,
+   "pitchSpreadCents": 55.0,
+   "roles": {
+    "percussion": 0.765,
+    "bass": 0.0,
+    "melody": 0.883,
+    "texture": 0.0
+   }
+  },
+  {
+   "file": "units/XC1188001_01.wav",
+   "xc": "1188001",
+   "snr": 39.3,
+   "durationMs": 85,
+   "attackMs": 9.7,
+   "flatness": 0.0,
+   "pitched": true,
+   "rootHz": 5593.97,
+   "rootMidi": 113.02,
+   "pitchSpreadCents": 58.0,
+   "roles": {
+    "percussion": 0.985,
+    "bass": 0.0,
+    "melody": 0.508,
+    "texture": 0.0
+   }
+  },
+  {
+   "file": "units/XC1188001_02.wav",
+   "xc": "1188001",
+   "snr": 36.2,
+   "durationMs": 80,
+   "attackMs": 5.9,
+   "flatness": 0.0,
+   "pitched": true,
+   "rootHz": 5561.76,
+   "rootMidi": 112.92,
+   "pitchSpreadCents": 66.1,
+   "roles": {
+    "percussion": 1.0,
+    "bass": 0.0,
+    "melody": 0.5,
+    "texture": 0.0
+   }
+  },
+  {
+   "file": "units/XC1188001_03.wav",
+   "xc": "1188001",
+   "snr": 34.8,
+   "durationMs": 485,
+   "attackMs": 264.9,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 577.32,
+   "rootMidi": 73.7,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.132,
+    "bass": 0.6,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1188001_04.wav",
+   "xc": "1188001",
+   "snr": 33.1,
+   "durationMs": 280,
+   "attackMs": 238.9,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 239.29,
+   "rootMidi": 58.45,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.367,
+    "bass": 0.6,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1188001_05.wav",
+   "xc": "1188001",
+   "snr": 31.2,
+   "durationMs": 305,
+   "attackMs": 83.2,
+   "flatness": 0.405,
+   "pitched": true,
+   "rootHz": 5529.72,
+   "rootMidi": 112.82,
+   "pitchSpreadCents": 58.6,
+   "roles": {
+    "percussion": 0.338,
+    "bass": 0.0,
+    "melody": 0.507,
+    "texture": 0.243
+   }
+  },
+  {
+   "file": "units/XC1180502_00.wav",
+   "xc": "1180502",
+   "snr": 36.8,
+   "durationMs": 115,
+   "attackMs": 10.7,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 3052.17,
+   "rootMidi": 102.53,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.977,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1180502_01.wav",
+   "xc": "1180502",
+   "snr": 33.6,
+   "durationMs": 165,
+   "attackMs": 63.8,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 3072.73,
+   "rootMidi": 102.65,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.498,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1180502_02.wav",
+   "xc": "1180502",
+   "snr": 33.0,
+   "durationMs": 105,
+   "attackMs": 1.9,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 3161.9,
+   "rootMidi": 103.14,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 1.0,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1180502_03.wav",
+   "xc": "1180502",
+   "snr": 32.8,
+   "durationMs": 150,
+   "attackMs": 58.5,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 1686.67,
+   "rootMidi": 92.26,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.529,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1180502_04.wav",
+   "xc": "1180502",
+   "snr": 32.3,
+   "durationMs": 125,
+   "attackMs": 10.1,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 3024.0,
+   "rootMidi": 102.37,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.976,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1180502_05.wav",
+   "xc": "1180502",
+   "snr": 32.2,
+   "durationMs": 90,
+   "attackMs": 3.0,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 3188.89,
+   "rootMidi": 103.29,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 1.0,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  }
+ ],
+ "motif": {
+  "xc": "1202349",
+  "method": "basic-pitch",
+  "notes": [
+   [
+    1.01,
+    0.046,
+    92,
+    0.36
+   ],
+   [
+    2.149,
+    0.046,
+    92,
+    0.27
+   ],
+   [
+    2.521,
+    0.046,
+    91,
+    0.33
+   ]
+  ]
+ },
+ "photo": {
+  "file": "photo.jpg",
+  "credit": "(c) Caiden, some rights reserved (CC BY-NC), uploaded by Caiden",
+  "license": "cc-by-nc",
+  "source": "https://www.inaturalist.org/photos/441173091",
+  "wikipedia": "http://en.wikipedia.org/wiki/Eurasian_coot",
+  "inatTaxonId": 482,
+  "status": null
+ },
+ "roleScores": {
+  "percussion": 0.994,
+  "bass": 0.135,
+  "melody": 0.544,
+  "texture": 0.916
+ },
+ "suggestedRole": "percussion"
+}

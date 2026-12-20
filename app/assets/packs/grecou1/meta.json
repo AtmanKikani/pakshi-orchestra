@@ -1,0 +1,295 @@
+{
+ "code": "grecou1",
+ "common": "Greater Coucal",
+ "scientific": "Centropus sinensis",
+ "family": "Cuckoos",
+ "familySci": "Cuculidae",
+ "recentSightings": 1,
+ "recordings": [
+  {
+   "xc": "1077516",
+   "recordist": "Christian Kerihuel",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "song",
+   "quality": "A",
+   "place": "Dholpur (near  Talram Sagar), Bharatpur Division, Rajasthan",
+   "country": "India",
+   "date": "2026-01-27",
+   "originalFormat": "wav",
+   "originalRate": 44100,
+   "url": "https://xeno-canto.org/1077516"
+  },
+  {
+   "xc": "1011992",
+   "recordist": "Swami Bogim",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "",
+   "quality": "A",
+   "place": "Krishna (near  Ambapuram), Andhra Pradesh",
+   "country": "India",
+   "date": "2025-07-03",
+   "originalFormat": "wav",
+   "originalRate": 48000,
+   "url": "https://xeno-canto.org/1011992"
+  },
+  {
+   "xc": "1193425",
+   "recordist": "yasinchumaedi",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "song",
+   "quality": "A",
+   "place": "Hutan, Pesawaran Regency, Lampung",
+   "country": "Indonesia",
+   "date": "2026-10-07",
+   "originalFormat": "wav",
+   "originalRate": 48000,
+   "url": "https://xeno-canto.org/1193425"
+  }
+ ],
+ "units": [
+  {
+   "file": "units/XC1077516_00.wav",
+   "xc": "1077516",
+   "snr": 29.8,
+   "durationMs": 375,
+   "attackMs": 208.7,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 469.33,
+   "rootMidi": 70.12,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.258,
+    "bass": 0.6,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1077516_01.wav",
+   "xc": "1077516",
+   "snr": 28.0,
+   "durationMs": 295,
+   "attackMs": 162.7,
+   "flatness": 0.128,
+   "pitched": true,
+   "rootHz": 312.38,
+   "rootMidi": 63.07,
+   "pitchSpreadCents": 34.1,
+   "roles": {
+    "percussion": 0.349,
+    "bass": 0.949,
+    "melody": 0.364,
+    "texture": 0.077
+   }
+  },
+  {
+   "file": "units/XC1077516_02.wav",
+   "xc": "1077516",
+   "snr": 27.9,
+   "durationMs": 430,
+   "attackMs": 84.4,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 379.07,
+   "rootMidi": 66.42,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.195,
+    "bass": 0.6,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1077516_03.wav",
+   "xc": "1077516",
+   "snr": 27.6,
+   "durationMs": 350,
+   "attackMs": 41.0,
+   "flatness": 0.901,
+   "pitched": false,
+   "rootHz": 302.86,
+   "rootMidi": 62.53,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.451,
+    "bass": 0.6,
+    "melody": 0.0,
+    "texture": 0.941
+   }
+  },
+  {
+   "file": "units/XC1077516_04.wav",
+   "xc": "1077516",
+   "snr": 26.9,
+   "durationMs": 910,
+   "attackMs": 77.3,
+   "flatness": 0.486,
+   "pitched": true,
+   "rootHz": 314.19,
+   "rootMidi": 63.17,
+   "pitchSpreadCents": 53.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.806,
+    "melody": 0.226,
+    "texture": 0.292
+   }
+  },
+  {
+   "file": "units/XC1077516_05.wav",
+   "xc": "1077516",
+   "snr": 25.7,
+   "durationMs": 285,
+   "attackMs": 134.9,
+   "flatness": 0.3,
+   "pitched": true,
+   "rootHz": 316.01,
+   "rootMidi": 63.27,
+   "pitchSpreadCents": 34.5,
+   "roles": {
+    "percussion": 0.361,
+    "bass": 0.88,
+    "melody": 0.287,
+    "texture": 0.18
+   }
+  },
+  {
+   "file": "units/XC1011992_00.wav",
+   "xc": "1011992",
+   "snr": 20.4,
+   "durationMs": 195,
+   "attackMs": 27.8,
+   "flatness": 0.65,
+   "pitched": true,
+   "rootHz": 465.34,
+   "rootMidi": 69.97,
+   "pitchSpreadCents": 76.0,
+   "roles": {
+    "percussion": 0.743,
+    "bass": 0.74,
+    "melody": 0.119,
+    "texture": 0.39
+   }
+  },
+  {
+   "file": "units/XC1011992_01.wav",
+   "xc": "1011992",
+   "snr": 19.6,
+   "durationMs": 205,
+   "attackMs": 26.7,
+   "flatness": 0.614,
+   "pitched": true,
+   "rootHz": 462.66,
+   "rootMidi": 69.87,
+   "pitchSpreadCents": 68.2,
+   "roles": {
+    "percussion": 0.741,
+    "bass": 0.754,
+    "melody": 0.134,
+    "texture": 0.368
+   }
+  },
+  {
+   "file": "units/XC1011992_02.wav",
+   "xc": "1011992",
+   "snr": 19.5,
+   "durationMs": 200,
+   "attackMs": 18.4,
+   "flatness": 0.722,
+   "pitched": true,
+   "rootHz": 462.66,
+   "rootMidi": 69.87,
+   "pitchSpreadCents": 54.9,
+   "roles": {
+    "percussion": 0.818,
+    "bass": 0.711,
+    "melody": 0.096,
+    "texture": 0.433
+   }
+  },
+  {
+   "file": "units/XC1011992_03.wav",
+   "xc": "1011992",
+   "snr": 19.1,
+   "durationMs": 185,
+   "attackMs": 19.2,
+   "flatness": 0.841,
+   "pitched": false,
+   "rootHz": 437.84,
+   "rootMidi": 68.91,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.829,
+    "bass": 0.6,
+    "melody": 0.0,
+    "texture": 0.905
+   }
+  },
+  {
+   "file": "units/XC1011992_04.wav",
+   "xc": "1011992",
+   "snr": 15.4,
+   "durationMs": 120,
+   "attackMs": 71.9,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 3108.33,
+   "rootMidi": 102.85,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.55,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1011992_05.wav",
+   "xc": "1011992",
+   "snr": 15.1,
+   "durationMs": 75,
+   "attackMs": 18.5,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2920.0,
+   "rootMidi": 101.76,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.909,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  }
+ ],
+ "motif": {
+  "xc": "1077516",
+  "method": "pyin",
+  "notes": [
+   [
+    1.231,
+    0.081,
+    70,
+    0.3
+   ]
+  ]
+ },
+ "photo": {
+  "file": "photo.jpg",
+  "credit": "(c) Uday Agashe, some rights reserved (CC BY-NC), uploaded by Uday Agashe",
+  "license": "cc-by-nc",
+  "source": "https://www.inaturalist.org/photos/50398236",
+  "wikipedia": "http://en.wikipedia.org/wiki/Greater_coucal",
+  "inatTaxonId": 1677,
+  "status": null
+ },
+ "roleScores": {
+  "percussion": 0.765,
+  "bass": 0.807,
+  "melody": 0.204,
+  "texture": 0.974
+ },
+ "suggestedRole": "bass"
+}

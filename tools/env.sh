@@ -8,3 +8,4 @@ export GRADLE_USER_HOME="$_PK_ROOT/toolchain/gradle-home"
 export ANDROID_USER_HOME="$_PK_ROOT/toolchain/android-user"
 export FLUTTER_SUPPRESS_ANALYTICS=true
 export PATH="$_PK_ROOT/toolchain/flutter/bin:$JAVA_HOME/bin:$ANDROID_HOME/cmdline-tools/latest/bin:$ANDROID_HOME/platform-tools:$PATH"
+export ANDROID_AVD_HOME="$ANDROID_USER_HOME/avd"

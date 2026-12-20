@@ -23,16 +23,21 @@ class Store {
 
   static Future<Store> open() async {
     final path = p.join(await getDatabasesPath(), 'pakshi.db');
-    final db = await openDatabase(path, version: 1, onCreate: (db, _) async {
-      await db.execute('CREATE TABLE favourites(code TEXT PRIMARY KEY)');
-      await db.execute('CREATE TABLE tracks(id INTEGER PRIMARY KEY AUTOINCREMENT, title TEXT, status TEXT, '
-          'birds INTEGER, seconds REAL, updated INTEGER, json TEXT)');
-    });
+    final db = await openDatabase(
+      path,
+      version: 1,
+      onCreate: (db, _) async {
+        await db.execute('CREATE TABLE favourites(code TEXT PRIMARY KEY)');
+        await db.execute(
+          'CREATE TABLE tracks(id INTEGER PRIMARY KEY AUTOINCREMENT, title TEXT, status TEXT, '
+          'birds INTEGER, seconds REAL, updated INTEGER, json TEXT)',
+        );
+      },
+    );
     return _i = Store._(db);
   }
 
-  Future<Set<String>> favourites() async =>
-      (await db.query('favourites')).map((r) => r['code'] as String).toSet();
+  Future<Set<String>> favourites() async => (await db.query('favourites')).map((r) => r['code'] as String).toSet();
 
   Future<void> setFavourite(String code, bool on) async {
     if (on) {
@@ -60,8 +65,16 @@ class Store {
   }
 
   Future<List<TrackRow>> tracks() async => (await db.query('tracks', orderBy: 'updated DESC'))
-      .map((r) => TrackRow(r['id'] as int, r['title'] as String, r['status'] as String, r['birds'] as int,
-          (r['seconds'] as num).toDouble(), DateTime.fromMillisecondsSinceEpoch(r['updated'] as int)))
+      .map(
+        (r) => TrackRow(
+          r['id'] as int,
+          r['title'] as String,
+          r['status'] as String,
+          r['birds'] as int,
+          (r['seconds'] as num).toDouble(),
+          DateTime.fromMillisecondsSinceEpoch(r['updated'] as int),
+        ),
+      )
       .toList();
 
   Future<Project?> loadTrack(int id) async {

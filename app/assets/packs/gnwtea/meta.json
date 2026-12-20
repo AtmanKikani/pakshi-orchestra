@@ -1,0 +1,559 @@
+{
+ "code": "gnwtea",
+ "common": "Green-winged Teal",
+ "scientific": "Anas crecca",
+ "family": "Ducks, Geese, and Waterfowl",
+ "familySci": "Anatidae",
+ "recentSightings": 1,
+ "recordings": [
+  {
+   "xc": "1168468",
+   "recordist": "Stanislas Wroza",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "call, song",
+   "quality": "A",
+   "place": "Kaamanen",
+   "country": "Finland",
+   "date": "2026-05-29",
+   "originalFormat": "wav",
+   "originalRate": 44100,
+   "url": "https://xeno-canto.org/1168468"
+  },
+  {
+   "xc": "1167197",
+   "recordist": "Stanislas Wroza",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "flight call",
+   "quality": "A",
+   "place": "Kaamanen",
+   "country": "Finland",
+   "date": "2026-05-28",
+   "originalFormat": "wav",
+   "originalRate": 48000,
+   "url": "https://xeno-canto.org/1167197"
+  },
+  {
+   "xc": "1106784",
+   "recordist": "Lars Edenius",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "flight call",
+   "quality": "A",
+   "place": "Brånsjön, Vännäs, Västerbotten County",
+   "country": "Sweden",
+   "date": "2026-05-09",
+   "originalFormat": "mp3",
+   "originalRate": 44100,
+   "url": "https://xeno-canto.org/1106784"
+  }
+ ],
+ "units": [
+  {
+   "file": "units/XC1168468_00.wav",
+   "xc": "1168468",
+   "snr": 58.2,
+   "durationMs": 405,
+   "attackMs": 184.4,
+   "flatness": 0.0,
+   "pitched": true,
+   "rootHz": 2542.71,
+   "rootMidi": 99.37,
+   "pitchSpreadCents": 71.1,
+   "roles": {
+    "percussion": 0.223,
+    "bass": 0.0,
+    "melody": 0.999,
+    "texture": 0.0
+   }
+  },
+  {
+   "file": "units/XC1168468_01.wav",
+   "xc": "1168468",
+   "snr": 53.6,
+   "durationMs": 245,
+   "attackMs": 49.4,
+   "flatness": 0.0,
+   "pitched": true,
+   "rootHz": 2427.89,
+   "rootMidi": 98.57,
+   "pitchSpreadCents": 34.6,
+   "roles": {
+    "percussion": 0.499,
+    "bass": 0.0,
+    "melody": 0.758,
+    "texture": 0.0
+   }
+  },
+  {
+   "file": "units/XC1168468_02.wav",
+   "xc": "1168468",
+   "snr": 53.5,
+   "durationMs": 560,
+   "attackMs": 10.2,
+   "flatness": 0.906,
+   "pitched": false,
+   "rootHz": 2541.07,
+   "rootMidi": 99.36,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.477,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 0.944
+   }
+  },
+  {
+   "file": "units/XC1168468_03.wav",
+   "xc": "1168468",
+   "snr": 53.1,
+   "durationMs": 1280,
+   "attackMs": 544.4,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 3225.78,
+   "rootMidi": 103.49,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1168468_04.wav",
+   "xc": "1168468",
+   "snr": 53.0,
+   "durationMs": 565,
+   "attackMs": 80.4,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 3288.5,
+   "rootMidi": 103.82,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.04,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1168468_05.wav",
+   "xc": "1168468",
+   "snr": 52.6,
+   "durationMs": 400,
+   "attackMs": 50.2,
+   "flatness": 0.519,
+   "pitched": true,
+   "rootHz": 2484.8,
+   "rootMidi": 98.97,
+   "pitchSpreadCents": 192.9,
+   "roles": {
+    "percussion": 0.314,
+    "bass": 0.0,
+    "melody": 0.377,
+    "texture": 0.334
+   }
+  },
+  {
+   "file": "units/XC1167197_00.wav",
+   "xc": "1167197",
+   "snr": 49.3,
+   "durationMs": 305,
+   "attackMs": 51.5,
+   "flatness": 0.0,
+   "pitched": true,
+   "rootHz": 2550.08,
+   "rootMidi": 99.42,
+   "pitchSpreadCents": 31.3,
+   "roles": {
+    "percussion": 0.412,
+    "bass": 0.0,
+    "melody": 0.852,
+    "texture": 0.0
+   }
+  },
+  {
+   "file": "units/XC1167197_01.wav",
+   "xc": "1167197",
+   "snr": 48.6,
+   "durationMs": 255,
+   "attackMs": 53.3,
+   "flatness": 0.0,
+   "pitched": true,
+   "rootHz": 2550.08,
+   "rootMidi": 99.42,
+   "pitchSpreadCents": 34.4,
+   "roles": {
+    "percussion": 0.453,
+    "bass": 0.0,
+    "melody": 0.773,
+    "texture": 0.0
+   }
+  },
+  {
+   "file": "units/XC1167197_02.wav",
+   "xc": "1167197",
+   "snr": 48.3,
+   "durationMs": 305,
+   "attackMs": 55.3,
+   "flatness": 0.0,
+   "pitched": true,
+   "rootHz": 2550.08,
+   "rootMidi": 99.42,
+   "pitchSpreadCents": 30.7,
+   "roles": {
+    "percussion": 0.379,
+    "bass": 0.0,
+    "melody": 0.852,
+    "texture": 0.0
+   }
+  },
+  {
+   "file": "units/XC1167197_03.wav",
+   "xc": "1167197",
+   "snr": 47.2,
+   "durationMs": 225,
+   "attackMs": 56.2,
+   "flatness": 0.0,
+   "pitched": true,
+   "rootHz": 2528.07,
+   "rootMidi": 99.27,
+   "pitchSpreadCents": 25.5,
+   "roles": {
+    "percussion": 0.463,
+    "bass": 0.0,
+    "melody": 0.727,
+    "texture": 0.0
+   }
+  },
+  {
+   "file": "units/XC1167197_04.wav",
+   "xc": "1167197",
+   "snr": 45.7,
+   "durationMs": 295,
+   "attackMs": 46.0,
+   "flatness": 0.0,
+   "pitched": true,
+   "rootHz": 2572.26,
+   "rootMidi": 99.57,
+   "pitchSpreadCents": 31.7,
+   "roles": {
+    "percussion": 0.471,
+    "bass": 0.0,
+    "melody": 0.836,
+    "texture": 0.0
+   }
+  },
+  {
+   "file": "units/XC1106784_00.wav",
+   "xc": "1106784",
+   "snr": 43.1,
+   "durationMs": 420,
+   "attackMs": 81.8,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2507.14,
+   "rootMidi": 99.13,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.206,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1106784_01.wav",
+   "xc": "1106784",
+   "snr": 42.0,
+   "durationMs": 385,
+   "attackMs": 21.1,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2529.87,
+   "rootMidi": 99.28,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.583,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1106784_02.wav",
+   "xc": "1106784",
+   "snr": 41.2,
+   "durationMs": 295,
+   "attackMs": 36.1,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2430.51,
+   "rootMidi": 98.59,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.556,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1106784_03.wav",
+   "xc": "1106784",
+   "snr": 40.7,
+   "durationMs": 265,
+   "attackMs": 72.7,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2562.26,
+   "rootMidi": 99.5,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.384,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1106784_04.wav",
+   "xc": "1106784",
+   "snr": 38.7,
+   "durationMs": 355,
+   "attackMs": 83.9,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2560.56,
+   "rootMidi": 99.49,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.281,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1106784_05.wav",
+   "xc": "1106784",
+   "snr": 38.6,
+   "durationMs": 270,
+   "attackMs": 104.3,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2685.19,
+   "rootMidi": 100.31,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.378,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  }
+ ],
+ "motif": {
+  "xc": "1168468",
+  "method": "pyin",
+  "notes": [
+   [
+    1.08,
+    0.07,
+    100,
+    0.8
+   ],
+   [
+    1.23,
+    0.08,
+    99,
+    0.8
+   ],
+   [
+    2.021,
+    0.07,
+    72,
+    0.38
+   ],
+   [
+    2.12,
+    0.06,
+    107,
+    0.8
+   ],
+   [
+    2.23,
+    0.07,
+    99,
+    0.8
+   ],
+   [
+    2.393,
+    0.058,
+    73,
+    0.42
+   ],
+   [
+    3.3,
+    0.09,
+    107,
+    0.8
+   ],
+   [
+    3.42,
+    0.06,
+    107,
+    0.8
+   ],
+   [
+    3.69,
+    0.15,
+    99,
+    0.8
+   ],
+   [
+    3.84,
+    0.05,
+    100,
+    0.8
+   ],
+   [
+    3.91,
+    0.04,
+    100,
+    0.8
+   ],
+   [
+    3.99,
+    0.07,
+    98,
+    0.8
+   ],
+   [
+    4.09,
+    0.07,
+    101,
+    0.8
+   ],
+   [
+    4.16,
+    0.05,
+    102,
+    0.8
+   ],
+   [
+    4.22,
+    0.05,
+    102,
+    0.8
+   ],
+   [
+    4.29,
+    0.05,
+    99,
+    0.8
+   ],
+   [
+    4.36,
+    0.04,
+    101,
+    0.8
+   ],
+   [
+    4.4,
+    0.06,
+    99,
+    0.8
+   ],
+   [
+    4.47,
+    0.05,
+    97,
+    0.8
+   ],
+   [
+    4.62,
+    0.09,
+    98,
+    0.8
+   ],
+   [
+    6.36,
+    0.04,
+    97,
+    0.8
+   ],
+   [
+    6.4,
+    0.07,
+    98,
+    0.8
+   ],
+   [
+    6.62,
+    0.04,
+    100,
+    0.8
+   ],
+   [
+    6.66,
+    0.05,
+    102,
+    0.8
+   ],
+   [
+    7.07,
+    0.06,
+    102,
+    0.8
+   ],
+   [
+    7.16,
+    0.06,
+    98,
+    0.8
+   ],
+   [
+    7.22,
+    0.04,
+    96,
+    0.8
+   ],
+   [
+    7.83,
+    0.05,
+    97,
+    0.8
+   ],
+   [
+    7.88,
+    0.07,
+    98,
+    0.8
+   ],
+   [
+    7.96,
+    0.04,
+    98,
+    0.8
+   ]
+  ]
+ },
+ "photo": {
+  "file": "photo.jpg",
+  "credit": "(c) Smudge 9000, some rights reserved (CC BY-SA)",
+  "license": "cc-by-sa",
+  "source": "https://www.inaturalist.org/photos/77632197",
+  "wikipedia": "https://en.wikipedia.org/wiki/Eurasian_teal",
+  "inatTaxonId": 6937,
+  "status": null
+ },
+ "roleScores": {
+  "percussion": 0.489,
+  "bass": 0.0,
+  "melody": 0.772,
+  "texture": 1.0
+ },
+ "suggestedRole": "melody"
+}

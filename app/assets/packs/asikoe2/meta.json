@@ -1,0 +1,589 @@
+{
+ "code": "asikoe2",
+ "common": "Asian Koel",
+ "scientific": "Eudynamys scolopaceus",
+ "family": "Cuckoos",
+ "familySci": "Cuculidae",
+ "recentSightings": 1,
+ "recordings": [
+  {
+   "xc": "1173492",
+   "recordist": "Lars Lachmann",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "song",
+   "quality": "A",
+   "place": "Sonitpur (near  Bhaluk Mari Pathar No.2), North Assam Division, Assam",
+   "country": "India",
+   "date": "2026-05-07",
+   "originalFormat": "wav",
+   "originalRate": 48000,
+   "url": "https://xeno-canto.org/1173492"
+  },
+  {
+   "xc": "983831",
+   "recordist": "Swami Bogim",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "",
+   "quality": "A",
+   "place": "Krishna (near  Nunna), Andhra Pradesh",
+   "country": "India",
+   "date": "2025-03-29",
+   "originalFormat": "wav",
+   "originalRate": 48000,
+   "url": "https://xeno-canto.org/983831"
+  },
+  {
+   "xc": "787963",
+   "recordist": "Sudipto Roy",
+   "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "song",
+   "quality": "A",
+   "place": "Magnum Park View Building (near  Kolkata), Kolkata, West Bengal",
+   "country": "India",
+   "date": "2023-03-24",
+   "originalFormat": "wav",
+   "originalRate": 96000,
+   "url": "https://xeno-canto.org/787963"
+  }
+ ],
+ "units": [
+  {
+   "file": "units/XC1173492_00.wav",
+   "xc": "1173492",
+   "snr": 35.7,
+   "durationMs": 1330,
+   "attackMs": 420.8,
+   "flatness": 0.5,
+   "pitched": true,
+   "rootHz": 1538.33,
+   "rootMidi": 90.67,
+   "pitchSpreadCents": 139.2,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.031,
+    "melody": 0.338,
+    "texture": 0.3
+   }
+  },
+  {
+   "file": "units/XC1173492_01.wav",
+   "xc": "1173492",
+   "snr": 31.5,
+   "durationMs": 705,
+   "attackMs": 378.5,
+   "flatness": 0.299,
+   "pitched": true,
+   "rootHz": 1278.72,
+   "rootMidi": 87.47,
+   "pitchSpreadCents": 110.1,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.197,
+    "melody": 0.542,
+    "texture": 0.179
+   }
+  },
+  {
+   "file": "units/XC1173492_02.wav",
+   "xc": "1173492",
+   "snr": 28.3,
+   "durationMs": 1035,
+   "attackMs": 678.4,
+   "flatness": 0.686,
+   "pitched": true,
+   "rootHz": 1370.5,
+   "rootMidi": 88.67,
+   "pitchSpreadCents": 93.5,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.114,
+    "melody": 0.239,
+    "texture": 0.412
+   }
+  },
+  {
+   "file": "units/XC1173492_03.wav",
+   "xc": "1173492",
+   "snr": 27.5,
+   "durationMs": 1115,
+   "attackMs": 442.2,
+   "flatness": 0.611,
+   "pitched": true,
+   "rootHz": 1427.05,
+   "rootMidi": 89.37,
+   "pitchSpreadCents": 94.1,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.088,
+    "melody": 0.296,
+    "texture": 0.367
+   }
+  },
+  {
+   "file": "units/XC1173492_04.wav",
+   "xc": "1173492",
+   "snr": 26.2,
+   "durationMs": 1335,
+   "attackMs": 164.0,
+   "flatness": 0.45,
+   "pitched": true,
+   "rootHz": 1386.42,
+   "rootMidi": 88.87,
+   "pitchSpreadCents": 114.1,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.118,
+    "melody": 0.37,
+    "texture": 0.27
+   }
+  },
+  {
+   "file": "units/XC1173492_05.wav",
+   "xc": "1173492",
+   "snr": 26.2,
+   "durationMs": 405,
+   "attackMs": 368.9,
+   "flatness": 0.442,
+   "pitched": true,
+   "rootHz": 1249.51,
+   "rootMidi": 87.07,
+   "pitchSpreadCents": 121.7,
+   "roles": {
+    "percussion": 0.223,
+    "bass": 0.203,
+    "melody": 0.448,
+    "texture": 0.265
+   }
+  },
+  {
+   "file": "units/XC983831_00.wav",
+   "xc": "983831",
+   "snr": 52.4,
+   "durationMs": 1005,
+   "attackMs": 253.4,
+   "flatness": 0.019,
+   "pitched": true,
+   "rootHz": 1503.2,
+   "rootMidi": 90.27,
+   "pitchSpreadCents": 143.6,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.06,
+    "melody": 0.714,
+    "texture": 0.011
+   }
+  },
+  {
+   "file": "units/XC983831_01.wav",
+   "xc": "983831",
+   "snr": 51.9,
+   "durationMs": 1090,
+   "attackMs": 190.8,
+   "flatness": 0.24,
+   "pitched": true,
+   "rootHz": 1565.22,
+   "rootMidi": 90.97,
+   "pitchSpreadCents": 129.1,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.02,
+    "melody": 0.569,
+    "texture": 0.144
+   }
+  },
+  {
+   "file": "units/XC983831_02.wav",
+   "xc": "983831",
+   "snr": 51.7,
+   "durationMs": 1150,
+   "attackMs": 166.7,
+   "flatness": 0.267,
+   "pitched": true,
+   "rootHz": 1648.74,
+   "rootMidi": 91.87,
+   "pitchSpreadCents": 118.8,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.557,
+    "texture": 0.16
+   }
+  },
+  {
+   "file": "units/XC983831_03.wav",
+   "xc": "983831",
+   "snr": 51.2,
+   "durationMs": 1115,
+   "attackMs": 191.6,
+   "flatness": 0.251,
+   "pitched": true,
+   "rootHz": 1574.29,
+   "rootMidi": 91.07,
+   "pitchSpreadCents": 121.8,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.014,
+    "melody": 0.567,
+    "texture": 0.151
+   }
+  },
+  {
+   "file": "units/XC983831_04.wav",
+   "xc": "983831",
+   "snr": 50.7,
+   "durationMs": 935,
+   "attackMs": 284.1,
+   "flatness": 0.159,
+   "pitched": true,
+   "rootHz": 1346.95,
+   "rootMidi": 88.37,
+   "pitchSpreadCents": 149.5,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.156,
+    "melody": 0.58,
+    "texture": 0.095
+   }
+  },
+  {
+   "file": "units/XC983831_05.wav",
+   "xc": "983831",
+   "snr": 49.6,
+   "durationMs": 1050,
+   "attackMs": 395.3,
+   "flatness": 0.305,
+   "pitched": true,
+   "rootHz": 1667.9,
+   "rootMidi": 92.07,
+   "pitchSpreadCents": 129.2,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.532,
+    "texture": 0.183
+   }
+  },
+  {
+   "file": "units/XC787963_00.wav",
+   "xc": "787963",
+   "snr": 36.3,
+   "durationMs": 835,
+   "attackMs": 427.5,
+   "flatness": 0.007,
+   "pitched": true,
+   "rootHz": 1339.2,
+   "rootMidi": 88.27,
+   "pitchSpreadCents": 169.9,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.168,
+    "melody": 0.669,
+    "texture": 0.015
+   }
+  },
+  {
+   "file": "units/XC787963_01.wav",
+   "xc": "787963",
+   "snr": 35.6,
+   "durationMs": 845,
+   "attackMs": 376.0,
+   "flatness": 0.016,
+   "pitched": true,
+   "rootHz": 1435.32,
+   "rootMidi": 89.47,
+   "pitchSpreadCents": 165.9,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.103,
+    "melody": 0.694,
+    "texture": 0.018
+   }
+  },
+  {
+   "file": "units/XC787963_02.wav",
+   "xc": "787963",
+   "snr": 35.6,
+   "durationMs": 845,
+   "attackMs": 366.6,
+   "flatness": 0.051,
+   "pitched": true,
+   "rootHz": 1460.43,
+   "rootMidi": 89.77,
+   "pitchSpreadCents": 170.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.085,
+    "melody": 0.669,
+    "texture": 0.041
+   }
+  },
+  {
+   "file": "units/XC787963_03.wav",
+   "xc": "787963",
+   "snr": 35.6,
+   "durationMs": 850,
+   "attackMs": 379.6,
+   "flatness": 0.02,
+   "pitched": true,
+   "rootHz": 1402.53,
+   "rootMidi": 89.07,
+   "pitchSpreadCents": 168.1,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.124,
+    "melody": 0.678,
+    "texture": 0.022
+   }
+  },
+  {
+   "file": "units/XC787963_04.wav",
+   "xc": "787963",
+   "snr": 35.5,
+   "durationMs": 845,
+   "attackMs": 382.0,
+   "flatness": 0.03,
+   "pitched": true,
+   "rootHz": 1410.66,
+   "rootMidi": 89.17,
+   "pitchSpreadCents": 169.8,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.118,
+    "melody": 0.671,
+    "texture": 0.029
+   }
+  },
+  {
+   "file": "units/XC787963_05.wav",
+   "xc": "787963",
+   "snr": 35.4,
+   "durationMs": 835,
+   "attackMs": 384.0,
+   "flatness": 0.092,
+   "pitched": true,
+   "rootHz": 1386.42,
+   "rootMidi": 88.87,
+   "pitchSpreadCents": 177.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.131,
+    "melody": 0.614,
+    "texture": 0.07
+   }
+  }
+ ],
+ "motif": {
+  "xc": "1173492",
+  "method": "pyin",
+  "notes": [
+   [
+    0.0,
+    0.04,
+    89,
+    0.8
+   ],
+   [
+    0.09,
+    0.04,
+    87,
+    0.8
+   ],
+   [
+    0.15,
+    0.05,
+    89,
+    0.8
+   ],
+   [
+    0.23,
+    0.04,
+    88,
+    0.8
+   ],
+   [
+    0.42,
+    0.04,
+    90,
+    0.8
+   ],
+   [
+    0.46,
+    0.09,
+    89,
+    0.8
+   ],
+   [
+    0.569,
+    0.093,
+    91,
+    0.31
+   ],
+   [
+    0.58,
+    0.04,
+    91,
+    0.8
+   ],
+   [
+    0.65,
+    0.05,
+    88,
+    0.8
+   ],
+   [
+    0.73,
+    0.04,
+    91,
+    0.8
+   ],
+   [
+    0.77,
+    0.08,
+    90,
+    0.8
+   ],
+   [
+    0.87,
+    0.04,
+    92,
+    0.8
+   ],
+   [
+    0.93,
+    0.05,
+    88,
+    0.8
+   ],
+   [
+    0.98,
+    0.08,
+    90,
+    0.8
+   ],
+   [
+    1.06,
+    0.08,
+    91,
+    0.8
+   ],
+   [
+    1.14,
+    0.06,
+    92,
+    0.8
+   ],
+   [
+    1.23,
+    0.04,
+    88,
+    0.8
+   ],
+   [
+    1.3,
+    0.09,
+    91,
+    0.8
+   ],
+   [
+    1.43,
+    0.05,
+    93,
+    0.8
+   ],
+   [
+    1.56,
+    0.14,
+    91,
+    0.8
+   ],
+   [
+    1.72,
+    0.05,
+    93,
+    0.8
+   ],
+   [
+    1.9,
+    0.04,
+    91,
+    0.8
+   ],
+   [
+    1.94,
+    0.07,
+    90,
+    0.8
+   ],
+   [
+    2.02,
+    0.05,
+    92,
+    0.8
+   ],
+   [
+    2.14,
+    0.04,
+    90,
+    0.8
+   ],
+   [
+    2.18,
+    0.12,
+    91,
+    0.8
+   ],
+   [
+    2.3,
+    0.19,
+    92,
+    0.8
+   ],
+   [
+    2.56,
+    0.14,
+    92,
+    0.8
+   ],
+   [
+    2.73,
+    0.18,
+    92,
+    0.8
+   ],
+   [
+    2.98,
+    0.07,
+    92,
+    0.8
+   ],
+   [
+    3.17,
+    0.06,
+    92,
+    0.8
+   ],
+   [
+    3.31,
+    0.05,
+    85,
+    0.8
+   ]
+  ]
+ },
+ "photo": {
+  "file": "photo.jpg",
+  "credit": "(c) Sunny Joseph, some rights reserved (CC BY), uploaded by Sunny Joseph",
+  "license": "cc-by",
+  "source": "https://www.inaturalist.org/photos/360494940",
+  "wikipedia": "http://en.wikipedia.org/wiki/Asian_koel",
+  "inatTaxonId": 204510,
+  "status": null
+ },
+ "roleScores": {
+  "percussion": 0.025,
+  "bass": 0.148,
+  "melody": 0.651,
+  "texture": 0.254
+ },
+ "suggestedRole": "melody"
+}

@@ -1,0 +1,457 @@
+{
+ "code": "rossta2",
+ "common": "Rosy Starling",
+ "scientific": "Pastor roseus",
+ "family": "Starlings",
+ "familySci": "Sturnidae",
+ "recentSightings": 1,
+ "recordings": [
+  {
+   "xc": "1010323",
+   "recordist": "Erik Hansson",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "call, song",
+   "quality": "A",
+   "place": "Temirlik, Kegen District, Almaty Region",
+   "country": "Kazakhstan",
+   "date": "2025-05-26",
+   "originalFormat": "wav",
+   "originalRate": 48000,
+   "url": "https://xeno-canto.org/1010323"
+  },
+  {
+   "xc": "987005",
+   "recordist": "David Darrell-Lambert",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "call",
+   "quality": "A",
+   "place": "Maha Forest, Abu Dhabi Region, Abu Dhabi",
+   "country": "United Arab Emirates",
+   "date": "2022-12-04",
+   "originalFormat": "wav",
+   "originalRate": 48000,
+   "url": "https://xeno-canto.org/987005"
+  },
+  {
+   "xc": "906026",
+   "recordist": "Arend Wassink",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "type": "call, flight call, song",
+   "quality": "A",
+   "place": "Kurty",
+   "country": "Kazakhstan",
+   "date": "2024-05-16",
+   "originalFormat": "wav",
+   "originalRate": 48000,
+   "url": "https://xeno-canto.org/906026"
+  }
+ ],
+ "units": [
+  {
+   "file": "units/XC1010323_00.wav",
+   "xc": "1010323",
+   "snr": 27.1,
+   "durationMs": 105,
+   "attackMs": 43.0,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2714.29,
+   "rootMidi": 100.5,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.697,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1010323_01.wav",
+   "xc": "1010323",
+   "snr": 27.0,
+   "durationMs": 805,
+   "attackMs": 705.6,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 5862.11,
+   "rootMidi": 113.83,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1010323_02.wav",
+   "xc": "1010323",
+   "snr": 26.6,
+   "durationMs": 100,
+   "attackMs": 44.3,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 3070.0,
+   "rootMidi": 102.63,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.686,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1010323_03.wav",
+   "xc": "1010323",
+   "snr": 26.2,
+   "durationMs": 685,
+   "attackMs": 466.3,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 5836.5,
+   "rootMidi": 113.75,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.0,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1010323_04.wav",
+   "xc": "1010323",
+   "snr": 25.9,
+   "durationMs": 125,
+   "attackMs": 37.1,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 2696.0,
+   "rootMidi": 100.38,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.742,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC1010323_05.wav",
+   "xc": "1010323",
+   "snr": 25.7,
+   "durationMs": 100,
+   "attackMs": 24.0,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 3180.0,
+   "rootMidi": 103.24,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.862,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC987005_00.wav",
+   "xc": "987005",
+   "snr": 20.3,
+   "durationMs": 210,
+   "attackMs": 14.6,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 3328.57,
+   "rootMidi": 104.03,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.84,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC987005_01.wav",
+   "xc": "987005",
+   "snr": 19.6,
+   "durationMs": 165,
+   "attackMs": 95.8,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 3327.27,
+   "rootMidi": 104.03,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.498,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC987005_02.wav",
+   "xc": "987005",
+   "snr": 17.9,
+   "durationMs": 110,
+   "attackMs": 29.6,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 3254.55,
+   "rootMidi": 103.64,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.813,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC987005_03.wav",
+   "xc": "987005",
+   "snr": 17.5,
+   "durationMs": 165,
+   "attackMs": 53.4,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 4393.94,
+   "rootMidi": 108.84,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.556,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC987005_04.wav",
+   "xc": "987005",
+   "snr": 13.5,
+   "durationMs": 105,
+   "attackMs": 9.1,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 6466.67,
+   "rootMidi": 115.53,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.99,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  },
+  {
+   "file": "units/XC987005_05.wav",
+   "xc": "987005",
+   "snr": 13.2,
+   "durationMs": 100,
+   "attackMs": 36.3,
+   "flatness": 1.0,
+   "pitched": false,
+   "rootHz": 3740.0,
+   "rootMidi": 106.05,
+   "pitchSpreadCents": 1200.0,
+   "roles": {
+    "percussion": 0.755,
+    "bass": 0.0,
+    "melody": 0.0,
+    "texture": 1.0
+   }
+  }
+ ],
+ "motif": {
+  "xc": "1010323",
+  "method": "pyin",
+  "notes": [
+   [
+    0.0,
+    0.04,
+    101,
+    0.8
+   ],
+   [
+    0.32,
+    0.06,
+    102,
+    0.8
+   ],
+   [
+    0.69,
+    0.06,
+    102,
+    0.8
+   ],
+   [
+    1.03,
+    0.04,
+    102,
+    0.8
+   ],
+   [
+    1.13,
+    0.07,
+    102,
+    0.8
+   ],
+   [
+    2.38,
+    0.07,
+    102,
+    0.8
+   ],
+   [
+    2.46,
+    0.08,
+    102,
+    0.8
+   ],
+   [
+    2.54,
+    0.04,
+    103,
+    0.8
+   ],
+   [
+    2.73,
+    0.06,
+    101,
+    0.8
+   ],
+   [
+    2.85,
+    0.05,
+    102,
+    0.8
+   ],
+   [
+    3.1,
+    0.05,
+    103,
+    0.8
+   ],
+   [
+    3.19,
+    0.08,
+    102,
+    0.8
+   ],
+   [
+    3.32,
+    0.07,
+    102,
+    0.8
+   ],
+   [
+    3.61,
+    0.05,
+    101,
+    0.8
+   ],
+   [
+    3.67,
+    0.08,
+    101,
+    0.8
+   ],
+   [
+    3.75,
+    0.04,
+    102,
+    0.8
+   ],
+   [
+    4.13,
+    0.04,
+    101,
+    0.8
+   ],
+   [
+    4.38,
+    0.06,
+    102,
+    0.8
+   ],
+   [
+    4.47,
+    0.04,
+    103,
+    0.8
+   ],
+   [
+    4.83,
+    0.05,
+    104,
+    0.8
+   ],
+   [
+    4.93,
+    0.04,
+    103,
+    0.8
+   ],
+   [
+    5.19,
+    0.04,
+    102,
+    0.8
+   ],
+   [
+    5.43,
+    0.04,
+    104,
+    0.8
+   ],
+   [
+    5.54,
+    0.06,
+    103,
+    0.8
+   ],
+   [
+    5.65,
+    0.07,
+    102,
+    0.8
+   ],
+   [
+    5.77,
+    0.05,
+    103,
+    0.8
+   ],
+   [
+    7.8,
+    0.06,
+    112,
+    0.8
+   ],
+   [
+    7.95,
+    0.04,
+    114,
+    0.8
+   ]
+  ]
+ },
+ "photo": {
+  "file": "photo.jpg",
+  "credit": "(c) Бобаченко Елена, some rights reserved (CC BY-NC), uploaded by Бобаченко Елена",
+  "license": "cc-by-nc",
+  "source": "https://www.inaturalist.org/photos/299373712",
+  "wikipedia": "http://en.wikipedia.org/wiki/Rosy_starling",
+  "inatTaxonId": 145108,
+  "status": null
+ },
+ "roleScores": {
+  "percussion": 0.834,
+  "bass": 0.0,
+  "melody": 0.0,
+  "texture": 1.0
+ },
+ "suggestedRole": "percussion"
+}
