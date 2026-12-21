@@ -5,6 +5,14 @@ every arrangement is notes that trigger those calls, so the whole piece stays ed
 
 Single-user prototype. Starting region: Vadodara, Gujarat.
 
+> **New here? Start with [docs/HANDOFF.md](docs/HANDOFF.md).** The project changed hands on 21 Dec 2026.
+> Plain-language overview: [docs/PROJECT_OVERVIEW.md](docs/PROJECT_OVERVIEW.md) · Status:
+> [docs/CURRENT_STATE.md](docs/CURRENT_STATE.md) · Plan: [docs/ROADMAP.md](docs/ROADMAP.md) · Decisions:
+> [docs/DECISIONS.md](docs/DECISIONS.md) · Laptop setup: [docs/SETUP_DELL.md](docs/SETUP_DELL.md) · Keys:
+> [docs/API_KEYS.md](docs/API_KEYS.md) · Code map: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)
+>
+> Note: the Extend step described below still uses rule-based templates; they are being removed (see the roadmap).
+
 ## How it works
 
 1. **Packs (on the PC).** `tools/packbuilder/build_packs.py` takes the eBird species list for a district,
